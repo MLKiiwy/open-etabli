@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="994" viewBox="-294 -386.4 1764 1252.8" font-family="Helvetica, Arial, sans-serif">
+<rect x="-294" y="-386.4" width="1764" height="1252.8" fill="#ffffff"/>
+<polygon points="0,506 44,506 44,600 1156,600 1156,506 1200,506 1200,94 1156,94 1156,0 44,0 44,94 0,94" fill="#eef0ea" stroke="#1a1a1a" stroke-width="4.2" stroke-linejoin="round"/>
+<line x1="0" y1="614.4" x2="0" y2="734.4" stroke="#1f5fa8" stroke-width="1.8"/>
+<line x1="44" y1="614.4" x2="44" y2="734.4" stroke="#1f5fa8" stroke-width="1.8"/>
+<line x1="0" y1="720" x2="44" y2="720" stroke="#1f5fa8" stroke-width="2.4"/>
+<line x1="-10.8" y1="730.8" x2="10.8" y2="709.2" stroke="#1f5fa8" stroke-width="3.6"/>
+<line x1="33.2" y1="730.8" x2="54.8" y2="709.2" stroke="#1f5fa8" stroke-width="3.6"/>
+<text x="22" y="684" font-size="31.2" text-anchor="middle" fill="#1f5fa8" font-weight="normal">44</text>
+<line x1="44" y1="614.4" x2="44" y2="734.4" stroke="#1f5fa8" stroke-width="1.8"/>
+<line x1="1156" y1="614.4" x2="1156" y2="734.4" stroke="#1f5fa8" stroke-width="1.8"/>
+<line x1="44" y1="720" x2="1156" y2="720" stroke="#1f5fa8" stroke-width="2.4"/>
+<polygon points="44,720 68,726.6 68,713.4" fill="#1f5fa8"/>
+<polygon points="1156,720 1132,713.4 1132,726.6" fill="#1f5fa8"/>
+<text x="600" y="709.2" font-size="31.2" text-anchor="middle" fill="#1f5fa8" font-weight="normal">1112</text>
+<line x1="1156" y1="614.4" x2="1156" y2="734.4" stroke="#1f5fa8" stroke-width="1.8"/>
+<line x1="1200" y1="614.4" x2="1200" y2="734.4" stroke="#1f5fa8" stroke-width="1.8"/>
+<line x1="1156" y1="720" x2="1200" y2="720" stroke="#1f5fa8" stroke-width="2.4"/>
+<line x1="1145.2" y1="730.8" x2="1166.8" y2="709.2" stroke="#1f5fa8" stroke-width="3.6"/>
+<line x1="1189.2" y1="730.8" x2="1210.8" y2="709.2" stroke="#1f5fa8" stroke-width="3.6"/>
+<text x="1178" y="684" font-size="31.2" text-anchor="middle" fill="#1f5fa8" font-weight="normal">44</text>
+<line x1="0" y1="614.4" x2="0" y2="818.4" stroke="#1f5fa8" stroke-width="1.8"/>
+<line x1="1200" y1="614.4" x2="1200" y2="818.4" stroke="#1f5fa8" stroke-width="1.8"/>
+<line x1="0" y1="804" x2="1200" y2="804" stroke="#1f5fa8" stroke-width="2.4"/>
+<polygon points="0,804 24,810.6 24,797.4" fill="#1f5fa8"/>
+<polygon points="1200,804 1176,797.4 1176,810.6" fill="#1f5fa8"/>
+<text x="600" y="793.2" font-size="31.2" text-anchor="middle" fill="#1f5fa8" font-weight="normal">1200</text>
+<line x1="-14.4" y1="600" x2="-134.4" y2="600" stroke="#1f5fa8" stroke-width="1.8"/>
+<line x1="-14.4" y1="506" x2="-134.4" y2="506" stroke="#1f5fa8" stroke-width="1.8"/>
+<line x1="-120" y1="600" x2="-120" y2="506" stroke="#1f5fa8" stroke-width="2.4"/>
+<polygon points="-120,506 -126.6,530 -113.4,530" fill="#1f5fa8"/>
+<polygon points="-120,600 -113.4,576 -126.6,576" fill="#1f5fa8"/>
+<text x="-130.8" y="553" font-size="31.2" text-anchor="middle" fill="#1f5fa8" font-weight="normal" transform="rotate(-90 -130.8 553)">94</text>
+<line x1="-14.4" y1="506" x2="-134.4" y2="506" stroke="#1f5fa8" stroke-width="1.8"/>
+<line x1="-14.4" y1="94" x2="-134.4" y2="94" stroke="#1f5fa8" stroke-width="1.8"/>
+<line x1="-120" y1="506" x2="-120" y2="94" stroke="#1f5fa8" stroke-width="2.4"/>
+<polygon points="-120,94 -126.6,118 -113.4,118" fill="#1f5fa8"/>
+<polygon points="-120,506 -113.4,482 -126.6,482" fill="#1f5fa8"/>
+<text x="-130.8" y="300" font-size="31.2" text-anchor="middle" fill="#1f5fa8" font-weight="normal" transform="rotate(-90 -130.8 300)">412</text>
+<line x1="-14.4" y1="94" x2="-134.4" y2="94" stroke="#1f5fa8" stroke-width="1.8"/>
+<line x1="-14.4" y1="0" x2="-134.4" y2="0" stroke="#1f5fa8" stroke-width="1.8"/>
+<line x1="-120" y1="94" x2="-120" y2="0" stroke="#1f5fa8" stroke-width="2.4"/>
+<polygon points="-120,0 -126.6,24 -113.4,24" fill="#1f5fa8"/>
+<polygon points="-120,94 -113.4,70 -126.6,70" fill="#1f5fa8"/>
+<text x="-130.8" y="47" font-size="31.2" text-anchor="middle" fill="#1f5fa8" font-weight="normal" transform="rotate(-90 -130.8 47)">94</text>
+<line x1="-14.4" y1="0" x2="-218.4" y2="0" stroke="#1f5fa8" stroke-width="1.8"/>
+<line x1="-14.4" y1="600" x2="-218.4" y2="600" stroke="#1f5fa8" stroke-width="1.8"/>
+<line x1="-204" y1="0" x2="-204" y2="600" stroke="#1f5fa8" stroke-width="2.4"/>
+<polygon points="-204,0 -210.6,24 -197.4,24" fill="#1f5fa8"/>
+<polygon points="-204,600 -197.4,576 -210.6,576" fill="#1f5fa8"/>
+<text x="-214.8" y="300" font-size="31.2" text-anchor="middle" fill="#1f5fa8" font-weight="normal" transform="rotate(-90 -214.8 300)">600</text>
+<text x="0" y="-60" font-size="30" text-anchor="start" fill="#444444" font-weight="normal">Thickness 18 mm. Dimensions in mm.</text>
+<text x="0" y="-103.2" font-size="30" text-anchor="start" fill="#444444" font-weight="normal">corners notched round the legs</text>
+<text x="0" y="-146.4" font-size="30" text-anchor="start" fill="#444444" font-weight="normal">2× notch 44 × 94 on the far edge</text>
+<text x="0" y="-189.6" font-size="30" text-anchor="start" fill="#444444" font-weight="normal">2× notch 44 × 94 on the near edge</text>
+<text x="0" y="-232.8" font-size="30" text-anchor="start" fill="#444444" font-weight="normal">1200 × 600 × 18 mm — cut from pine construction plywood 18 mm (plywood-pine-18)</text>
+<text x="0" y="-288" font-size="50.4" text-anchor="start" fill="#1a1a1a" font-weight="bold">Part 5 — shelf (×1)</text>
+</svg>

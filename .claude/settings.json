@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mise run test)",
+      "Bash(mise run doctor)",
+      "Bash(mise run build *)",
+      "Bash(mise run check *)",
+      "Bash(mise run preview *)",
+      "Bash(uv run pytest *)",
+      "Bash(uv run python -m woodkit *)",
+      "Bash(scripts/doctor.sh)",
+      "Bash(scripts/install.sh --check)"
+    ]
+  }
+}

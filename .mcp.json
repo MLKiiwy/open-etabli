@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "openscad": {
+      "command": "uvx",
+      "args": ["openscad-mcp==0.6.1"]
+    },
+    "youtube-transcript": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/jkawamoto/mcp-youtube-transcript@v0.8.5",
+        "mcp-youtube-transcript"
+      ]
+    }
+  }
+}

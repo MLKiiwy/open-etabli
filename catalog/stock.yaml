@@ -1,0 +1,168 @@
+# What can be bought, and for how much.
+#
+# Every part in a design references a key in this file. Add an item here before using it.
+# A price is only as good as its date: `checked` is when it was seen, `verified: true` means
+# the catalogue page was opened and read (false = taken from a search result or a listing).
+# Hornbach prices were read with one Dutch store selected; check your own store before buying.
+#
+# Dimensions in mm, prices in EUR including VAT.
+
+meta:
+  region: greater Amsterdam, NL
+  currency: EUR
+  last_review: 2026-12-27
+
+lumber:
+  vuren-18x69:
+    name: {en: "planed spruce 18×69", nl: "vuren geschaafd 18×69", fr: "épicéa raboté 18×69"}
+    thickness: 18
+    width: 69
+    offers:
+      - {supplier: hornbach, length: 2100, price: 2.48, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/"}
+  vuren-18x94:
+    name: {en: "planed spruce 18×94", nl: "vuren geschaafd 18×94", fr: "épicéa raboté 18×94"}
+    thickness: 18
+    width: 94
+    offers:
+      - {supplier: hornbach, length: 2100, price: 4.16, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/"}
+  vuren-18x144:
+    name: {en: "planed spruce 18×144", nl: "vuren geschaafd 18×144", fr: "épicéa raboté 18×144"}
+    thickness: 18
+    width: 144
+    offers:
+      - {supplier: hornbach, length: 2100, price: 6.93, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/"}
+  vuren-44x44:
+    name: {en: "planed spruce 44×44", nl: "vuren geschaafd 44×44", fr: "épicéa raboté 44×44"}
+    thickness: 44
+    width: 44
+    offers:
+      - {supplier: hornbach, length: 2700, price: 4.00, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/"}
+  vuren-44x69:
+    name: {en: "planed spruce 44×69", nl: "vuren geschaafd 44×69", fr: "épicéa raboté 44×69"}
+    thickness: 44
+    width: 69
+    note: "Also sold in 2100, 2400 and 3600 mm; only the lengths with a seen price are listed."
+    offers:
+      - {supplier: hornbach, length: 2700, price: 4.85, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/"}
+      - {supplier: hornbach, length: 3000, price: 5.40, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/"}
+      - {supplier: gamma, length: 2700, price: 9.79, checked: 2026-12-27, verified: false,
+         note: "list price; about 5.49 with the free loyalty card", url: "https://www.gamma.nl"}
+  vuren-44x94:
+    name: {en: "planed spruce 44×94", nl: "vuren geschaafd 44×94", fr: "épicéa raboté 44×94"}
+    thickness: 44
+    width: 94
+    offers:
+      - {supplier: hornbach, length: 2700, price: 7.20, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/"}
+      - {supplier: gamma, length: 2400, price: 17.79, checked: 2026-12-27, verified: false, url: "https://www.gamma.nl"}
+      - {supplier: gamma, length: 3900, price: 28.49, checked: 2026-12-27, verified: false, url: "https://www.gamma.nl"}
+  vuren-44x144:
+    name: {en: "planed spruce 44×144", nl: "vuren geschaafd 44×144", fr: "épicéa raboté 44×144"}
+    thickness: 44
+    width: 144
+    offers:
+      - {supplier: hornbach, length: 3000, price: 12.49, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/"}
+  sls-38x89:
+    name: {en: "framing timber CLS 38×89", nl: "vuren SLS 38×89", fr: "bois d'ossature 38×89"}
+    thickness: 38
+    width: 89
+    note: "Rounded corners. The cheapest structural section; same size as a North American 2×4."
+    offers:
+      - {supplier: hornbach, length: 2700, price: 6.05, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/balken/S4533/"}
+      - {supplier: gamma, length: 2100, price: 9.29, checked: 2026-12-27, verified: false, url: "https://www.gamma.nl"}
+      - {supplier: gamma, length: 3000, price: 13.39, checked: 2026-12-27, verified: false, url: "https://www.gamma.nl"}
+  vuren-69x94:
+    name: {en: "planed spruce 69×94", nl: "vuren geschaafd 69×94", fr: "épicéa raboté 69×94"}
+    thickness: 69
+    width: 94
+    note: "Expensive for what it is; two 44×94 screwed together cost less."
+    offers:
+      - {supplier: hornbach, length: 2700, price: 17.22, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/balken/S4533/"}
+
+sheets:
+  plywood-pine-18:
+    name: {en: "pine construction plywood 18 mm", nl: "elliotis pine constructieplaat 18 mm", fr: "contreplaqué pin 18 mm"}
+    thickness: 18
+    sheet: [2440, 1220]
+    outdoor: "Exterior glue. Fine under a roof if edges are sealed and all faces finished."
+    offers:
+      - {supplier: hornbach, price: 31.45, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/plaatmateriaal/S4485/"}
+  underlayment-18:
+    name: {en: "underlayment plywood 18 mm (tongue and groove)", nl: "underlayment 18 mm", fr: "panneau de sous-couche 18 mm"}
+    thickness: 18
+    sheet: [2440, 1220]
+    outdoor: "Exterior glue; rough faces. Good hidden core for a laminated top."
+    offers:
+      - {supplier: hornbach, price: 52.74, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/plaatmateriaal/S4485/"}
+  betonplex-12:
+    name: {en: "film-faced plywood 12 mm", nl: "betonplex 12 mm", fr: "contreplaqué filmé 12 mm"}
+    thickness: 12
+    sheet: [2500, 1250]
+    outdoor: "Best weather resistance of the common sheets; hard, slippery, wipe-clean faces."
+    offers:
+      - {supplier: hornbach, price: 57.49, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/plaatmateriaal/S4485/"}
+  okoume-18:
+    name: {en: "okoumé plywood 18 mm, primed", nl: "okoumé multiplex 18 mm gegrond", fr: "contreplaqué okoumé 18 mm apprêté"}
+    thickness: 18
+    sheet: [2500, 1220]
+    outdoor: "Made for exterior joinery. Expensive."
+    offers:
+      - {supplier: hornbach, price: 159.00, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/plaatmateriaal/S4485/"}
+  osb3-18:
+    name: {en: "OSB-3 18 mm (tongue and groove)", nl: "OSB-3 18 mm", fr: "OSB 3 18 mm"}
+    thickness: 18
+    sheet: [2440, 1220]
+    outdoor: "Shelves and hidden panels only; edges swell when wet."
+    offers:
+      - {supplier: hornbach, price: 24.95, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/plaatmateriaal/S4485/"}
+  mdf-18:
+    name: {en: "MDF 18 mm", nl: "MDF 18 mm", fr: "MDF 18 mm"}
+    thickness: 18
+    sheet: [2440, 1220]
+    outdoor: "Not for outdoor use, even under a roof."
+    offers:
+      - {supplier: hornbach, price: 29.49, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/plaatmateriaal/S4485/"}
+  hardboard-3:
+    name: {en: "hardboard 3 mm", nl: "hardboard 3 mm", fr: "isorel 3 mm"}
+    thickness: 3
+    sheet: [2440, 1220]
+    outdoor: "Use as a replaceable sacrificial skin on a bench top; expect to renew it."
+    offers:
+      - {supplier: hornbach, price: 8.48, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/plaatmateriaal/S4485/"}
+
+hardware:
+  caster-100-brake-150kg:
+    name: {en: "swivel caster Ø100 mm with brake, 150 kg", nl: "zwenkwiel Ø100 mm met rem, 150 kg", fr: "roulette pivotante Ø100 mm à frein, 150 kg"}
+    note: "Plate 105×85 mm, holes 80×60 mm, build height 128 mm."
+    offers:
+      - {supplier: hornbach, price: 18.15, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/p/tarrox-zwenkwiel-elastisch-rubber-met-plaat-en-rem-o-100-mm/6058602/"}
+  caster-125-brake-230kg:
+    name: {en: "swivel caster Ø125 mm PU with brake, 230 kg", nl: "zwenkwiel Ø125 mm PU met rem, 230 kg", fr: "roulette pivotante Ø125 mm PU à frein, 230 kg"}
+    offers:
+      - {supplier: toolstation, price: 14.99, checked: 2026-12-27, verified: true,
+         url: "https://www.toolstation.nl/search?q=zwenkwiel+rem"}
+  screw-4x40:
+    name: {en: "wood screw 4×40 mm, torx, coated", nl: "spaanplaatschroef 4×40 torx", fr: "vis à bois 4×40 torx"}
+    offers:
+      - {supplier: wovar, price: null, checked: 2026-12-27, verified: false, url: "https://www.wovar.nl/"}
+  screw-5x80:
+    name: {en: "wood screw 5×80 mm, torx, coated", nl: "spaanplaatschroef 5×80 torx", fr: "vis à bois 5×80 torx"}
+    offers:
+      - {supplier: wovar, price: null, checked: 2026-12-27, verified: false, url: "https://www.wovar.nl/"}

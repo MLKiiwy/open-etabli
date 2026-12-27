@@ -1,0 +1,21 @@
+# Third-party reference plans: local only, never published
+examples/*
+!examples/README.md
+
+# Local-only agent context and personal notes
+CLAUDE.local.md
+.claude/settings.local.json
+local/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# Scratch output (previews the agent looks at; not part of a plan pack)
+build/
+
+# OS
+.DS_Store

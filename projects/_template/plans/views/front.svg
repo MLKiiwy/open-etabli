@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1179" viewBox="-348.44 -253.16 1685.33 1418.89" font-family="Helvetica, Arial, sans-serif">
+<rect x="-348.44" y="-253.16" width="1685.33" height="1418.89" fill="#ffffff"/>
+<rect x="84" y="18" width="1112" height="94" fill="#f6ead4" stroke="#1a1a1a" stroke-width="4.98"/>
+<rect x="84" y="700" width="1112" height="69" fill="#f6ead4" stroke="#1a1a1a" stroke-width="4.98"/>
+<rect x="40" y="18" width="44" height="832" fill="#f6ead4" stroke="#1a1a1a" stroke-width="4.98"/>
+<rect x="1196" y="18" width="44" height="832" fill="#f6ead4" stroke="#1a1a1a" stroke-width="4.98"/>
+<rect x="40" y="18" width="44" height="94" fill="#f6ead4" stroke="#1a1a1a" stroke-width="4.98"/>
+<rect x="1196" y="18" width="44" height="94" fill="#f6ead4" stroke="#1a1a1a" stroke-width="4.98"/>
+<rect x="40" y="18" width="44" height="832" fill="#f6ead4" stroke="#1a1a1a" stroke-width="4.98"/>
+<rect x="1196" y="18" width="44" height="832" fill="#f6ead4" stroke="#1a1a1a" stroke-width="4.98"/>
+<rect x="84" y="18" width="1112" height="94" fill="#f6ead4" stroke="#1a1a1a" stroke-width="4.98"/>
+<rect x="84" y="700" width="1112" height="69" fill="#f6ead4" stroke="#1a1a1a" stroke-width="4.98"/>
+<rect x="40" y="682" width="1200" height="18" fill="#eef0ea" stroke="#1a1a1a" stroke-width="4.98"/>
+<rect x="0" y="0" width="1280" height="18" fill="#eef0ea" stroke="#1a1a1a" stroke-width="4.98"/>
+<line x1="40" y1="867.07" x2="40" y2="1009.29" stroke="#1f5fa8" stroke-width="2.13"/>
+<line x1="1240" y1="867.07" x2="1240" y2="1009.29" stroke="#1f5fa8" stroke-width="2.13"/>
+<line x1="40" y1="992.22" x2="1240" y2="992.22" stroke="#1f5fa8" stroke-width="2.84"/>
+<polygon points="40,992.22 68.44,1000.04 68.44,984.4" fill="#1f5fa8"/>
+<polygon points="1240,992.22 1211.56,984.4 1211.56,1000.04" fill="#1f5fa8"/>
+<text x="640" y="979.42" font-size="36.98" text-anchor="middle" fill="#1f5fa8" font-weight="normal">1200</text>
+<line x1="-17.07" y1="850" x2="-159.29" y2="850" stroke="#1f5fa8" stroke-width="2.13"/>
+<line x1="-17.07" y1="700" x2="-159.29" y2="700" stroke="#1f5fa8" stroke-width="2.13"/>
+<line x1="-142.22" y1="850" x2="-142.22" y2="700" stroke="#1f5fa8" stroke-width="2.84"/>
+<polygon points="-142.22,700 -150.04,728.44 -134.4,728.44" fill="#1f5fa8"/>
+<polygon points="-142.22,850 -134.4,821.56 -150.04,821.56" fill="#1f5fa8"/>
+<text x="-155.02" y="775" font-size="36.98" text-anchor="middle" fill="#1f5fa8" font-weight="normal" transform="rotate(-90 -155.02 775)">150</text>
+<line x1="-17.07" y1="112" x2="-159.29" y2="112" stroke="#1f5fa8" stroke-width="2.13"/>
+<line x1="-17.07" y1="18" x2="-159.29" y2="18" stroke="#1f5fa8" stroke-width="2.13"/>
+<line x1="-142.22" y1="112" x2="-142.22" y2="18" stroke="#1f5fa8" stroke-width="2.84"/>
+<polygon points="-142.22,18 -150.04,46.44 -134.4,46.44" fill="#1f5fa8"/>
+<polygon points="-142.22,112 -134.4,83.56 -150.04,83.56" fill="#1f5fa8"/>
+<text x="-155.02" y="65" font-size="36.98" text-anchor="middle" fill="#1f5fa8" font-weight="normal" transform="rotate(-90 -155.02 65)">94</text>
+<line x1="0" y1="867.07" x2="0" y2="1108.84" stroke="#1f5fa8" stroke-width="2.13"/>
+<line x1="1280" y1="867.07" x2="1280" y2="1108.84" stroke="#1f5fa8" stroke-width="2.13"/>
+<line x1="0" y1="1091.78" x2="1280" y2="1091.78" stroke="#1f5fa8" stroke-width="2.84"/>
+<polygon points="0,1091.78 28.44,1099.6 28.44,1083.96" fill="#1f5fa8"/>
+<polygon points="1280,1091.78 1251.56,1083.96 1251.56,1099.6" fill="#1f5fa8"/>
+<text x="640" y="1078.98" font-size="36.98" text-anchor="middle" fill="#1f5fa8" font-weight="normal">1280</text>
+<line x1="-17.07" y1="0" x2="-258.84" y2="0" stroke="#1f5fa8" stroke-width="2.13"/>
+<line x1="-17.07" y1="850" x2="-258.84" y2="850" stroke="#1f5fa8" stroke-width="2.13"/>
+<line x1="-241.78" y1="0" x2="-241.78" y2="850" stroke="#1f5fa8" stroke-width="2.84"/>
+<polygon points="-241.78,0 -249.6,28.44 -233.96,28.44" fill="#1f5fa8"/>
+<polygon points="-241.78,850 -233.96,821.56 -249.6,821.56" fill="#1f5fa8"/>
+<text x="-254.58" y="425" font-size="36.98" text-anchor="middle" fill="#1f5fa8" font-weight="normal" transform="rotate(-90 -254.58 425)">850</text>
+<text x="0" y="-145.07" font-size="51.2" text-anchor="start" fill="#1a1a1a" font-weight="bold">Sample frame — Front view</text>
+<text x="0" y="-85.33" font-size="34.13" text-anchor="start" fill="#555555" font-weight="normal">Dimensions in mm. Generated drawing; do not scale.</text>
+</svg>

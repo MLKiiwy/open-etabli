@@ -1,0 +1,147 @@
+from pathlib import Path
+
+import pytest
+
+from woodkit import Board, Design, Hole, Notch, Panel
+from woodkit.bom import build_bom, pack_lengths, pack_sheets, plan_boards
+from woodkit.checks import run_checks
+from woodkit.cutlist import build_cutlist, cutlist_csv
+from woodkit.model import ModelError, resolve
+from woodkit.scad import emit_scad
+from woodkit.stock import find_catalog, load_catalog
+from woodkit.svg import part_svg, view_svg
+
+ROOT = Path(__file__).resolve().parents[3]
+
+
+@pytest.fixture(scope="module")
+def catalog():
+    return load_catalog(find_catalog(ROOT))
+
+
+def codes(findings, severity="error"):
+    return [f.code for f in findings if f.severity == severity]
+
+
+def test_catalog_loads_with_dated_offers(catalog):
+    assert len(catalog) > 10
+    for item in catalog.items.values():
+        assert item.names.get("en") and item.names.get("nl") and item.names.get("fr"), item.key
+        for offer in item.offers:
+            assert offer.checked, f"{item.key}: offer without a date"
+
+
+def test_board_takes_section_from_stock(catalog):
+    design = Design("t", "t", [Board("rail", "vuren-44x94", 1000, at=(10, 20, 30))])
+    (r,) = resolve(design, catalog)
+    assert (r.length, r.width, r.thickness) == (1000, 94, 44)
+    # default: along X, on edge -> 44 along Y, 94 along Z
+    assert r.lo == (10, 20, 30) and r.hi == (1010, 64, 124)
+
+
+def test_reversed_axis_keeps_min_corner_and_mirrors_features(catalog):
+    leg = Board("leg", "vuren-44x94", 800, axis="z", wide="y", holes=[Hole(-25, 22, d=5)])
+    front, back = resolve(Design("t", "t", [leg.placed(0, 0, 0), leg.placed(0, 500, 0, wide="-y")]), catalog)
+    assert back.lo == (0, 500, 0) and back.hi == (44, 594, 800)
+    x, y = front.hole_xy(leg.holes[0])
+    assert (x, y) == (775, 22)
+    assert front.to_world(x, y, 0)[1] == 22          # 22 mm from the front face
+    assert back.to_world(x, y, 0)[1] == 594 - 22     # mirrored: 22 mm from the back face
+
+
+def test_unknown_stock_is_a_model_error(catalog):
+    with pytest.raises(ModelError):
+        resolve(Design("t", "t", [Board("x", "no-such-stock", 100)]), catalog)
+
+
+def test_touching_parts_are_fine_overlapping_parts_collide(catalog):
+    a = Board("a", "vuren-44x94", 500)
+    touching = Design("t", "t", [a.placed(0, 0, 0), a.placed(0, 44, 0)])
+    assert "collision" not in codes(run_checks(touching, resolve(touching, catalog)))
+    overlapping = Design("t", "t", [a.placed(0, 0, 0), a.placed(0, 20, 0)])
+    assert "collision" in codes(run_checks(overlapping, resolve(overlapping, catalog)))
+
+
+def test_a_notch_makes_room_for_another_part(catalog):
+    leg = Board("leg", "vuren-44x94", 400, axis="z", wide="y")
+    plain = Panel("shelf", "plywood-pine-18", (600, 300), at=(0, 0, 100))
+    notched = Panel("shelf", "plywood-pine-18", (600, 300), at=(0, 0, 100), notches=[Notch(0, 44, 94)])
+    bad = Design("t", "t", [leg, plain])
+    good = Design("t", "t", [leg, notched])
+    assert "collision" in codes(run_checks(bad, resolve(bad, catalog)))
+    assert "collision" not in codes(run_checks(good, resolve(good, catalog)))
+
+
+def test_envelope_and_stock_fit(catalog):
+    too_long = Design("t", "t", [Board("beam", "vuren-44x94", 5000)], envelope=(1000, 1000, 1000))
+    found = codes(run_checks(too_long, resolve(too_long, catalog)))
+    assert "too-long" in found and "envelope" in found
+    too_big = Design("t", "t", [Panel("top", "plywood-pine-18", (2500, 1300))])
+    assert "too-big-for-sheet" in codes(run_checks(too_big, resolve(too_big, catalog)))
+
+
+def test_hole_outside_part_is_reported(catalog):
+    d = Design("t", "t", [Board("a", "vuren-44x94", 300, holes=[Hole(400, 20)])])
+    assert "hole-outside" in codes(run_checks(d, resolve(d, catalog)))
+
+
+def test_cutlist_groups_identical_parts(catalog):
+    leg = Board("leg", "vuren-44x94", 800, axis="z")
+    rail = Board("rail", "vuren-44x94", 600)
+    d = Design("t", "t", [leg.placed(0, 0, 0), leg.placed(500, 0, 0), rail.placed(44, 0, 700),
+                          Board("rail", "vuren-44x94", 650, at=(44, 300, 700))])
+    rows = build_cutlist(resolve(d, catalog))
+    assert [(r.ref, r.name, r.qty, r.length) for r in rows] == [(1, "leg", 2, 800), (2, "rail", 1, 600), (3, "rail", 1, 650)]
+    assert sum(r.qty for r in rows) == len(d.parts)
+    assert cutlist_csv(rows).splitlines()[1] == "1,leg,2,800,94,44,vuren-44x94,"
+
+
+def test_pack_lengths_counts_kerf_and_end_trim():
+    # 2700 board, 10 trim -> 2690 usable. Two 1343.5 pieces need 2687 + one 3 mm kerf = 2690: fits exactly.
+    assert pack_lengths([1343.5, 1343.5], 2700, kerf=3, end_trim=10) == [[1343.5, 1343.5]]
+    # one millimetre more and the second piece needs another board
+    assert len(pack_lengths([1344.5, 1343.5], 2700, kerf=3, end_trim=10)) == 2
+    assert pack_lengths([2695], 2700, kerf=3, end_trim=10) is None
+
+
+def test_plan_boards_prefers_cheapest_plan(catalog):
+    stock = catalog.get("vuren-44x69")
+    plan = plan_boards(stock, [1300, 1300, 1300, 1300], kerf=3, end_trim=10)
+    # 2700 @ 4.85 takes two pieces per board -> 2 boards = 9.70; 3000 @ 5.40 also 2 boards = 10.80
+    assert (plan.buy_length, plan.count) == (2700, 2)
+    assert plan.cost == pytest.approx(9.70)
+
+
+def test_pack_sheets_counts_sheets():
+    sheet = (2440, 1220)
+    assert pack_sheets([(1200, 600)] * 4, sheet, kerf=3) == 1
+    assert pack_sheets([(2440, 1220), (300, 300)], sheet, kerf=3) == 2
+    # 1280×680 beside a 1200×600 turned on end: only found when rotation is tried
+    assert pack_sheets([(1280, 680), (1200, 600)], sheet, kerf=3) == 1
+    assert pack_sheets([(2500, 600)], sheet, kerf=3) is None
+
+
+def test_bom_totals_only_priced_lines(catalog):
+    from woodkit import Hardware
+    d = Design("t", "t", [Board("rail", "vuren-44x94", 1200), Panel("top", "plywood-pine-18", (1200, 600))],
+               hardware=[Hardware("caster-100-brake-150kg", 4), Hardware("screw-5x80", 10)])
+    bom = build_bom(d, build_cutlist(resolve(d, catalog)), catalog)
+    assert bom.total == pytest.approx(7.20 + 31.45 + 4 * 18.15)
+    assert bom.unpriced == 1
+
+
+def test_drawings_and_scad_are_generated(catalog):
+    leg = Board("leg", "vuren-44x94", 800, axis="z", wide="y", holes=[Hole(-25, 22, d=5), Hole(100, 20, d=6, face="edge")])
+    shelf = Panel("shelf", "plywood-pine-18", (600, 300), at=(0, 0, 100), notches=[Notch(0, 44, 94)])
+    d = Design("t", "Test", [leg, shelf])
+    parts = resolve(d, catalog)
+    rows = build_cutlist(parts)
+    front = view_svg(d, parts, "front")
+    assert front.startswith("<svg") and ">600<" in front and ">800<" in front
+    sheet = part_svg(rows[0], d)
+    assert "Edge view" in sheet and ">775<" in sheet and "Ø5" in sheet
+    shelf_sheet = part_svg(rows[1], d)
+    # the notched corner is cut away: the outline starts at the notch, not at the corner
+    assert 'points="0,206 44,206 44,300 600,300 600,0 0,0"' in shelf_sheet
+    scad = emit_scad(d, parts, rows, "x/design.py")
+    assert "module part_1()" in scad and "multmatrix" in scad and scad.count("part_2();") == 1

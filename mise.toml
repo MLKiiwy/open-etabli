@@ -1,0 +1,32 @@
+# Project toolchain. `scripts/install.sh` runs `mise install` and sets up the rest.
+# OpenSCAD and poppler are not available through mise; the install script handles them.
+
+[tools]
+python = "3.13"
+uv = "0.14"
+resvg = "0.51"   # SVG -> PNG, so drawings can be looked at without a browser
+typst = "0.15"   # assembles the plan-pack PDF (used from the next milestone on)
+
+[tasks.setup]
+description = "Install everything this repo needs (safe to re-run)"
+run = "scripts/install.sh"
+
+[tasks.doctor]
+description = "Check the toolchain and the skill links"
+run = "scripts/doctor.sh"
+
+[tasks.test]
+description = "Run the unit tests"
+run = "uv run pytest -q"
+
+[tasks.build]
+description = "Validate a project and generate its plan pack: mise run build <project>"
+run = "uv run python -m woodkit build"
+
+[tasks.check]
+description = "Validate a project without writing files: mise run check <project>"
+run = "uv run python -m woodkit check"
+
+[tasks.preview]
+description = "Render the SVG drawings of a project to PNG in build/: mise run preview <project>"
+run = "uv run python -m woodkit preview"

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="493" viewBox="-194.6 -237.97 1351.08 475.99" font-family="Helvetica, Arial, sans-serif">
+<rect x="-194.6" y="-237.97" width="1351.08" height="475.99" fill="#ffffff"/>
+<polygon points="0,69 1112,69 1112,0 0,0" fill="#f6ead4" stroke="#1a1a1a" stroke-width="3.89" stroke-linejoin="round"/>
+<line x1="0" y1="82.34" x2="0" y2="193.54" stroke="#1f5fa8" stroke-width="1.67"/>
+<line x1="1112" y1="82.34" x2="1112" y2="193.54" stroke="#1f5fa8" stroke-width="1.67"/>
+<line x1="0" y1="180.2" x2="1112" y2="180.2" stroke="#1f5fa8" stroke-width="2.22"/>
+<polygon points="0,180.2 22.24,186.32 22.24,174.08" fill="#1f5fa8"/>
+<polygon points="1112,180.2 1089.76,174.08 1089.76,186.32" fill="#1f5fa8"/>
+<text x="556" y="170.19" font-size="28.91" text-anchor="middle" fill="#1f5fa8" font-weight="normal">1112</text>
+<line x1="-13.34" y1="0" x2="-124.54" y2="0" stroke="#1f5fa8" stroke-width="1.67"/>
+<line x1="-13.34" y1="69" x2="-124.54" y2="69" stroke="#1f5fa8" stroke-width="1.67"/>
+<line x1="-111.2" y1="0" x2="-111.2" y2="69" stroke="#1f5fa8" stroke-width="2.22"/>
+<polygon points="-111.2,0 -117.32,22.24 -105.08,22.24" fill="#1f5fa8"/>
+<polygon points="-111.2,69 -105.08,46.76 -117.32,46.76" fill="#1f5fa8"/>
+<text x="-121.21" y="34.5" font-size="28.91" text-anchor="middle" fill="#1f5fa8" font-weight="normal" transform="rotate(-90 -121.21 34.5)">69</text>
+<text x="0" y="-55.6" font-size="27.8" text-anchor="start" fill="#444444" font-weight="normal">Thickness 44 mm. Dimensions in mm.</text>
+<text x="0" y="-95.63" font-size="27.8" text-anchor="start" fill="#444444" font-weight="normal">1112 × 69 × 44 mm — cut from planed spruce 44×69 (vuren-44x69)</text>
+<text x="0" y="-146.78" font-size="46.7" text-anchor="start" fill="#1a1a1a" font-weight="bold">Part 4 — shelf rail (×2)</text>
+</svg>
