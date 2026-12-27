@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="744" viewBox="-205 -286 1245 662" font-family="Helvetica, Arial, sans-serif">
+<rect x="-205" y="-286" width="1245" height="662" fill="#ffffff"/>
+<polygon points="0,94 1000,94 1000,0 0,0" fill="#f6ead4" stroke="#1a1a1a" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="647" cy="47" r="5" fill="#ffffff" stroke="#1a1a1a" stroke-width="3"/>
+<line x1="635" y1="47" x2="659" y2="47" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="647" y1="35" x2="647" y2="59" stroke="#1a1a1a" stroke-width="1.2"/>
+<line x1="0" y1="106" x2="0" y2="236" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="647" y1="106" x2="647" y2="236" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="0" y1="224" x2="647" y2="224" stroke="#1f5fa8" stroke-width="2"/>
+<polygon points="0,224 20,229.5 20,218.5" fill="#1f5fa8"/>
+<polygon points="647,224 627,218.5 627,229.5" fill="#1f5fa8"/>
+<text x="323.5" y="215" font-size="26" text-anchor="middle" fill="#1f5fa8" font-weight="normal">647</text>
+<line x1="647" y1="106" x2="647" y2="236" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="1000" y1="106" x2="1000" y2="236" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="647" y1="224" x2="1000" y2="224" stroke="#1f5fa8" stroke-width="2"/>
+<polygon points="647,224 667,229.5 667,218.5" fill="#1f5fa8"/>
+<polygon points="1000,224 980,218.5 980,229.5" fill="#1f5fa8"/>
+<text x="823.5" y="215" font-size="26" text-anchor="middle" fill="#1f5fa8" font-weight="normal">353</text>
+<line x1="0" y1="106" x2="0" y2="336" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="1000" y1="106" x2="1000" y2="336" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="0" y1="324" x2="1000" y2="324" stroke="#1f5fa8" stroke-width="2"/>
+<polygon points="0,324 20,329.5 20,318.5" fill="#1f5fa8"/>
+<polygon points="1000,324 980,318.5 980,329.5" fill="#1f5fa8"/>
+<text x="500" y="315" font-size="26" text-anchor="middle" fill="#1f5fa8" font-weight="normal">1000</text>
+<line x1="-12" y1="0" x2="-142" y2="0" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="-12" y1="94" x2="-142" y2="94" stroke="#1f5fa8" stroke-width="1.5"/>
+<line x1="-130" y1="0" x2="-130" y2="94" stroke="#1f5fa8" stroke-width="2"/>
+<polygon points="-130,0 -135.5,20 -124.5,20" fill="#1f5fa8"/>
+<polygon points="-130,94 -124.5,74 -135.5,74" fill="#1f5fa8"/>
+<text x="-139" y="47" font-size="26" text-anchor="middle" fill="#1f5fa8" font-weight="normal" transform="rotate(-90 -139 47)">94</text>
+<text x="0" y="-50" font-size="25" text-anchor="start" fill="#444444" font-weight="normal">Thickness 44 mm. Dimensions in mm.</text>
+<text x="0" y="-86" font-size="25" text-anchor="start" fill="#444444" font-weight="normal">Ø10: at 47 mm from the lower edge of the drawing</text>
+<text x="0" y="-122" font-size="25" text-anchor="start" fill="#444444" font-weight="normal">1× Ø10 through, in the face — wing pin, drilled in place</text>
+<text x="0" y="-158" font-size="25" text-anchor="start" fill="#444444" font-weight="normal">1000 × 94 × 44 mm — cut from planed spruce 44×94 (vuren-44x94)</text>
+<text x="0" y="-204" font-size="42" text-anchor="start" fill="#1a1a1a" font-weight="bold">Part 12 — wing arm (×4)</text>
+</svg>

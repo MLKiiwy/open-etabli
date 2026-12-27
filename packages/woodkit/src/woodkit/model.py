@@ -51,6 +51,21 @@ class Notch:
 
 
 @dataclass(frozen=True)
+class Cutout:
+    """A rectangular opening inside a part, through the full thickness.
+
+    x, y: its corner nearest the part's start, along the length and across the width.
+    length, width: its size along the part's length and width.
+    """
+
+    x: float
+    y: float
+    length: float
+    width: float
+    note: str = ""
+
+
+@dataclass(frozen=True)
 class Part:
     """One piece of wood, placed in the assembly.
 
@@ -69,6 +84,7 @@ class Part:
     wide: str | None = None
     holes: tuple[Hole, ...] = ()
     notches: tuple[Notch, ...] = ()
+    cutouts: tuple[Cutout, ...] = ()
     kind: str = "board"
     step: int = 1
     explode: Vec | None = None
@@ -98,7 +114,7 @@ def Panel(name: str, stock: str, size: tuple[float, float], **kw) -> Part:
 
 
 def _tupled(kw: dict) -> dict:
-    for key in ("holes", "notches"):
+    for key in ("holes", "notches", "cutouts"):
         if key in kw:
             kw[key] = tuple(kw[key])
     if "at" in kw:
@@ -117,6 +133,28 @@ class Hardware:
     key: str
     qty: int = 1
     note: str = ""
+
+
+@dataclass(frozen=True)
+class Fixture:
+    """A bought item shown in the drawings and renders as a plain grey box: a caster, a vise.
+
+    It is there to be seen. It is not cut, not counted, and not checked for collisions.
+    at: its minimum corner. size: its extent along X, Y and Z.
+    """
+
+    name: str
+    at: Vec
+    size: Vec
+    step: int = 1
+
+    @property
+    def lo(self) -> Vec:
+        return tuple(float(v) for v in self.at)  # type: ignore[return-value]
+
+    @property
+    def hi(self) -> Vec:
+        return tuple(float(a) + float(s) for a, s in zip(self.at, self.size))  # type: ignore[return-value]
 
 
 @dataclass(frozen=True)
@@ -142,10 +180,12 @@ class Design:
     parts: list[Part]
     hardware: list[Hardware] = field(default_factory=list)
     envelope: Vec | None = None  # maximum outer size (x, y, z); checked, not enforced
+    ground: float | None = None  # Z of the floor, when the wood starts above it (casters, feet)
     kerf: float = 3.0  # saw blade width lost at every cut
     end_trim: float = 10.0  # allowance per bought board for squaring a rough end
     dims: list[Dim] = field(default_factory=list)
     notes: list[str] = field(default_factory=list)
+    fixtures: list[Fixture] = field(default_factory=list)
 
 
 # --- resolved geometry -------------------------------------------------------
@@ -207,8 +247,12 @@ class Resolved:
         return cleaned
 
     def notch_boxes(self) -> list[tuple[Vec, Vec]]:
-        """World-space boxes removed by the notches."""
+        """World-space boxes removed by the notches and cut-outs."""
         boxes = []
+        for c in self.part.cutouts:
+            a = self.to_world(c.x, c.y, 0.0)
+            b = self.to_world(c.x + c.length, c.y + c.width, self.thickness)
+            boxes.append((tuple(map(min, a, b)), tuple(map(max, a, b))))
         for n in self.part.notches:
             x0, x1 = self.notch_span(n)
             w0, w1 = (0.0, n.depth) if n.side == "near" else (self.width - n.depth, self.width)

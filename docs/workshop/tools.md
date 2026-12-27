@@ -12,7 +12,7 @@ What each tool is for and whether it is worth having is in [tool-guide.md](tool-
 
 | Tool (EN) | FR | NL | Status | Notes |
 |---|---|---|---|---|
-| Circular saw | scie circulaire | cirkelzaag | owned | Main cutting tool. Blade diameter, cut depth and whether it has a riving knife: to record |
+| Circular saw | scie circulaire | cirkelzaag | owned | Main cutting tool. Standard size, blade 160–190 mm. Exact diameter, cut depth and whether it has a riving knife: to record |
 | Jigsaw | scie sauteuse | decoupeerzaag | owned | Curves, notches, cut-outs |
 | Sander | ponceuse | schuurmachine | owned | Type (random-orbit / sheet / belt) to record |
 | Drill / driver | perceuse-visseuse | accuboormachine | owned | Needed for every screwed joint. Corded or cordless, chuck size: to record |
@@ -20,7 +20,7 @@ What each tool is for and whether it is worth having is in [tool-guide.md](tool-
 | Miter saw | scie à onglet | afkortzaag, verstekzaag | wishlist | Not owned. When bought, record footprint and table height so the bench can host it |
 | Table saw | scie sur table | tafelzaag | not owned | Not planned. See the cutting section of the workbench spec |
 | Plunge saw + guide rail | scie plongeante sur rail | invalzaag met geleiderail | wishlist | First cutting upgrade to consider |
-| Shop vacuum / dust extractor | aspirateur d'atelier | bouwstofzuiger | to confirm | |
+| Shop vacuum / dust extractor | aspirateur d'atelier | bouwstofzuiger | wishlist | Not owned; purchase planned. The workbench keeps a space for it |
 
 ## Workholding
 

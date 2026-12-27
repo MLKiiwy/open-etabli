@@ -11,7 +11,7 @@ conditions, no address, no photos.
 | Width available | 2700 mm maximum |
 | Depth available | 1000 mm maximum |
 | Height available | to record |
-| Floor | to record (paving, concrete, slope, drainage channel?) |
+| Floor | Smooth and flat; no marked joints, slope or threshold |
 | Power | to record (socket distance, outdoor-rated, RCD-protected?) |
 | Lighting | to record |
 

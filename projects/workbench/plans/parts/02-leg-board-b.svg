@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="663" viewBox="-121.98 -148.75 740.77 351.04" font-family="Helvetica, Arial, sans-serif">
+<rect x="-121.98" y="-148.75" width="740.77" height="351.04" fill="#ffffff"/>
+<polygon points="0,94 595,94 595,0 0,0" fill="#f6ead4" stroke="#1a1a1a" stroke-width="2.08" stroke-linejoin="round"/>
+<line x1="0" y1="101.14" x2="0" y2="178.49" stroke="#1f5fa8" stroke-width="0.89"/>
+<line x1="595" y1="101.14" x2="595" y2="178.49" stroke="#1f5fa8" stroke-width="0.89"/>
+<line x1="0" y1="171.35" x2="595" y2="171.35" stroke="#1f5fa8" stroke-width="1.19"/>
+<polygon points="0,171.35 11.9,174.62 11.9,168.08" fill="#1f5fa8"/>
+<polygon points="595,171.35 583.1,168.08 583.1,174.62" fill="#1f5fa8"/>
+<text x="297.5" y="166" font-size="15.47" text-anchor="middle" fill="#1f5fa8" font-weight="normal">595</text>
+<line x1="-7.14" y1="0" x2="-84.49" y2="0" stroke="#1f5fa8" stroke-width="0.89"/>
+<line x1="-7.14" y1="94" x2="-84.49" y2="94" stroke="#1f5fa8" stroke-width="0.89"/>
+<line x1="-77.35" y1="0" x2="-77.35" y2="94" stroke="#1f5fa8" stroke-width="1.19"/>
+<polygon points="-77.35,0 -80.62,11.9 -74.08,11.9" fill="#1f5fa8"/>
+<polygon points="-77.35,94 -74.08,82.1 -80.62,82.1" fill="#1f5fa8"/>
+<text x="-82.71" y="47" font-size="15.47" text-anchor="middle" fill="#1f5fa8" font-weight="normal" transform="rotate(-90 -82.71 47)">94</text>
+<text x="0" y="-29.75" font-size="14.88" text-anchor="start" fill="#444444" font-weight="normal">Thickness 44 mm. Dimensions in mm.</text>
+<text x="0" y="-51.17" font-size="14.88" text-anchor="start" fill="#444444" font-weight="normal">one board shorter; a wing arm rests on it</text>
+<text x="0" y="-72.59" font-size="14.88" text-anchor="start" fill="#444444" font-weight="normal">595 × 94 × 44 mm — cut from planed spruce 44×94 (vuren-44x94)</text>
+<text x="0" y="-99.96" font-size="24.99" text-anchor="start" fill="#1a1a1a" font-weight="bold">Part 2 — leg board B (×4)</text>
+</svg>

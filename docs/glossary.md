@@ -57,6 +57,8 @@ general retail vocabulary; correct it when a shop uses another word.
 | notch | entaille | inkeping, uitsparing |
 | pilot hole | avant-trou | voorboorgat |
 | countersink | fraisage | verzinken |
+| spade bit | mèche plate | speedboor |
+| drill guide | guide de perçage | boorgeleider |
 | kerf (saw cut width) | trait de scie | zaagsnede |
 
 ## Fasteners and hardware
@@ -91,6 +93,7 @@ general retail vocabulary; correct it when a shop uses another word.
 | Japanese pull saw | scie japonaise | Japanse trekzaag |
 | router | défonceuse | bovenfrees |
 | router table | table de défonceuse | freestafel |
+| router insert plate | plaque d'insertion | inlegplaat |
 | electric hand planer | rabot électrique | elektrische schaaf |
 | jointer | dégauchisseuse | vlakbank |
 | thicknesser | raboteuse | vandiktebank |
@@ -124,6 +127,7 @@ general retail vocabulary; correct it when a shop uses another word.
 | bench top | plateau | werkblad |
 | vise | étau | bankschroef |
 | front vise (woodworking) | presse d'établi | voortang |
+| vise jaw | mors | bek |
 | bench dog | butée d'établi | bankhaak |
 | dog hole | trou de butée | bankhaakgat |
 | holdfast | valet d'établi | klemhaak |

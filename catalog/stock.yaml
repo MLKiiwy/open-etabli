@@ -158,11 +158,60 @@ hardware:
     offers:
       - {supplier: toolstation, price: 14.99, checked: 2026-12-27, verified: true,
          url: "https://www.toolstation.nl/search?q=zwenkwiel+rem"}
-  screw-4x40:
-    name: {en: "wood screw 4×40 mm, torx, coated", nl: "spaanplaatschroef 4×40 torx", fr: "vis à bois 4×40 torx"}
-    offers:
-      - {supplier: wovar, price: null, checked: 2026-12-27, verified: false, url: "https://www.wovar.nl/"}
   screw-5x80:
-    name: {en: "wood screw 5×80 mm, torx, coated", nl: "spaanplaatschroef 5×80 torx", fr: "vis à bois 5×80 torx"}
+    name: {en: "wood screws 5×80 mm, torx, zinc-plated, box of 200", nl: "spaanplaatschroeven verzinkt 5×80 mm, 200 stuks", fr: "vis à bois 5×80 mm torx zinguées, boîte de 200"}
+    note: "Zinc-plated; the page states no outdoor class. Stainless A2 is also sold (price not checked)."
+    offers:
+      - {supplier: wovar, price: 12.99, checked: 2026-12-27, verified: true,
+         url: "https://www.wovar.nl/spaanplaatschroeven-verzinkt-5x80mm/"}
+  screw-5x40:
+    name: {en: "wood screws 5×40 mm, torx, zinc-plated, full thread, box of 200", nl: "spaanplaatschroeven verzinkt 5×40 mm, 200 stuks", fr: "vis à bois 5×40 mm torx zinguées, boîte de 200"}
+    offers:
+      - {supplier: wovar, price: 6.99, checked: 2026-12-27, verified: true,
+         url: "https://www.wovar.nl/spaanplaatschroeven-verzinkt-5x40mm/"}
+  screw-4x40:
+    name: {en: "wood screws 4×40 mm, torx, zinc-plated, box of 200", nl: "spaanplaatschroeven verzinkt 4×40 mm, 200 stuks", fr: "vis à bois 4×40 mm torx zinguées, boîte de 200"}
+    offers:
+      - {supplier: wovar, price: 4.69, checked: 2026-12-27, verified: true,
+         url: "https://www.wovar.nl/spaanplaatschroeven-verzinkt-4x40mm/"}
+  screw-4x30:
+    name: {en: "wood screws 4×30 mm, torx, zinc-plated, box of 200", nl: "spaanplaatschroeven verzinkt 4×30 mm, 200 stuks", fr: "vis à bois 4×30 mm torx zinguées, boîte de 200"}
+    note: "Size not looked up yet: no price seen."
     offers:
       - {supplier: wovar, price: null, checked: 2026-12-27, verified: false, url: "https://www.wovar.nl/"}
+  screw-3.5x16:
+    name: {en: "wood screws 3.5×16 mm, torx, zinc-plated, full thread, box of 200", nl: "voldraadschroeven verzinkt 3,5×16 mm, 200 stuks", fr: "vis à bois 3,5×16 mm torx zinguées, boîte de 200"}
+    offers:
+      - {supplier: wovar, price: 3.49, checked: 2026-12-27, verified: true,
+         url: "https://www.wovar.nl/voldraadschroeven-verzinkt-35x16mm/"}
+  bolt-m10x120:
+    name: {en: "carriage bolts M10×120 with nut, galvanised, pack of 25", nl: "slotbouten met moer M10×120 verzinkt, 25 stuks", fr: "boulons poêliers M10×120 avec écrou, zingués, lot de 25"}
+    offers:
+      - {supplier: hornbach, price: 11.95, checked: 2026-12-27, verified: true,
+         url: "https://www.hornbach.nl/p/reyher-slotbout-met-moer-10x120-mm-din-603-galv-verzinkt-25-stuks/10510104/"}
+      - {supplier: wovar, price: 22.99, checked: 2026-12-27, verified: true, note: "pack of 50",
+         url: "https://www.wovar.nl/slotbouten-verzinkt-10x120mm"}
+  vise-front-small:
+    name: {en: "small front vise hardware, cast-iron carriage, 180 mm plate", nl: "voortang-mechaniek klein, gietijzer, plaat 180 mm", fr: "presse frontale d'établi petite, corps en fonte, platine 180 mm"}
+    note: "Screw and two guide rods with a steel front plate; the wooden jaw is made. Plate 180×44×10, rods Ø14 at 150 mm centres, screw Ø24, 300 mm from plate to rod ends, carriage 80 mm deep and 42 mm high. Dimensions read from the shop's annotated photograph; the shop advises having the part in hand before building. Shipped from Germany (9.90 to NL, not in this price)."
+    offers:
+      - {supplier: feinewerkzeuge, price: 70.32, checked: 2026-12-27, verified: true, note: "reduced from 87.90",
+         url: "https://www.feinewerkzeuge.de/Kleine-Vorderzange/307757"}
+  vise-handle:
+    name: {en: "vise handle (tommy bar)", nl: "bankschroefhendel", fr: "levier de presse"}
+    note: "The cheapest handle listed as an accessory on the vise page. The page does not say a handle comes with the vise. Its socket is 29–30 mm; check the handle fits."
+    offers:
+      - {supplier: feinewerkzeuge, price: 14.90, checked: 2026-12-27, verified: true,
+         url: "https://www.feinewerkzeuge.de/Kleine-Vorderzange/307757"}
+  bench-dogs-20:
+    name: {en: "bench dogs Ø20 mm, set of 4 (Bessey BH-MFT)", nl: "bankhaken Ø20 mm, set van 4", fr: "butées d'établi Ø20 mm, jeu de 4"}
+    note: "For tops at least 19 mm thick. Shipped from Germany; shipping not in this price."
+    offers:
+      - {supplier: sautershop, price: 12.36, checked: 2026-12-27, verified: true,
+         url: "https://www.sautershop.com/en-int/bessey-bench-dog-set-bh-mft-be-bh-mft"}
+  glue-d4:
+    name: {en: "waterproof wood glue D4, 946 ml (Titebond III)", nl: "houtlijm watervast D4, 946 ml", fr: "colle à bois D4, 946 ml"}
+    note: "PVA; open time 10 minutes at most. Shipped from Germany; shipping not in this price."
+    offers:
+      - {supplier: sautershop, price: 24.85, checked: 2026-12-27, verified: true,
+         url: "https://www.sautershop.com/en-int/titebond-iii-ultimate-wood-glue-946-ml-i-123-1415"}

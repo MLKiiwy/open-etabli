@@ -15,6 +15,9 @@ INK = "#1a1a1a"
 DIM = "#1f5fa8"
 BOARD_FILL = "#f6ead4"
 PANEL_FILL = "#eef0ea"
+FIXTURE_FILL = "#c9ced6"
+HIDDEN = "#7a7a7a"
+VIEW_MIN_HOLE = 8  # mm; smaller holes (screws) are left off the assembly views
 FONT = "Helvetica, Arial, sans-serif"
 
 # view name -> (horizontal axis, vertical axis, depth axis, which end of the depth axis is near)
@@ -118,8 +121,11 @@ class Sketch:
             for x, y in ((xa, ya), (xb, yb)):
                 self.line(x - t, y + t, x + t, y - t, stroke=DIM, width=0.3)
 
-    def dim_h(self, xa, xb, y_edge, row, label=None):
-        """Horizontal dimension below a geometry edge at y_edge."""
+    def dim_h(self, xa, xb, y_edge, row, label=None, below=False):
+        """Horizontal dimension below a geometry edge at y_edge.
+
+        below: put a cramped label under the dimension line instead of above it.
+        """
         u = self.u
         y = y_edge + (self.GAP + self.STEP * row) * u
         for x in (xa, xb):
@@ -127,8 +133,11 @@ class Sketch:
         self.line(xa, y, xb, y, stroke=DIM, width=0.2)
         self._ends(min(xa, xb), y, max(xa, xb), y, True)
         text = label or _label(abs(xb - xa))
-        lift = 3.0 * u if self._cramped(text, abs(xb - xa)) else 0.9 * u
-        self.text((xa + xb) / 2, y - lift, text, fill=DIM)
+        cramped = self._cramped(text, abs(xb - xa))
+        if cramped and below:
+            self.text((xa + xb) / 2, y + 3.5 * u, text, fill=DIM)
+        else:
+            self.text((xa + xb) / 2, y - (3.0 * u if cramped else 0.9 * u), text, fill=DIM)
 
     def dim_v(self, ya, yb, x_edge, row, label=None):
         """Vertical dimension to the left of a geometry edge at x_edge."""
@@ -143,8 +152,12 @@ class Sketch:
         self.text(x - lift, (ya + yb) / 2, text, fill=DIM, rotate=-90)
 
     def chain_h(self, stations, y_edge, row):
+        # Neighbouring short spans get their labels alternately above and below the line.
+        below = False
         for a, b in zip(stations, stations[1:]):
-            self.dim_h(a, b, y_edge, row)
+            cramped = self._cramped(_label(abs(b - a)), abs(b - a))
+            below = cramped and not below
+            self.dim_h(a, b, y_edge, row, below=below)
 
     def chain_v(self, stations, x_edge, row):
         for a, b in zip(stations, stations[1:]):
@@ -179,20 +192,51 @@ def _stations(values, lo: float, hi: float) -> list[float]:
 def view_svg(design: Design, parts: list[Resolved], view: str) -> str:
     ih, iv, idepth, near = VIEWS[view]
     lo, hi = bounds(parts)
+    floor = design.ground if (iv == 2 and design.ground is not None) else None
+    if floor is not None:
+        lo = (lo[0], lo[1], min(lo[2], floor))
     width, height = hi[ih] - lo[ih], hi[iv] - lo[iv]
     sk = Sketch(unit=max(width, height) / 90)
     u = sk.u
 
+    # Seen from the right, the front of the piece (small Y) is on the right of the drawing.
+    flip = view == "side"
+
     def X(h):  # model -> drawing
-        return h - lo[ih]
+        return hi[ih] - h if flip else h - lo[ih]
+
+    def XL(a, b):  # left edge of a span given in model coordinates
+        return min(X(a), X(b))
 
     def Y(v):
         return hi[iv] - v
 
-    ordered = sorted(parts, key=(lambda r: -r.lo[idepth]) if near == "low" else (lambda r: r.hi[idepth]))
-    for r in ordered:
-        fill = PANEL_FILL if r.part.kind == "panel" else BOARD_FILL
-        sk.rect(X(r.lo[ih]), Y(r.hi[iv]), r.hi[ih] - r.lo[ih], r.hi[iv] - r.lo[iv], fill=fill)
+    boxes = [(r.lo, r.hi, PANEL_FILL if r.part.kind == "panel" else BOARD_FILL, r) for r in parts]
+    boxes += [(f.lo, f.hi, FIXTURE_FILL, None) for f in design.fixtures]
+    boxes.sort(key=(lambda b: -b[0][idepth]) if near == "low" else (lambda b: b[1][idepth]))
+    for b_lo, b_hi, fill, r in boxes:
+        sk.rect(XL(b_lo[ih], b_hi[ih]), Y(b_hi[iv]), b_hi[ih] - b_lo[ih], b_hi[iv] - b_lo[iv], fill=fill)
+        if r is None or r.e_t[idepth] == 0:
+            continue
+        # A part seen face-on shows its openings and its larger holes; nearer parts paint over them.
+        for c in r.part.cutouts:
+            a, b = r.to_world(c.x, c.y, 0), r.to_world(c.x + c.length, c.y + c.width, 0)
+            sk.rect(XL(a[ih], b[ih]), Y(max(a[iv], b[iv])), abs(b[ih] - a[ih]), abs(b[iv] - a[iv]),
+                    fill="#ffffff", width=0.25)
+        for h in r.part.holes:
+            if h.face == "face" and h.d >= VIEW_MIN_HOLE:
+                w = r.to_world(*r.hole_xy(h), 0)
+                sk.circle(X(w[ih]), Y(w[iv]), h.d / 2, width=0.2)
+    if view == "top":
+        # What is underneath, as dashed outlines: the plan of the frame under the top.
+        dash = f"{_f(1.6 * u)} {_f(1.2 * u)}"
+        for b_lo, b_hi, _, r in boxes:
+            sk.rect(XL(b_lo[ih], b_hi[ih]), Y(b_hi[iv]), b_hi[ih] - b_lo[ih], b_hi[iv] - b_lo[iv],
+                    stroke=HIDDEN, width=0.15, dash=dash)
+
+    if floor is not None:
+        sk.line(-6 * u, hi[iv] - floor, width + 6 * u, hi[iv] - floor, width=0.6)
+        sk.text(width + 6 * u, hi[iv] - floor - 1.2 * u, "floor", size=2.4, anchor="end", fill="#555555")
 
     custom = [d for d in design.dims if d.view == view]
     rows_h = max([d.row for d in custom if AXIS_NAMES.index(d.axis) == ih], default=0)
@@ -248,6 +292,7 @@ def part_svg(row: CutRow, design: Design) -> str:
     r = row.sample
     L, W, T = r.length, r.width, r.thickness
     sk = Sketch(unit=max(max(L, W) / 100, 3.0))
+    sk.STEP = 10.0  # wider rows than on the views: short spans carry labels above and below the line
     u = sk.u
     face_holes = [h for h in r.part.holes if h.face == "face"]
     edge_holes = [h for h in r.part.holes if h.face == "edge"]
@@ -255,24 +300,51 @@ def part_svg(row: CutRow, design: Design) -> str:
     # face view
     fill = PANEL_FILL if r.part.kind == "panel" else BOARD_FILL
     sk.polygon(_outline(r), fill=fill)
+    for c in r.part.cutouts:
+        sk.rect(c.x, W - c.y - c.width, c.length, c.width, fill="#ffffff")
+        sk.line(c.x, W - c.y - c.width, c.x + c.length, W - c.y, width=0.12)
+        sk.line(c.x, W - c.y, c.x + c.length, W - c.y - c.width, width=0.12)
     _hole_view(sk, 0, L, W, face_holes, r)
 
-    xs = [r.hole_xy(h)[0] for h in face_holes]
-    ys = [r.hole_xy(h)[1] for h in face_holes]
+    # One chain of dimensions per kind of feature, so screw holes, dog holes and openings
+    # do not share (and crowd) a single row. The outline comes first, then holes by size.
+    groups: list[tuple[str, list[float], list[float]]] = []
+    xs: list[float] = []
+    ys: list[float] = []
     for n in r.part.notches:
         xs += list(r.notch_span(n))
         ys.append(n.depth if n.side == "near" else W - n.depth)
-    st_x = _stations(xs, 0.0, L)
-    st_y = _stations(ys, 0.0, W)
-    row_x = 1
-    if len(st_x) > 2:
-        sk.chain_h(st_x, W, 1)
-        row_x = 2
+    for c in r.part.cutouts:
+        xs += [c.x, c.x + c.length]
+        ys += [c.y, c.y + c.width]
+    if xs or ys:
+        groups.append(("", xs, ys))
+    for d in sorted({h.d for h in face_holes}, reverse=True):
+        same = [h for h in face_holes if h.d == d]
+        groups.append((f"Ø{_label(d)}", [r.hole_xy(h)[0] for h in same], [r.hole_xy(h)[1] for h in same]))
+    labelled = len(groups) > 1
+    narrow = W < 14 * u      # a long board drawn thin: no room for a chain across its width
+    across_notes: list[str] = []
+    row_x = row_y = 1
+    for label, gx, gy in groups:
+        st_x = _stations(gx, 0.0, L)
+        st_y = _stations(gy, 0.0, W)
+        if len(st_x) > 2:
+            sk.chain_h(st_x, W, row_x)
+            if labelled and label:
+                sk.text(L + 2.5 * u, W + (sk.GAP + sk.STEP * row_x) * u + 0.9 * u, label,
+                        size=2.2, anchor="start", fill=DIM)
+            row_x += 1
+        if len(st_y) > 2 and narrow:
+            what = label or "outline"
+            across_notes.append(f"{what}: at " + ", ".join(_label(y) for y in st_y[1:-1])
+                                + " mm from the lower edge of the drawing")
+        elif len(st_y) > 2:
+            sk.chain_v([W - y for y in st_y], 0, row_y)
+            if labelled and label:
+                sk.text(-(sk.GAP + sk.STEP * row_y) * u, W + 3.2 * u, label, size=2.2, fill=DIM)
+            row_y += 1
     sk.dim_h(0, L, W, row_x)
-    row_y = 1
-    if len(st_y) > 2:
-        sk.chain_v([W - y for y in st_y], 0, 1)
-        row_y = 2
     sk.dim_v(0, W, 0, row_y)
     bottom = W + (sk.GAP + sk.STEP * row_x + 2) * u
 
@@ -304,6 +376,10 @@ def part_svg(row: CutRow, design: Design) -> str:
     for (n_len, n_depth, n_side, n_note), count in notch_groups.items():
         lines.append(f"{count}× notch {_label(n_len)} × {_label(n_depth)} on the {n_side} edge"
                      + (f" — {n_note}" if n_note else ""))
+    lines += across_notes
+    for c in r.part.cutouts:
+        lines.append(f"cut-out {_label(c.length)} × {_label(c.width)}, through"
+                     + (f" — {c.note}" if c.note else ""))
     if row.note:
         lines.append(row.note)
     lines.append(f"Thickness {_label(T)} mm. Dimensions in mm.")

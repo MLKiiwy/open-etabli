@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="633" viewBox="-115.21 -120.27 699.69 316.55" font-family="Helvetica, Arial, sans-serif">
+<rect x="-115.21" y="-120.27" width="699.69" height="316.55" fill="#ffffff"/>
+<polygon points="0,94 562,94 562,0 0,0" fill="#f6ead4" stroke="#1a1a1a" stroke-width="1.97" stroke-linejoin="round"/>
+<line x1="0" y1="100.74" x2="0" y2="173.8" stroke="#1f5fa8" stroke-width="0.84"/>
+<line x1="562" y1="100.74" x2="562" y2="173.8" stroke="#1f5fa8" stroke-width="0.84"/>
+<line x1="0" y1="167.06" x2="562" y2="167.06" stroke="#1f5fa8" stroke-width="1.12"/>
+<polygon points="0,167.06 11.24,170.15 11.24,163.97" fill="#1f5fa8"/>
+<polygon points="562,167.06 550.76,163.97 550.76,170.15" fill="#1f5fa8"/>
+<text x="281" y="162" font-size="14.61" text-anchor="middle" fill="#1f5fa8" font-weight="normal">562</text>
+<line x1="-6.74" y1="0" x2="-79.8" y2="0" stroke="#1f5fa8" stroke-width="0.84"/>
+<line x1="-6.74" y1="94" x2="-79.8" y2="94" stroke="#1f5fa8" stroke-width="0.84"/>
+<line x1="-73.06" y1="0" x2="-73.06" y2="94" stroke="#1f5fa8" stroke-width="1.12"/>
+<polygon points="-73.06,0 -76.15,11.24 -69.97,11.24" fill="#1f5fa8"/>
+<polygon points="-73.06,94 -69.97,82.76 -76.15,82.76" fill="#1f5fa8"/>
+<text x="-78.12" y="47" font-size="14.61" text-anchor="middle" fill="#1f5fa8" font-weight="normal" transform="rotate(-90 -78.12 47)">94</text>
+<text x="0" y="-28.1" font-size="14.05" text-anchor="start" fill="#444444" font-weight="normal">Thickness 44 mm. Dimensions in mm.</text>
+<text x="0" y="-48.33" font-size="14.05" text-anchor="start" fill="#444444" font-weight="normal">562 × 94 × 44 mm — cut from planed spruce 44×94 (vuren-44x94)</text>
+<text x="0" y="-74.18" font-size="23.6" text-anchor="start" fill="#1a1a1a" font-weight="bold">Part 6 — cross rail (×3)</text>
+</svg>

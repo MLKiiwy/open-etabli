@@ -41,9 +41,9 @@ stock per store.
 
 | Supplier | For |
 |---|---|
-| [Wovar](https://www.wovar.nl/) | Screws, bolts, deck screws, wood oil; free delivery from €150 |
+| [Wovar](https://www.wovar.nl/) | Screws, bolts, deck screws, wood oil; delivery €7.95, free from €150 |
 | [Sautershop](https://www.sautershop.com/) | Bench dogs, router and workbench accessories |
-| [feinewerkzeuge.de](https://www.feinewerkzeuge.de/) | Vise hardware, hand tools; ships within the EU |
+| [feinewerkzeuge.de](https://www.feinewerkzeuge.de/) | Vise hardware, hand tools; ships to the Netherlands for €9.90, free from €170, in 5–20 days |
 | [Baptist](https://www.baptist.nl/) (Arnhem) | Woodworking specialist with a workshop-fittings range |
 | HBM Machines, Fraserstore, Amazon.nl, Bol.com | Not checked in detail |
 

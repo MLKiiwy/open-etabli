@@ -24,12 +24,26 @@ A part is an axis-aligned box cut from one stock item.
   thickness. `depth` makes it blind.
 - `Notch(x, length, depth, side)`: a rectangular cut-out from a long edge, `side="near"` (width 0) or
   `"far"`.
+- `Cutout(x, y, length, width)`: a rectangular opening inside a part, through its full thickness;
+  `x`, `y` is its corner nearest the part's start.
+
+Two things in a design are not parts:
+
+- `Design.ground` is the Z of the floor. Set it when the wood starts above the floor (on casters or
+  feet): the height in the report and on the front and side views is then measured from the floor.
+- `Fixture(name, at, size)` is a bought item shown as a plain grey box in the views and renders, so a
+  caster or a vise can be seen in place. It is not cut, not counted in the lists and not checked for
+  collisions; what is bought is listed in `Design.hardware`.
+
+`Hardware(key, qty)` counts catalogue units: screws are sold by the box, so one box is `qty=1` and the
+number of screws used goes in the note.
 
 Limits of the current model, to keep in mind:
 
 - Parts are rectangular. Angled braces, curves and bevels cannot be modelled yet.
 - A notch always goes through the full thickness. Half-laps are not modelled.
-- Assembly views show every part as a plain rectangle; holes and notches appear on the part sheets.
+- Assembly views show every part as a plain rectangle; holes, notches and cut-outs appear on the
+  part sheets.
 - The sheet count in the shopping list comes from a simple packing and is not guaranteed minimal.
 
 ## Stock
@@ -81,7 +95,7 @@ The build stops, writing only `report.json`, if a check reports an error:
 | `envelope` | The design is larger than `Design.envelope` |
 | `too-long` | A board is longer than the longest length sold |
 | `too-big-for-sheet` | A panel does not fit its sheet |
-| `hole-outside`, `hole-too-deep`, `notch-outside` | A feature breaks out of its part |
+| `hole-outside`, `hole-too-deep`, `notch-outside`, `cutout-outside` | A feature breaks out of its part |
 | `ripped-board` (warning) | A board's width differs from its stock, so it must be ripped lengthwise |
 
 What the checks do **not** cover yet: strength, stiffness, tipping, and whether a joint can actually be

@@ -27,9 +27,7 @@ How to cut each board:
 
 | Item | Qty | Each | Cost | Price source |
 |---|---:|---:|---:|---|
-| wood screw 5×80 mm, torx, coated (`screw-5x80`) — frame joints | 24 | — | — | [wovar](https://www.wovar.nl/), 2026-12-27 (unverified) |
-| wood screw 4×40 mm, torx, coated (`screw-4x40`) — top and shelf | 20 | — | — | [wovar](https://www.wovar.nl/), 2026-12-27 (unverified) |
+| wood screws 5×80 mm, torx, zinc-plated, box of 200 (`screw-5x80`) — 24 used: frame joints | 1 | €12.99 | €12.99 | [wovar](https://www.wovar.nl/spaanplaatschroeven-verzinkt-5x80mm/), 2026-12-27 |
+| wood screws 4×40 mm, torx, zinc-plated, box of 200 (`screw-4x40`) — 20 used: top and shelf | 1 | €4.69 | €4.69 | [wovar](https://www.wovar.nl/spaanplaatschroeven-verzinkt-4x40mm/), 2026-12-27 |
 
-**Total of priced lines: €57.90**
-
-Note: 2 line(s) have no price and are not in the total. Check prices in the shop before buying.
+**Total of priced lines: €75.58**

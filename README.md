@@ -16,7 +16,7 @@ Every project here is designed to be:
 
 | Project | Status | Description |
 |---|---|---|
-| [workbench](projects/workbench/) | Spec in review | Mobile workbench on locking casters for a covered outdoor work area |
+| [workbench](projects/workbench/) | Modelled, in design review | Mobile workbench on locking casters for a covered outdoor work area |
 
 ## How it works
 

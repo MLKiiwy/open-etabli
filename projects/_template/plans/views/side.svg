@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1654" viewBox="-165.28 -168.11 1039.46 1227.78" font-family="Helvetica, Arial, sans-serif">
 <rect x="-165.28" y="-168.11" width="1039.46" height="1227.78" fill="#ffffff"/>
-<rect x="40" y="18" width="94" height="832" fill="#f6ead4" stroke="#1a1a1a" stroke-width="3.31"/>
 <rect x="546" y="18" width="94" height="832" fill="#f6ead4" stroke="#1a1a1a" stroke-width="3.31"/>
+<rect x="40" y="18" width="94" height="832" fill="#f6ead4" stroke="#1a1a1a" stroke-width="3.31"/>
 <rect x="134" y="18" width="412" height="94" fill="#f6ead4" stroke="#1a1a1a" stroke-width="3.31"/>
-<rect x="40" y="18" width="44" height="94" fill="#f6ead4" stroke="#1a1a1a" stroke-width="3.31"/>
 <rect x="596" y="18" width="44" height="94" fill="#f6ead4" stroke="#1a1a1a" stroke-width="3.31"/>
-<rect x="40" y="700" width="44" height="69" fill="#f6ead4" stroke="#1a1a1a" stroke-width="3.31"/>
+<rect x="40" y="18" width="44" height="94" fill="#f6ead4" stroke="#1a1a1a" stroke-width="3.31"/>
 <rect x="596" y="700" width="44" height="69" fill="#f6ead4" stroke="#1a1a1a" stroke-width="3.31"/>
-<rect x="40" y="18" width="94" height="832" fill="#f6ead4" stroke="#1a1a1a" stroke-width="3.31"/>
+<rect x="40" y="700" width="44" height="69" fill="#f6ead4" stroke="#1a1a1a" stroke-width="3.31"/>
 <rect x="546" y="18" width="94" height="832" fill="#f6ead4" stroke="#1a1a1a" stroke-width="3.31"/>
+<rect x="40" y="18" width="94" height="832" fill="#f6ead4" stroke="#1a1a1a" stroke-width="3.31"/>
 <rect x="134" y="18" width="412" height="94" fill="#f6ead4" stroke="#1a1a1a" stroke-width="3.31"/>
 <rect x="40" y="682" width="600" height="18" fill="#eef0ea" stroke="#1a1a1a" stroke-width="3.31"/>
 <rect x="0" y="0" width="680" height="18" fill="#eef0ea" stroke="#1a1a1a" stroke-width="3.31"/>
-<line x1="40" y1="861.33" x2="40" y2="955.78" stroke="#1f5fa8" stroke-width="1.42"/>
 <line x1="640" y1="861.33" x2="640" y2="955.78" stroke="#1f5fa8" stroke-width="1.42"/>
-<line x1="40" y1="944.44" x2="640" y2="944.44" stroke="#1f5fa8" stroke-width="1.89"/>
+<line x1="40" y1="861.33" x2="40" y2="955.78" stroke="#1f5fa8" stroke-width="1.42"/>
+<line x1="640" y1="944.44" x2="40" y2="944.44" stroke="#1f5fa8" stroke-width="1.89"/>
 <polygon points="40,944.44 58.89,949.64 58.89,939.25" fill="#1f5fa8"/>
 <polygon points="640,944.44 621.11,939.25 621.11,949.64" fill="#1f5fa8"/>
 <text x="340" y="935.94" font-size="24.56" text-anchor="middle" fill="#1f5fa8" font-weight="normal">600</text>

@@ -7,6 +7,7 @@
     680.0,
     850.0
   ],
+  "height_measured_from": "lowest wood",
   "status": "ok",
   "findings": [
     {
@@ -25,8 +26,8 @@
     "different_parts": 6
   },
   "shopping": {
-    "total_priced_eur": 57.9,
-    "lines_without_price": 2,
+    "total_priced_eur": 75.58,
+    "lines_without_price": 0,
     "unverified_prices": 0
   }
 }

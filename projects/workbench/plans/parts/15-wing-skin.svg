@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1801" viewBox="-153.75 -160.5 813.75 1047" font-family="Helvetica, Arial, sans-serif">
+<rect x="-153.75" y="-160.5" width="813.75" height="1047" fill="#ffffff"/>
+<polygon points="0,750 550,750 550,0 0,0" fill="#eef0ea" stroke="#1a1a1a" stroke-width="2.62" stroke-linejoin="round"/>
+<line x1="0" y1="759" x2="0" y2="856.5" stroke="#1f5fa8" stroke-width="1.12"/>
+<line x1="550" y1="759" x2="550" y2="856.5" stroke="#1f5fa8" stroke-width="1.12"/>
+<line x1="0" y1="847.5" x2="550" y2="847.5" stroke="#1f5fa8" stroke-width="1.5"/>
+<polygon points="0,847.5 15,851.62 15,843.38" fill="#1f5fa8"/>
+<polygon points="550,847.5 535,843.38 535,851.62" fill="#1f5fa8"/>
+<text x="275" y="840.75" font-size="19.5" text-anchor="middle" fill="#1f5fa8" font-weight="normal">550</text>
+<line x1="-9" y1="0" x2="-106.5" y2="0" stroke="#1f5fa8" stroke-width="1.12"/>
+<line x1="-9" y1="750" x2="-106.5" y2="750" stroke="#1f5fa8" stroke-width="1.12"/>
+<line x1="-97.5" y1="0" x2="-97.5" y2="750" stroke="#1f5fa8" stroke-width="1.5"/>
+<polygon points="-97.5,0 -101.62,15 -93.38,15" fill="#1f5fa8"/>
+<polygon points="-97.5,750 -93.38,735 -101.62,735" fill="#1f5fa8"/>
+<text x="-104.25" y="375" font-size="19.5" text-anchor="middle" fill="#1f5fa8" font-weight="normal" transform="rotate(-90 -104.25 375)">750</text>
+<text x="0" y="-37.5" font-size="18.75" text-anchor="start" fill="#444444" font-weight="normal">Thickness 3 mm. Dimensions in mm.</text>
+<text x="0" y="-64.5" font-size="18.75" text-anchor="start" fill="#444444" font-weight="normal">550 × 750 × 3 mm — cut from hardboard 3 mm (hardboard-3)</text>
+<text x="0" y="-99" font-size="31.5" text-anchor="start" fill="#1a1a1a" font-weight="bold">Part 15 — wing skin (×2)</text>
+</svg>

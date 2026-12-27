@@ -29,9 +29,9 @@ Choosing casters:
 
 | Item (EN) | NL | FR | Where |
 |---|---|---|---|
-| Wood screws, torx, coated (4×40, 5×80 …) | spaanplaatschroeven | vis à bois | Wovar (online, free delivery from €150), DIY chains |
+| Wood screws, torx, zinc-plated, boxes of 200 | spaanplaatschroeven | vis à bois | Wovar: 5×80 €12.99, 5×40 €6.99, 4×50 €4.99, 4×40 €4.69, 3.5×16 €3.49. The pages state no outdoor class |
 | Washer-head structural screws | tellerkopschroeven, houtbouwschroeven | vis à tête disque | Wovar; DIY chains (unverified) |
-| Carriage bolts | slotbouten | boulons poêliers | Wovar |
+| Carriage bolts M10×120 with nut, galvanised | slotbouten | boulons poêliers | Hornbach, 25 for €11.95; Wovar, 50 for €22.99 |
 | Pocket-hole screws | pocket-hole schroeven | vis pour perçage en biais | DIY chains, Toolstation (unverified) |
 | Threaded inserts | inschroefmoeren, inslagmoeren | inserts filetés | — |
 
@@ -41,21 +41,46 @@ For outdoor-under-roof use, choose coated or A2 stainless screws.
 
 | Item | Seen | Price |
 |---|---|---|
-| Bench dog set Ø20 mm (Bessey BE-BH-MFT) | Sautershop (sautershop.com; the .nl address does not exist) | about €12 (unverified) |
+| Bench dog set Ø20 mm, four dogs (Bessey BE-BH-MFT), for tops at least 19 mm thick | Sautershop (sautershop.com; the .nl address does not exist) | €12.36 |
 | Dog + clamp sets Ø20 mm | Sauter, Bessey | about €100–170 (unverified) |
-| Cast-iron front vise | feinewerkzeuge.de (ships within the EU) | small €70, large €115 |
+| Front vise hardware, small: cast-iron carriage, steel plate 180×44×10, rods Ø14 at 150 mm, screw Ø24, opening 20–210 mm, about 4 kg. No iron jaws: the wooden jaw is made or bought (€36.72) | feinewerkzeuge.de | €70.32 (reduced from €87.90) |
+| Front vise hardware, medium: plate 230×52×12, rods Ø20 at 150 mm, screw Ø25, 5.2 kg | feinewerkzeuge.de | €98.52 |
+| Front vise hardware, large: plate 265×61×12, rods Ø20, screw Ø28, about 8.6 kg | feinewerkzeuge.de | €115.12 |
+| Vise handle | feinewerkzeuge.de | €14.90–19.47 |
 | Quick-release front vise | feinewerkzeuge.de | €151–347 |
 | Engineer's vise, 125 mm swivel | Hornbach | €44.95 (unverified) |
 | Clamp-on vise | Bol.com | about €46–48 (unverified) |
 | T-track | No Dutch source confirmed. Candidates: Sautershop, Baptist (Arnhem), HBM Machines, Amazon.nl | — |
 
-No Dutch stockist price was found for a woodworking front vise (*voortang*); the specialist shops above
-are the places to check.
+No Dutch stockist price was found for a woodworking front vise (*voortang*), and no iron-jawed vise
+with dimensions that could be checked. The vise dimensions above come from the shop's annotated
+photographs, not from engineering drawings; the shop itself advises having the part in hand before
+building. Neither drawing gives the height of the rods and screw under the mounting face.
+
+## Router insert plates
+
+| Item (EN · NL · FR: insert plate · inlegplaat · plaque d'insertion) | Seen | Price |
+|---|---|---|
+| Aluminium, 298 × 235 × 9 mm, corner radius 19 mm, with levelling screws and two reducing rings (sauter ELP2.0K) | Sautershop | €119.00 (reduced from €150.99) |
+| Plastic, 298 × 235 × 9 mm, three rings, no levelling screws listed (Kreg PRS4038) | Sautershop | €95.19 |
+| Aluminium, 306 × 229 × 9 mm, corner radius 6 mm, with levelling screws (sauter ELP2.0) | Sautershop | €150.99 |
+
+298 × 235 mm is the size the shop sells as "Kreg format" and makes its own plates in. Whether other
+brands share it was not checked.
 
 ## Glue and finish
 
-D3 / D4 wood glue (*houtlijm watervast*), stain, varnish and oil are stocked by all the DIY chains
-(unverified item by item).
+| Item | Seen | Price |
+|---|---|---|
+| Titebond III, PVA, stated D4, open time 10 minutes at most, 946 ml | Sautershop | €24.85 |
+| Titebond III, 473 ml (the D class is not stated on this page) | Thomann NL | €16.90 |
+| Bison Konstruktiebruislijm, foaming polyurethane, D4, contains isocyanates, 750 g | Hornbach | €14.69 |
+| Wovar bruislijm D4, cartridge 310 ml | Wovar | €6.99 |
+| Pattex Houtlijm Waterproof, D3 only, 750 g | Hornbach | €18.20 |
+
+Foaming polyurethane glue (*bruislijm · colle polyuréthane*) contains isocyanates: wear gloves and
+keep the air moving. Stain, varnish and oil are stocked by all the DIY chains (not checked item by
+item).
 
 ## Saw guides and saw tables (for reference)
 
@@ -73,7 +98,13 @@ D3 / D4 wood glue (*houtlijm watervast*), stain, varnish and oil are stocked by 
 - https://www.hornbach.nl/p/tarrox-zwenkwiel-elastisch-rubber-met-plaat-en-rem-o-100-mm/6058602/
 - https://www.toolstation.nl/search?q=zwenkwiel+rem
 - https://www.wovar.nl/
-- https://www.feinewerkzeuge.de/spindel.html
+- https://www.feinewerkzeuge.de/spindel.html, https://www.feinewerkzeuge.de/Kleine-Vorderzange/307757,
+  https://www.feinewerkzeuge.de/Vorderzangenfuehrung-klein/300655, https://www.feinewerkzeuge.de/Grosse-Vorderzange/307758
+- https://www.sautershop.com/en-int/sauter-insert-plate-elp2-0k-with-reduction-plates-sa-elp2.0k,
+  https://www.sautershop.com/en-int/insert-plate-kreg-prs4038-kr-prs4038
+- https://www.sautershop.com/en-int/titebond-iii-ultimate-wood-glue-946-ml-i-123-1415
+- https://www.wovar.nl/spaanplaatschroeven-verzinkt-5x80mm/ and the neighbouring size pages
+- https://www.hornbach.nl/p/reyher-slotbout-met-moer-10x120-mm-din-603-galv-verzinkt-25-stuks/10510104/
 - https://www.sautershop.com/en-int/bessey-bench-dog-set-bh-mft-be-bh-mft
 - https://www.hornbach.nl/p/pattfield-invalzaag-psc165p1-incl-geleiderail/10392437/
 - https://www.hornbach.nl/p/wolfcraft-zaagtafel-master-cut-2200/10729976/

@@ -88,6 +88,15 @@ def check_features(parts: list[Resolved]) -> list[Finding]:
                     f"{r.part.name}: notch {n.length:g} × {n.depth:g} at {x0:g} mm is outside the part",
                     (r.part.name,),
                 ))
+        for c in r.part.cutouts:
+            if (c.length <= 0 or c.width <= 0 or c.x <= TOL or c.y <= TOL
+                    or c.x + c.length >= r.length - TOL or c.y + c.width >= r.width - TOL):
+                out.append(Finding(
+                    "error", "cutout-outside",
+                    f"{r.part.name}: cut-out {c.length:g} × {c.width:g} at ({c.x:g}, {c.y:g}) "
+                    f"is not inside the part",
+                    (r.part.name,),
+                ))
     return out
 
 
@@ -129,10 +138,13 @@ def check_envelope(design: Design, parts: list[Resolved]) -> list[Finding]:
     if not parts:
         return [Finding("error", "empty", "the design has no parts")]
     lo, hi = bounds(parts)
+    if design.ground is not None:
+        lo = (lo[0], lo[1], min(lo[2], design.ground))
     size = tuple(hi[i] - lo[i] for i in range(3))
+    basis = "height from the floor" if design.ground is not None else "wood only"
     out = [Finding(
         "info", "overall-size",
-        f"overall size {size[0]:g} × {size[1]:g} × {size[2]:g} mm (width × depth × height, wood only)",
+        f"overall size {size[0]:g} × {size[1]:g} × {size[2]:g} mm (width × depth × height, {basis})",
     )]
     if design.envelope:
         for i, name in enumerate(("width", "depth", "height")):

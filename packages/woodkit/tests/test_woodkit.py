@@ -124,7 +124,7 @@ def test_pack_sheets_counts_sheets():
 def test_bom_totals_only_priced_lines(catalog):
     from woodkit import Hardware
     d = Design("t", "t", [Board("rail", "vuren-44x94", 1200), Panel("top", "plywood-pine-18", (1200, 600))],
-               hardware=[Hardware("caster-100-brake-150kg", 4), Hardware("screw-5x80", 10)])
+               hardware=[Hardware("caster-100-brake-150kg", 4), Hardware("screw-4x30", 1)])
     bom = build_bom(d, build_cutlist(resolve(d, catalog)), catalog)
     assert bom.total == pytest.approx(7.20 + 31.45 + 4 * 18.15)
     assert bom.unpriced == 1
@@ -145,3 +145,61 @@ def test_drawings_and_scad_are_generated(catalog):
     assert 'points="0,206 44,206 44,300 600,300 600,0 0,0"' in shelf_sheet
     scad = emit_scad(d, parts, rows, "x/design.py")
     assert "module part_1()" in scad and "multmatrix" in scad and scad.count("part_2();") == 1
+
+
+def test_cutout_is_checked_drawn_and_cut(catalog):
+    from woodkit import Cutout
+    top = Panel("top", "plywood-pine-18", (800, 500), cutouts=[Cutout(100, 150, 300, 200)])
+    plain = Panel("top", "plywood-pine-18", (800, 500), at=(0, 0, 18))
+    d = Design("t", "Test", [top, plain])
+    parts = resolve(d, catalog)
+    assert codes(run_checks(d, parts)) == []
+    rows = build_cutlist(parts)
+    assert [r.qty for r in rows] == [1, 1]  # an opening makes it a different piece
+    assert "1 cut-out" in cutlist_csv(rows)
+    assert "cut-out 300 × 200" in part_svg(rows[0], d)
+    assert "cube([300, 200," in emit_scad(d, parts, rows, "x/design.py")
+    # a part standing in the opening is not a collision; one beside it is
+    post = Board("post", "vuren-44x94", 200, axis="z", at=(150, 200, -50))
+    d2 = Design("t", "Test", [top, post])
+    assert codes(run_checks(d2, resolve(d2, catalog))) == []
+    d3 = Design("t", "Test", [top, post.placed(500, 200, -50)])
+    assert codes(run_checks(d3, resolve(d3, catalog))) == ["collision"]
+    bad = Panel("top", "plywood-pine-18", (800, 500), cutouts=[Cutout(600, 150, 300, 200)])
+    d4 = Design("t", "Test", [bad])
+    assert codes(run_checks(d4, resolve(d4, catalog))) == ["cutout-outside"]
+
+
+def test_ground_counts_the_gap_under_the_wood(catalog):
+    leg = Board("leg", "vuren-44x94", 700, axis="z", at=(0, 0, 128))
+    d = Design("t", "Test", [leg], envelope=(100, 100, 800), ground=0)
+    parts = resolve(d, catalog)
+    findings = run_checks(d, parts)
+    assert codes(findings) == ["envelope"]  # 128 + 700 > 800
+    assert "828" in [f for f in findings if f.code == "overall-size"][0].message
+    front = view_svg(d, parts, "front")
+    assert ">floor<" in front and ">828<" in front
+
+
+def test_fixtures_are_drawn_but_not_cut_or_checked(catalog):
+    from woodkit import Fixture
+    leg = Board("leg", "vuren-44x94", 700, axis="z", at=(0, 0, 128))
+    caster = Fixture("caster", at=(0, 0, 0), size=(44, 94, 128))
+    clash = Fixture("clash", at=(0, 0, 200), size=(44, 94, 50))
+    d = Design("t", "Test", [leg], ground=0, fixtures=[caster, clash])
+    parts = resolve(d, catalog)
+    assert codes(run_checks(d, parts)) == []
+    rows = build_cutlist(parts)
+    assert len(rows) == 1
+    assert "#c9ced6" in view_svg(d, parts, "front")
+    assert 'cube([44, 94, 128]);  // caster' in emit_scad(d, parts, rows, "x/design.py")
+
+
+def test_side_view_from_the_right_has_the_front_on_the_right(catalog):
+    front_leg = Board("leg", "vuren-44x94", 500, axis="z", at=(0, 0, 0))
+    back_post = Board("post", "vuren-44x44", 300, axis="z", at=(0, 500, 0))
+    d = Design("t", "Test", [front_leg, back_post])
+    side = view_svg(d, resolve(d, catalog), "side")
+    # overall depth 544: the front leg (94 deep) is drawn at the right, the back post at the left
+    assert 'x="450" y="0" width="94" height="500"' in side
+    assert 'x="0" y="200" width="44" height="300"' in side

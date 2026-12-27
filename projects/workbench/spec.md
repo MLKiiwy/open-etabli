@@ -1,7 +1,7 @@
 # Spec — mobile workbench (établi · werkbank)
 
-**Status:** in review (draft of 2026-12-27, four questions answered the same day). Not approved: the
-open questions in section 7 must be closed first. Nothing is modelled until then.
+**Status:** approved (2026-12-27). Changes from here on are deliberate edits with a new decision
+line in section 8.
 
 ## 1. Purpose
 
@@ -25,15 +25,16 @@ Main uses, most frequent first:
 | Bay it parks in | 2700 mm wide × 1000 mm deep, maximum | measured by the owner |
 | Target bench width | about 1500 mm | owner |
 | Bench depth | 750 mm top (bay allows 1000 mm) | decided 2026-12-27 |
-| Height | to be determined | see section 6 |
+| Height | 900 mm, floor to the top of the work surface | decided 2026-12-27 |
 | Location | outdoors, under a roof | owner |
 | Mobility | on casters | owner |
-| Floor | to record: surface, slope, joints | open |
+| Floor | smooth and flat; no marked joints, slope or threshold | owner |
+| Load | a person on the top as well as the work and tools: about 150 kg on the top | decided 2026-12-27 |
 | Materials | timber and sheet goods sold locally (greater Amsterdam); every part from `catalog/stock.yaml` | repository rule |
 | Joinery | mainly screws | owner |
 | Tools to build it | circular saw, jigsaw, sander, drill/driver, clamps, sawhorses (all owned); shop cutting service for sheets | `docs/workshop/tools.md` |
 | Built without a workbench | on sawhorses or the ground | follows from being the first project |
-| Budget | none stated | open |
+| Budget | €600 or more for the bench, tools excluded | owner |
 
 ## 3. Functions
 
@@ -41,24 +42,24 @@ Priority: must / should / could / won't. Status: decided / proposed / open.
 
 | # | Function | Priority | How it would be met | Status |
 |---|---|---|---|---|
-| F1 | Flat, rigid work and assembly surface | must | Two layers of 18 mm exterior-glued plywood on a rail frame | proposed |
-| F2 | Rolls in and out of the bay, stays put in use | must | Four swivel casters Ø100–125 mm that lock wheel and swivel; legs designed so a lifting mechanism can be added later | decided |
-| F3 | Survives outdoors under a roof | must | Exterior-glued sheets, sealed edges, finish on all faces, coated screws | proposed |
-| F4 | Holds a workpiece: clamping | must | Top overhangs the frame by 40–60 mm on the front and both ends | proposed |
-| F5 | Holds a workpiece: vise | must | Small cast-iron woodworking front vise at a front corner; an engineer's vise on a removable board for metal and small parts | proposed |
-| F6 | Holds a workpiece: dog holes | should | Ø20 mm holes on a 96 mm grid over part of the top, with dogs and through-hole clamps | proposed |
-| F7 | Replaceable work surface | should | 3 mm hardboard skin, screwed on, renewed when worn | proposed |
-| F8 | Crosscutting boards | must | Circular saw with a square or crosscut jig on the top | proposed |
-| F9 | Miter saw position | could | No miter saw is owned. One end of the top is kept clear so a saw can stand on it when bought (Q5) | proposed |
+| F1 | Flat, rigid work and assembly surface | must | Two layers of 18 mm exterior-glued plywood on a rail frame | decided |
+| F2 | Rolls in and out of the bay, stays put in use | must | Four swivel casters Ø100 mm that lock wheel and swivel; legs designed so a lifting mechanism can be added later | decided |
+| F3 | Survives outdoors under a roof | must | Exterior-glued sheets, sealed edges, finish on all faces, coated screws | decided |
+| F4 | Holds a workpiece: clamping | must | Top overhangs the frame by 40–60 mm on the front and both ends | decided |
+| F5 | Holds a workpiece: vise | must | Small front vise with a cast-iron carriage and a wooden jaw, on the front, left of centre; an engineer's vise on a removable board for metal and small parts | decided |
+| F6 | Holds a workpiece: dog holes | should | Ø20 mm holes on a 96 mm grid over part of the top, with dogs and through-hole clamps | decided |
+| F7 | Replaceable work surface | should | 3 mm hardboard skin, screwed on, renewed when worn | decided |
+| F8 | Crosscutting boards | must | Circular saw with a square or crosscut jig on the top | decided |
+| F9 | Miter saw position | could | No miter saw is owned. When one is bought it stands on one end of the top when needed and is stored elsewhere; nothing is built for it | decided |
 | F10 | Sheet goods and long rips | must | Saw on top with a straightedge guide on sacrificial support; see section 5 | decided |
-| F11 | Router table | could | A framed opening sized for an insert plate, closed by a filler panel until a router is mounted | proposed |
-| F12 | Storage | should | One full-width lower shelf; a clamp rack on one end | proposed |
-| F13 | Power | should | Outdoor-rated switched socket strip fixed under the overhang, cable hook | proposed |
-| F14 | Dust | could | Space on the lower shelf for a shop vacuum | proposed |
-| F15 | Support for long stock | could | Fold-down or lift-off wings using the spare bay width | proposed |
-| F16 | Weather cover | could | Fitted cover over the top when parked | proposed |
+| F11 | Router table | should | A framed opening for an insert plate (plaque d'insertion · inlegplaat), built now and closed by a flush filler panel until a router is bought | decided |
+| F12 | Storage | should | One full-width lower shelf; a clamp rack on one end | decided |
+| F13 | Power | should | Outdoor-rated switched socket strip fixed under the overhang, cable hook | decided |
+| F14 | Dust | should | Space kept on the lower shelf for a shop vacuum (purchase planned), sized when the model is known | decided |
+| F15 | Support for long stock | should | Two lift-off wings that hook onto the ends and are stored off the bench | decided |
+| F16 | Weather cover | could | Fitted cover over the top when parked | decided |
 | F17 | Built-in table saw | won't | Not built. See section 5 | decided |
-| F18 | Tool storage on the bench | won't | Power tools are stored indoors: condensation under a roof rusts them | proposed |
+| F18 | Tool storage on the bench | won't | Power tools are stored indoors: condensation under a roof rusts them | decided |
 
 ## 4. Tools and the bench
 
@@ -67,7 +68,7 @@ and sources: [tool guide](../../docs/workshop/tool-guide.md).
 
 | Tool (FR · NL) | Owned? | Used with the bench for | Use | Verdict |
 |---|---|---|---|---|
-| Circular saw (scie circulaire · cirkelzaag) | yes | Crosscuts with a square; sheets and rips with a straightedge guide | high | core |
+| Circular saw (scie circulaire · cirkelzaag) | yes, blade 160–190 mm | Crosscuts with a square; sheets and rips with a straightedge guide. Cuts the 44 mm frame timber in one pass | high | core |
 | Drill/driver (perceuse-visseuse · accuboormachine) | yes | Every joint | high | core |
 | Jigsaw (scie sauteuse · decoupeerzaag) | yes | Notches, cut-outs, curves | medium | core |
 | Sander (ponceuse · schuurmachine) | yes | Surface prep, easing edges | high | core |
@@ -75,10 +76,10 @@ and sources: [tool guide](../../docs/workshop/tool-guide.md).
 | Vise (étau · bankschroef, voortang) | no | Holding boards on edge and upright | high once fitted | core, buy with the bench |
 | Bench dogs Ø20 mm (butées · bankhaken) | no | Holding flat work on the top | medium–high | high value, cheap |
 | Miter saw (scie à onglet · afkortzaag) | no | Repeat crosscuts of frame timber | medium; high on slat-heavy projects | useful, not essential — give it a place, do not build the bench around it |
-| Router (défonceuse · bovenfrees) | no | Rounding edges (matters outdoors), flush trimming; later grooves | medium hand-held; low in a table at first | useful early hand-held; table insert later |
+| Router (défonceuse · bovenfrees) | no | Rounding edges (matters outdoors), flush trimming; later grooves | medium hand-held; low in a table at first | useful early hand-held; the opening for a table insert is built now |
 | Plunge saw + rail (scie plongeante · invalzaag) | no | Sheet goods, long rips, with far better dust control | medium–high | first cutting upgrade to consider |
 | Pocket-hole jig | no | Fast hidden screw joints | medium | optional |
-| Shop vacuum (aspirateur · bouwstofzuiger) | to confirm | Dust from sander and saws | high | high value |
+| Shop vacuum (aspirateur · bouwstofzuiger) | no, purchase planned | Dust from sander and saws | high | high value |
 | Table saw (scie sur table · tafelzaag) | no | Narrow and repeat rips | low for now | later, only if rips become routine |
 | Planer, jointer, bandsaw, drill press | no | Rough timber, resawing | very low with planed stock | not needed |
 
@@ -99,52 +100,70 @@ need for ripping disappears when parts are designed around the widths timber is 
 
 ## 6. Proposals
 
-Each is a starting point with its reason; all are open to change until the spec is approved.
+Each is a starting point with its reason. Items marked decided were chosen by the owner; the rest are
+open to change until the spec is approved.
 
 **Size**
 
-- **Width 1500 mm** for the top. Leaves 1200 mm of bay for wings or for standing room.
+- **Width 1500 mm** for the top. Leaves 1200 mm of bay for the wings or for standing room.
 - **Depth 750 mm** (decided). Parked against the back of the bay, the bench is worked from the
   front; reach across is comfortable to about 700–800 mm (an estimate, not a sourced figure). A full
   1000 mm would fill the bay and leave the back strip out of reach.
-- **Height 900–950 mm**, to be fixed by the wrist-height rule: stand upright, arms hanging, and
-  measure floor to wrist — that suits most bench work. Published references give about 915 mm as the
-  common standard, lower (about 850 mm) for hand planing and higher for detail and power-tool work.
-  If a miter saw is hosted, its table must end up level with the top. Only the resulting bench height
-  is recorded here.
+- **Height 900 mm** (decided), floor to the top of the work surface. Published references give about
+  915 mm as the common standard, lower (about 850 mm) for hand planing and higher for detail and
+  power-tool work. A miter saw standing on the top has its table above bench height, so long stock
+  then needs support blocks as high as the saw's table.
 
 **Top**
 
 - Two layers of 18 mm exterior-glued plywood, glued (D4) and screwed: 36 mm. A published basic bench
   uses the same build.
 - A 3 mm hardboard skin on top, screwed so it can be replaced.
-- Overhang of 40–60 mm beyond the frame on the front and both ends, for clamps.
+- Overhang of 50 mm beyond the frame on all four sides, for clamps.
 - Dog holes Ø20 mm on a 96 mm grid over one zone. In a 36 mm top, dogs work, and clamps work when fed
   from below, but some surface clamps are too short: either choose clamps to suit or leave the dog
   zone single thickness. To settle while modelling.
+- Plywood grade: the budget allows better than pine construction plywood. The thickness stays 18 mm
+  per layer whatever the grade, so the choice is made during sourcing and does not change the design.
+- **A framed opening for a router insert plate** (decided), closed by a flush filler panel until a
+  router is bought. A flush plate normally sits in a rebate cut with a router, and none is owned. So
+  the opening goes through the full thickness, cut with the jigsaw, and the plate or filler rests on
+  cleats screwed underneath at the right depth. Its size follows an insert plate chosen during
+  sourcing. It sits clear of the rails, the vise and the dog-hole zone. It is one more joint in the
+  top: its edges are sealed like the outer ones.
 
 **Frame**
 
-- Legs and rails from planed spruce 44×94 and 44×69, designed around those widths so nothing is
-  ripped.
+- Legs and rails from planed spruce 44×94, designed around that width so nothing is ripped.
 - Rails at two heights on every side, and the lower shelf screwed down as a stiffening panel, so the
   frame does not rack. No diagonal braces (the current model cannot draw them, and panels do the job).
 - Joints screwed through face grain where they carry load, not only into end grain.
 
 **Mobility**
 
-- Four swivel casters with brakes, Ø100 mm at least, Ø125 mm if the height allows; each rated so that
-  three of them carry the whole loaded bench.
+- Four swivel casters with brakes, Ø100 mm: the floor is smooth and flat, so larger wheels and
+  levelling feet are not needed. Each is rated so that three of them carry the whole loaded bench,
+  a person on the top included.
 - Caster build height (128 mm for the Ø100 mm one in the catalogue) is part of the working height.
 - The bench is kept still by locking the casters (decided). The legs leave room to add a lifting
   mechanism later if locked casters prove too lively for sawing by hand.
 
 **Workholding**
 
-- A small cast-iron front vise (about €70–115) with wooden jaw liners at the front-left corner, its
-  fixed jaw let in so that long work clamps against the front edge. Needs a spacer block under the top.
+- A small front vise (about €70–115): cast-iron carriage, steel front plate, wooden jaw made from
+  offcuts. It sits on the front, left of centre, and closes against the front edge of the top, so
+  long work clamps along that edge. Needs a spacer block under the top.
 - Four Ø20 mm dogs and two through-hole clamps.
 - A screw-on planing stop.
+
+**Wings and storage**
+
+- Two lift-off wings (decided), level with the top when hooked onto the ends and stored off the bench.
+  Bench and both wings together stay within the 2700 mm bay, so each is at most 600 mm long. How they
+  hook on and are propped is settled while modelling; the clamping overhang at the ends must stay
+  usable when the wings are off.
+- The lower shelf holds clamps, jigs, consumables and, once bought, the shop vacuum. No power tool
+  stays on the bench.
 
 **Building it without a bench**
 
@@ -155,15 +174,9 @@ Each is a starting point with its reason; all are open to change until the spec 
 
 ## 7. Open questions
 
-| # | Question | Options | Recommendation |
-|---|---|---|---|
-| Q3 | Is a shop vacuum owned? And for the circular saw: blade diameter, cut depth, riving knife or not | — | Completes section 4 and the tool inventory |
-| Q5 | Miter saw hosting, once one is bought | on top when needed · a lowered bay at one end with the saw table level with the top · a separate stand | On top when needed: none is owned, and a lowered bay costs top area on a 1500 mm bench |
-| Q6 | Router insert opening now or later? | frame the opening now · leave the top whole | Leave the top whole: no router is owned |
-| Q7 | Floor in and around the bay: surface, slope, joints, thresholds | — | Decides caster size and whether levelling is needed |
-| Q8 | Wings for long stock | none · fold-down · lift-off | None in version 1; keep the ends free of obstructions so they can be added |
-| Q9 | Budget ceiling | — | Drives the plywood grade for the top |
-| Q10 | Working height | 900–950 mm by the wrist-height rule | Measure and give the bench height only |
+None is left on what the bench must do. The five points left to sourcing and modelling (S1–S5) are
+settled in section 8 and explained in the project [README](README.md); they, and the design review
+there, await the owner's confirmation before anything is bought.
 
 ## 8. Decisions
 
@@ -173,8 +186,33 @@ Each is a starting point with its reason; all are open to change until the spec 
 - 2026-12-27 — Four locking swivel casters; the legs leave room for a lifting mechanism later.
 - 2026-12-27 — Top depth 750 mm.
 - 2026-12-27 — Owned and confirmed: drill/driver, clamps, sawhorses. Router and miter saw are not owned.
-- 2026-12-27 — Power tools are not stored on the bench (condensation under a roof). Proposed, not yet
-  confirmed by the owner.
+- 2026-12-27 — Power tools are not stored on the bench (condensation under a roof).
+- 2026-12-27 — Working height 900 mm.
+- 2026-12-27 — Floor is smooth and flat: Ø100 mm casters, no levelling feet.
+- 2026-12-27 — Budget €600 or more, so the top may use a better plywood than pine.
+- 2026-12-27 — Design load: a person on the top, about 150 kg, besides work and tools.
+- 2026-12-27 — A miter saw, once bought, stands on the top when needed. No lowered bay.
+- 2026-12-27 — The router insert opening is framed now, against the recommendation to leave the top
+  whole until a router is owned. It is built without a router: through opening, plate on cleats.
+- 2026-12-27 — Two lift-off wings are part of version 1.
+- 2026-12-27 — A shop vacuum is not owned; its purchase is planned and space is kept for it.
+- 2026-12-27 — Spec approved by the owner, functions F1–F18 as written.
+
+Taken while modelling, awaiting the owner's confirmation at the design review:
+
+- 2026-12-27 — The vise sits on the front, left of centre, not at a corner (changes F5): the wing
+  arms use the corners under the top.
+- 2026-12-27 — The vise is front-vise hardware with a wooden jaw made from offcuts: no iron-jawed
+  vise with checked dimensions was found within the budget.
+- 2026-12-27 — The top overhangs the frame by 50 mm on all four sides, the back included: the two
+  wings are then identical, and the back edge takes clamps when the bench is rolled out.
+- 2026-12-27 — The frame uses one section, 44×94; no 44×69.
+- 2026-12-27 — S1: the router opening fits the 298 × 235 × 9 mm insert plate several makers share.
+  No plate is bought until there is a router.
+- 2026-12-27 — S2: pine construction plywood for every panel.
+- 2026-12-27 — S3: wings 550 mm long, each on two arms that slide in under the top, locked by a pin.
+- 2026-12-27 — S4: the dog-hole zone keeps the full thickness of the top.
+- 2026-12-27 — S5: the whole shelf is left free for the shop vacuum.
 
 ## 9. Out of scope for version 1
 

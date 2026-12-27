@@ -64,8 +64,8 @@ design = Design(
     title="Sample frame",
     parts=parts,
     hardware=[
-        Hardware("screw-5x80", 24, "frame joints"),
-        Hardware("screw-4x40", 20, "top and shelf"),
+        Hardware("screw-5x80", 1, "24 used: frame joints"),
+        Hardware("screw-4x40", 1, "20 used: top and shelf"),
     ],
     envelope=(1300, 700, 900),
     dims=[

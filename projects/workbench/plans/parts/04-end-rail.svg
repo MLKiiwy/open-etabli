@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="755" viewBox="-144.57 -118.5 641.8 346.17" font-family="Helvetica, Arial, sans-serif">
+<rect x="-144.57" y="-118.5" width="641.8" height="346.17" fill="#ffffff"/>
+<polygon points="0,94 474,94 474,0 0,0" fill="#f6ead4" stroke="#1a1a1a" stroke-width="1.66" stroke-linejoin="round"/>
+<circle cx="22" cy="72" r="2.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.42"/>
+<line x1="16.31" y1="72" x2="27.69" y2="72" stroke="#1a1a1a" stroke-width="0.57"/>
+<line x1="22" y1="66.31" x2="22" y2="77.69" stroke="#1a1a1a" stroke-width="0.57"/>
+<circle cx="72" cy="72" r="2.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.42"/>
+<line x1="66.31" y1="72" x2="77.69" y2="72" stroke="#1a1a1a" stroke-width="0.57"/>
+<line x1="72" y1="66.31" x2="72" y2="77.69" stroke="#1a1a1a" stroke-width="0.57"/>
+<circle cx="22" cy="22" r="2.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.42"/>
+<line x1="16.31" y1="22" x2="27.69" y2="22" stroke="#1a1a1a" stroke-width="0.57"/>
+<line x1="22" y1="16.31" x2="22" y2="27.69" stroke="#1a1a1a" stroke-width="0.57"/>
+<circle cx="72" cy="22" r="2.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.42"/>
+<line x1="66.31" y1="22" x2="77.69" y2="22" stroke="#1a1a1a" stroke-width="0.57"/>
+<line x1="72" y1="16.31" x2="72" y2="27.69" stroke="#1a1a1a" stroke-width="0.57"/>
+<circle cx="452" cy="72" r="2.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.42"/>
+<line x1="446.31" y1="72" x2="457.69" y2="72" stroke="#1a1a1a" stroke-width="0.57"/>
+<line x1="452" y1="66.31" x2="452" y2="77.69" stroke="#1a1a1a" stroke-width="0.57"/>
+<circle cx="402" cy="72" r="2.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.42"/>
+<line x1="396.31" y1="72" x2="407.69" y2="72" stroke="#1a1a1a" stroke-width="0.57"/>
+<line x1="402" y1="66.31" x2="402" y2="77.69" stroke="#1a1a1a" stroke-width="0.57"/>
+<circle cx="452" cy="22" r="2.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.42"/>
+<line x1="446.31" y1="22" x2="457.69" y2="22" stroke="#1a1a1a" stroke-width="0.57"/>
+<line x1="452" y1="16.31" x2="452" y2="27.69" stroke="#1a1a1a" stroke-width="0.57"/>
+<circle cx="402" cy="22" r="2.5" fill="#ffffff" stroke="#1a1a1a" stroke-width="1.42"/>
+<line x1="396.31" y1="22" x2="407.69" y2="22" stroke="#1a1a1a" stroke-width="0.57"/>
+<line x1="402" y1="16.31" x2="402" y2="27.69" stroke="#1a1a1a" stroke-width="0.57"/>
+<line x1="0" y1="99.69" x2="0" y2="161.31" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="22" y1="99.69" x2="22" y2="161.31" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="0" y1="155.62" x2="22" y2="155.62" stroke="#1f5fa8" stroke-width="0.95"/>
+<line x1="-4.27" y1="159.89" x2="4.27" y2="151.35" stroke="#1f5fa8" stroke-width="1.42"/>
+<line x1="17.73" y1="159.89" x2="26.27" y2="151.35" stroke="#1f5fa8" stroke-width="1.42"/>
+<text x="11" y="172.21" font-size="12.32" text-anchor="middle" fill="#1f5fa8" font-weight="normal">22</text>
+<line x1="22" y1="99.69" x2="22" y2="161.31" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="72" y1="99.69" x2="72" y2="161.31" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="22" y1="155.62" x2="72" y2="155.62" stroke="#1f5fa8" stroke-width="0.95"/>
+<polygon points="22,155.62 31.48,158.23 31.48,153.01" fill="#1f5fa8"/>
+<polygon points="72,155.62 62.52,153.01 62.52,158.23" fill="#1f5fa8"/>
+<text x="47" y="151.35" font-size="12.32" text-anchor="middle" fill="#1f5fa8" font-weight="normal">50</text>
+<line x1="72" y1="99.69" x2="72" y2="161.31" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="402" y1="99.69" x2="402" y2="161.31" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="72" y1="155.62" x2="402" y2="155.62" stroke="#1f5fa8" stroke-width="0.95"/>
+<polygon points="72,155.62 81.48,158.23 81.48,153.01" fill="#1f5fa8"/>
+<polygon points="402,155.62 392.52,153.01 392.52,158.23" fill="#1f5fa8"/>
+<text x="237" y="151.35" font-size="12.32" text-anchor="middle" fill="#1f5fa8" font-weight="normal">330</text>
+<line x1="402" y1="99.69" x2="402" y2="161.31" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="452" y1="99.69" x2="452" y2="161.31" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="402" y1="155.62" x2="452" y2="155.62" stroke="#1f5fa8" stroke-width="0.95"/>
+<polygon points="402,155.62 411.48,158.23 411.48,153.01" fill="#1f5fa8"/>
+<polygon points="452,155.62 442.52,153.01 442.52,158.23" fill="#1f5fa8"/>
+<text x="427" y="151.35" font-size="12.32" text-anchor="middle" fill="#1f5fa8" font-weight="normal">50</text>
+<line x1="452" y1="99.69" x2="452" y2="161.31" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="474" y1="99.69" x2="474" y2="161.31" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="452" y1="155.62" x2="474" y2="155.62" stroke="#1f5fa8" stroke-width="0.95"/>
+<line x1="447.73" y1="159.89" x2="456.27" y2="151.35" stroke="#1f5fa8" stroke-width="1.42"/>
+<line x1="469.73" y1="159.89" x2="478.27" y2="151.35" stroke="#1f5fa8" stroke-width="1.42"/>
+<text x="463" y="172.21" font-size="12.32" text-anchor="middle" fill="#1f5fa8" font-weight="normal">22</text>
+<line x1="-5.69" y1="94" x2="-67.31" y2="94" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="-5.69" y1="72" x2="-67.31" y2="72" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="-61.62" y1="94" x2="-61.62" y2="72" stroke="#1f5fa8" stroke-width="0.95"/>
+<line x1="-65.89" y1="76.27" x2="-57.35" y2="67.73" stroke="#1f5fa8" stroke-width="1.42"/>
+<line x1="-65.89" y1="98.27" x2="-57.35" y2="89.73" stroke="#1f5fa8" stroke-width="1.42"/>
+<text x="-75.84" y="83" font-size="12.32" text-anchor="middle" fill="#1f5fa8" font-weight="normal" transform="rotate(-90 -75.84 83)">22</text>
+<line x1="-5.69" y1="72" x2="-67.31" y2="72" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="-5.69" y1="22" x2="-67.31" y2="22" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="-61.62" y1="72" x2="-61.62" y2="22" stroke="#1f5fa8" stroke-width="0.95"/>
+<polygon points="-61.62,22 -64.23,31.48 -59.01,31.48" fill="#1f5fa8"/>
+<polygon points="-61.62,72 -59.01,62.52 -64.23,62.52" fill="#1f5fa8"/>
+<text x="-65.89" y="47" font-size="12.32" text-anchor="middle" fill="#1f5fa8" font-weight="normal" transform="rotate(-90 -65.89 47)">50</text>
+<line x1="-5.69" y1="22" x2="-67.31" y2="22" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="-5.69" y1="0" x2="-67.31" y2="0" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="-61.62" y1="22" x2="-61.62" y2="0" stroke="#1f5fa8" stroke-width="0.95"/>
+<line x1="-65.89" y1="4.27" x2="-57.35" y2="-4.27" stroke="#1f5fa8" stroke-width="1.42"/>
+<line x1="-65.89" y1="26.27" x2="-57.35" y2="17.73" stroke="#1f5fa8" stroke-width="1.42"/>
+<text x="-75.84" y="11" font-size="12.32" text-anchor="middle" fill="#1f5fa8" font-weight="normal" transform="rotate(-90 -75.84 11)">22</text>
+<line x1="0" y1="99.69" x2="0" y2="208.71" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="474" y1="99.69" x2="474" y2="208.71" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="0" y1="203.02" x2="474" y2="203.02" stroke="#1f5fa8" stroke-width="0.95"/>
+<polygon points="0,203.02 9.48,205.63 9.48,200.41" fill="#1f5fa8"/>
+<polygon points="474,203.02 464.52,200.41 464.52,205.63" fill="#1f5fa8"/>
+<text x="237" y="198.75" font-size="12.32" text-anchor="middle" fill="#1f5fa8" font-weight="normal">474</text>
+<line x1="-5.69" y1="0" x2="-114.71" y2="0" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="-5.69" y1="94" x2="-114.71" y2="94" stroke="#1f5fa8" stroke-width="0.71"/>
+<line x1="-109.02" y1="0" x2="-109.02" y2="94" stroke="#1f5fa8" stroke-width="0.95"/>
+<polygon points="-109.02,0 -111.63,9.48 -106.41,9.48" fill="#1f5fa8"/>
+<polygon points="-109.02,94 -106.41,84.52 -111.63,84.52" fill="#1f5fa8"/>
+<text x="-113.29" y="47" font-size="12.32" text-anchor="middle" fill="#1f5fa8" font-weight="normal" transform="rotate(-90 -113.29 47)">94</text>
+<text x="0" y="-23.7" font-size="11.85" text-anchor="start" fill="#444444" font-weight="normal">Thickness 44 mm. Dimensions in mm.</text>
+<text x="0" y="-40.76" font-size="11.85" text-anchor="start" fill="#444444" font-weight="normal">8× Ø5 through, in the face</text>
+<text x="0" y="-57.83" font-size="11.85" text-anchor="start" fill="#444444" font-weight="normal">474 × 94 × 44 mm — cut from planed spruce 44×94 (vuren-44x94)</text>
+<text x="0" y="-79.63" font-size="19.91" text-anchor="start" fill="#1a1a1a" font-weight="bold">Part 4 — end rail (×4)</text>
+</svg>

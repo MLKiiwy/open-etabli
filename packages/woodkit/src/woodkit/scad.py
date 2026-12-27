@@ -13,6 +13,7 @@ from .model import Design, Resolved, bounds
 BOARD_COLOURS = ["#d8b07a", "#c99a5e", "#e3c08e", "#b98b52", "#d1a66d", "#eccfa1"]
 PANEL_COLOURS = ["#e8d5b0", "#dcc59a", "#f0e0c0"]
 
+FIXTURE_COLOUR = "#7d8590"
 EXPLODE_FACTOR = 0.7  # how far parts move away from the centre when explode = 1
 EPS = 0.05  # overshoot of cutting solids, mm
 
@@ -54,6 +55,9 @@ def _module(row: CutRow) -> list[str]:
         w0 = -EPS if n.side == "near" else W - n.depth
         cuts.append(f"translate([{_n(x0)}, {_n(w0)}, {_n(-EPS)}]) "
                     f"cube([{_n(x1 - x0)}, {_n(n.depth + EPS)}, {_n(T + 2 * EPS)}]);")
+    for c in r.part.cutouts:
+        cuts.append(f"translate([{_n(c.x)}, {_n(c.y)}, {_n(-EPS)}]) "
+                    f"cube([{_n(c.length)}, {_n(c.width)}, {_n(T + 2 * EPS)}]);")
     solid = f"cube([{_n(L)}, {_n(W)}, {_n(T)}]);"
     if not cuts:
         return [head, f"module part_{row.ref}() {{ {shrink} {solid} }}", ""]
@@ -105,6 +109,15 @@ def emit_scad(design: Design, parts: list[Resolved], rows: list[CutRow], source:
         out.append(
             f"if (step >= {r.part.step}) translate(explode * {_vec(ex)}) "
             f"multmatrix({matrix}) color(\"{colour}\") part_{ref}();  // {r.part.name}"
+        )
+    if design.fixtures:
+        out.append("// --- bought items, shown as plain boxes ---")
+    for f in design.fixtures:
+        mid = tuple((f.lo[i] + f.hi[i]) / 2 for i in range(3))
+        ex = tuple((mid[i] - centre[i]) * EXPLODE_FACTOR for i in range(3))
+        out.append(
+            f"if (step >= {f.step}) translate(explode * {_vec(ex)}) translate({_vec(f.lo)}) "
+            f"color(\"{FIXTURE_COLOUR}\") cube({_vec(f.size)});  // {f.name}"
         )
     out.append("")
     return "\n".join(out)

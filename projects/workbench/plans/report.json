@@ -1,0 +1,33 @@
+{
+  "design": "workbench",
+  "title": "Mobile workbench",
+  "parts": 39,
+  "overall_size_mm": [
+    2600.0,
+    786.0,
+    900.0
+  ],
+  "height_measured_from": "floor",
+  "status": "ok",
+  "findings": [
+    {
+      "severity": "info",
+      "code": "overall-size",
+      "message": "overall size 2600 \u00d7 786 \u00d7 900 mm (width \u00d7 depth \u00d7 height, height from the floor)",
+      "parts": []
+    }
+  ],
+  "renders": {
+    "hero.png": "ok",
+    "exploded.png": "ok"
+  },
+  "cut_list": {
+    "pieces": 39,
+    "different_parts": 17
+  },
+  "shopping": {
+    "total_priced_eur": 404.05,
+    "lines_without_price": 1,
+    "unverified_prices": 0
+  }
+}

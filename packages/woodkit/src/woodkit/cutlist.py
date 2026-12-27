@@ -22,6 +22,7 @@ class CutRow:
     holes: int
     notches: int
     note: str
+    cutouts: int = 0
     instances: list[Resolved] = field(default_factory=list)
 
     @property
@@ -34,13 +35,13 @@ def build_cutlist(parts: list[Resolved]) -> list[CutRow]:
     rows: dict[tuple, CutRow] = {}
     for r in parts:
         p = r.part
-        key = (p.name, p.stock, r.length, r.width, r.thickness, p.holes, p.notches)
+        key = (p.name, p.stock, r.length, r.width, r.thickness, p.holes, p.notches, p.cutouts)
         if key not in rows:
             rows[key] = CutRow(
                 ref=len(rows) + 1, name=p.name, qty=0,
                 length=r.length, width=r.width, thickness=r.thickness,
                 stock=p.stock, kind=p.kind,
-                holes=len(p.holes), notches=len(p.notches), note=p.note,
+                holes=len(p.holes), notches=len(p.notches), note=p.note, cutouts=len(p.cutouts),
             )
         rows[key].qty += 1
         rows[key].instances.append(r)
@@ -58,6 +59,8 @@ def _features(row: CutRow) -> str:
         bits.append(f"{row.holes} hole{'s' if row.holes > 1 else ''}")
     if row.notches:
         bits.append(f"{row.notches} notch{'es' if row.notches > 1 else ''}")
+    if row.cutouts:
+        bits.append(f"{row.cutouts} cut-out{'s' if row.cutouts > 1 else ''}")
     if row.note:
         bits.append(row.note)
     return ", ".join(bits)
