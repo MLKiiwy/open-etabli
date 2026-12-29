@@ -9,7 +9,7 @@ Les longueurs de planches comptent 3 mm par trait de scie et 10 mm par planche p
 
 | Matériau | Acheter | Prix unitaire | Coût | Chutes | Source du prix |
 |---|---|---:|---:|---:|---|
-| épicéa raboté 44×94 (EN: planed spruce 44×94 · NL: vuren geschaafd 44×94) (`vuren-44x94`) | 3 × 2700 mm | 7,20 € | 21,60 € | 21 % | [hornbach](https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/), 2026-12-27 |
+| épicéa raboté 44×94 (EN: planed spruce 44×94 · NL: vuren geschaafd 44×94) (`vuren-44x94`) | 3 × 2700 mm | 7,20 € | 21,60 € | 21 % | [hornbach](https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-94-x-ca-2700-mm/5185895/), 2026-12-29 |
 | épicéa raboté 44×69 (EN: planed spruce 44×69 · NL: vuren geschaafd 44×69) (`vuren-44x69`) | 1 × 2700 mm | 4,85 € | 4,85 € | 18 % | [hornbach](https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/), 2026-12-27 |
 
 Débit de chaque planche :

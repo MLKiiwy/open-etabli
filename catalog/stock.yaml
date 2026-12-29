@@ -57,9 +57,10 @@ lumber:
     name: {en: "planed spruce 44×94", nl: "vuren geschaafd 44×94", fr: "épicéa raboté 44×94"}
     thickness: 44
     width: 94
+    note: "Hornbach lists it as 'KONSTA vuren balk geschaafd 44 x 94' under Balken (beams), not under planed timber; the page states indoor use and a length tolerance of -10/+5 mm."
     offers:
-      - {supplier: hornbach, length: 2700, price: 7.20, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/"}
+      - {supplier: hornbach, length: 2700, price: 7.20, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-94-x-ca-2700-mm/5185895/"}
       - {supplier: gamma, length: 2400, price: 17.79, checked: 2026-12-27, verified: false, url: "https://www.gamma.nl"}
       - {supplier: gamma, length: 3900, price: 28.49, checked: 2026-12-27, verified: false, url: "https://www.gamma.nl"}
   vuren-44x144:
