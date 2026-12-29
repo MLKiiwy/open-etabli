@@ -18,6 +18,10 @@ mise run preview <project>
 If the build stops with errors it writes only `report.json`. Fix the design (see the `wood-model`
 skill) and build again. Do not hand over a pack whose `report.json` status is not `ok`.
 
+The build writes the index, the cut list and the shopping list twice: `README.md`, `cutlist.md`,
+`bom.md` in English and `README.fr.md`, `cutlist.fr.md`, `bom.fr.md` in French. Drawings, the CSV, the
+3D model and the report exist once.
+
 ## Check before delivery
 
 Work through this list every time. A check you did not do is "not checked" — say so, do not imply a
@@ -38,12 +42,15 @@ pass.
    would measure from; chain dimensions add up to the length.
 8. **Buildable with the tools owned:** every cut and hole can be made with tools marked `owned` in
    `docs/workshop/tools.md`, or the spec says how else it is done.
-9. **Privacy:** no personal detail has slipped into notes or titles.
+9. **French files:** no `untranslated` warning in the report (each one is a part name or note that
+   appears in English in the French files; add its French text in `design.py`), and
+   `mise run translations` passes.
+10. **Privacy:** no personal detail has slipped into notes or titles.
 
 ## Handing over
 
 Tell the owner, in this order: what the pack contains and where its index is
-(`plans/README.md`); the overall size and the priced total, with how many lines are unpriced or
+(`plans/README.md`, in French `plans/README.fr.md`); the overall size and the priced total, with how many lines are unpriced or
 unverified; anything a check flagged; and what is not covered yet (the current pack has no assembly
 steps, no part-number balloons on views, no sheet cutting diagram and no PDF).
 

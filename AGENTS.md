@@ -17,7 +17,7 @@ built on.
 | `docs/workshop/` | Tools owned, what each tool is for, the work area |
 | `docs/materials/` | Lumber, sheet goods, hardware, suppliers |
 | `docs/glossary.md` | English / French / Dutch terms |
-| `docs/conventions.md` | Units, axes, part numbering, plan-pack format |
+| `docs/conventions.md` | Units, axes, part numbering, plan-pack format, languages |
 | `docs/references/` | Research: plan sources, CAD options, AI tooling, notes on example plans |
 | `.agents/skills/` | Agent skills (linked into `.claude/skills/`) |
 | `examples/` | Local-only third-party PDFs. Gitignored. Never commit, never copy from |
@@ -30,12 +30,20 @@ mise run doctor             # check the toolchain
 mise run test               # unit tests
 mise run build <project>    # validate + generate projects/<project>/plans/
 mise run preview <project>  # PNG previews of the SVG drawings in build/ (for looking, not committed)
+mise run translations       # check that every document has an up-to-date French translation
 ```
 
 ## Rules
 
-1. **Language.** Repository content is in English. Where a tool, wood product or piece of hardware is
-   named in docs, add the French and Dutch term from `docs/glossary.md` (add missing terms there).
+1. **Language.** English is the primary language: write and change the English file first. Every
+   document has a French translation next to it, under the same name with `.fr.md` (`spec.md` →
+   `spec.fr.md`), brought up to date in the same change, so the two never say different things.
+   Generated plan packs get their French files from the generator. Agent instructions (`AGENTS.md`,
+   `CLAUDE.md`, `.agents/skills/`) and the licence texts are English only. Where a tool, a material
+   or a piece of hardware is named, put the French and Dutch terms from `docs/glossary.md` right
+   beside the name — `circular saw (FR: scie circulaire · NL: cirkelzaag)` — and in the French file
+   the English and Dutch ones; add missing terms to the glossary first. `mise run translations`
+   checks all of this that a script can check. Full rule: `docs/conventions.md`, section Languages.
    The owner sometimes writes in French; answer in the language they use.
 2. **Privacy.** The repo is public. Never write names, e-mail addresses, street addresses, photos of
    the home, or body measurements into tracked files. Say "greater Amsterdam" for the location; the

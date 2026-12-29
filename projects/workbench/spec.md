@@ -1,22 +1,26 @@
-# Spec — mobile workbench (établi · werkbank)
+# Spec — mobile workbench (FR: établi · NL: werkbank)
+
+**English** · [Français](spec.fr.md)
 
 **Status:** approved (2026-12-27). Changes from here on are deliberate edits with a new decision
 line in section 8.
 
 ## 1. Purpose
 
-A workbench to build the other projects in this repository on: cutting construction timber and sheet
-goods to size, assembling frames with screws, sanding and finishing. It lives outdoors under a roof and
-must roll out of its bay to work and back in afterwards. It is also the first project, so it has to be
-buildable before any workbench exists.
+A workbench to build the other projects in this repository on: cutting construction timber (FR: bois
+d'œuvre · NL: bouwhout) and sheet goods (FR: panneaux · NL: plaatmateriaal) to size, assembling frames
+with screws, sanding and finishing. It lives outdoors under a roof and must roll out of its bay to
+work and back in afterwards. It is also the first project, so it has to be buildable before any
+workbench exists.
 
 Main uses, most frequent first:
 
 1. Assembly and screwing on a flat, solid surface.
 2. Crosscutting boards to length.
 3. Holding a workpiece still for sanding, drilling, sawing and routing.
-4. Cutting sheet goods and long rips with the circular saw.
-5. Storing clamps, jigs and consumables.
+4. Cutting sheet goods and long rips with the circular saw (FR: scie circulaire · NL: cirkelzaag).
+5. Storing clamps (FR: serre-joints · NL: lijmklemmen), jigs (FR: gabarits · NL: mallen) and
+   consumables.
 
 ## 2. Constraints
 
@@ -27,12 +31,12 @@ Main uses, most frequent first:
 | Bench depth | 750 mm top (bay allows 1000 mm) | decided 2026-12-27 |
 | Height | 900 mm, floor to the top of the work surface | decided 2026-12-27 |
 | Location | outdoors, under a roof | owner |
-| Mobility | on casters | owner |
+| Mobility | on casters (FR: roulettes · NL: wielen) | owner |
 | Floor | smooth and flat; no marked joints, slope or threshold | owner |
 | Load | a person on the top as well as the work and tools: about 150 kg on the top | decided 2026-12-27 |
 | Materials | timber and sheet goods sold locally (greater Amsterdam); every part from `catalog/stock.yaml` | repository rule |
-| Joinery | mainly screws | owner |
-| Tools to build it | circular saw, jigsaw, sander, drill/driver, clamps, sawhorses (all owned); shop cutting service for sheets | `docs/workshop/tools.md` |
+| Joinery | mainly screws (FR: vis à bois · NL: houtschroeven) | owner |
+| Tools to build it | circular saw, jigsaw (FR: scie sauteuse · NL: decoupeerzaag), sander (FR: ponceuse · NL: schuurmachine), drill/driver (FR: perceuse-visseuse · NL: accuboormachine), clamps, sawhorses (FR: tréteaux · NL: zaagbokken) (all owned); shop cutting service for sheets | `docs/workshop/tools.md` |
 | Built without a workbench | on sawhorses or the ground | follows from being the first project |
 | Budget | €600 or more for the bench, tools excluded | owner |
 
@@ -42,23 +46,23 @@ Priority: must / should / could / won't. Status: decided / proposed / open.
 
 | # | Function | Priority | How it would be met | Status |
 |---|---|---|---|---|
-| F1 | Flat, rigid work and assembly surface | must | Two layers of 18 mm exterior-glued plywood on a rail frame | decided |
-| F2 | Rolls in and out of the bay, stays put in use | must | Four swivel casters Ø100 mm that lock wheel and swivel; legs designed so a lifting mechanism can be added later | decided |
+| F1 | Flat, rigid work and assembly surface | must | Two layers of 18 mm exterior-glued plywood (FR: contreplaqué · NL: multiplex) on a rail frame | decided |
+| F2 | Rolls in and out of the bay, stays put in use | must | Four swivel casters with brake (FR: roulettes pivotantes à frein · NL: zwenkwielen met rem) Ø100 mm that lock wheel and swivel; legs designed so a lifting mechanism can be added later | decided |
 | F3 | Survives outdoors under a roof | must | Exterior-glued sheets, sealed edges, finish on all faces, coated screws | decided |
 | F4 | Holds a workpiece: clamping | must | Top overhangs the frame by 40–60 mm on the front and both ends | decided |
-| F5 | Holds a workpiece: vise | must | Small front vise with a cast-iron carriage and a wooden jaw, on the front, left of centre; an engineer's vise on a removable board for metal and small parts | decided |
-| F6 | Holds a workpiece: dog holes | should | Ø20 mm holes on a 96 mm grid over part of the top, with dogs and through-hole clamps | decided |
-| F7 | Replaceable work surface | should | 3 mm hardboard skin, screwed on, renewed when worn | decided |
-| F8 | Crosscutting boards | must | Circular saw with a square or crosscut jig on the top | decided |
-| F9 | Miter saw position | could | No miter saw is owned. When one is bought it stands on one end of the top when needed and is stored elsewhere; nothing is built for it | decided |
+| F5 | Holds a workpiece: vise | must | Small front vise (FR: presse d'établi · NL: voortang) with a cast-iron carriage and a wooden jaw, on the front, left of centre; an engineer's vise (FR: étau · NL: bankschroef) on a removable board for metal and small parts | decided |
+| F6 | Holds a workpiece: dog holes (FR: trous de butée · NL: bankhaakgaten) | should | Ø20 mm holes on a 96 mm grid over part of the top, with bench dogs (FR: butées d'établi · NL: bankhaken) and through-hole clamps | decided |
+| F7 | Replaceable work surface | should | 3 mm hardboard (FR: isorel · NL: hardboard) skin, screwed on, renewed when worn | decided |
+| F8 | Crosscutting boards | must | Circular saw with a square (FR: équerre · NL: winkelhaak) or crosscut jig on the top | decided |
+| F9 | Miter saw (FR: scie à onglet · NL: afkortzaag) position | could | No miter saw is owned. When one is bought it stands on one end of the top when needed and is stored elsewhere; nothing is built for it | decided |
 | F10 | Sheet goods and long rips | must | Saw on top with a straightedge guide on sacrificial support; see section 5 | decided |
-| F11 | Router table | should | A framed opening for an insert plate (plaque d'insertion · inlegplaat), built now and closed by a flush filler panel until a router is bought | decided |
+| F11 | Router table (FR: table de défonceuse · NL: freestafel) | should | A framed opening for an insert plate (FR: plaque d'insertion · NL: inlegplaat), built now and closed by a flush filler panel until a router (FR: défonceuse · NL: bovenfrees) is bought | decided |
 | F12 | Storage | should | One full-width lower shelf; a clamp rack on one end | decided |
-| F13 | Power | should | Outdoor-rated switched socket strip fixed under the overhang, cable hook | decided |
-| F14 | Dust | should | Space kept on the lower shelf for a shop vacuum (purchase planned), sized when the model is known | decided |
+| F13 | Power | should | Outdoor-rated switched socket strip (FR: bloc multiprise · NL: stekkerdoos) fixed under the overhang, cable hook | decided |
+| F14 | Dust | should | Space kept on the lower shelf for a shop vacuum (FR: aspirateur d'atelier · NL: bouwstofzuiger) (purchase planned), sized when the model is known | decided |
 | F15 | Support for long stock | should | Two lift-off wings that hook onto the ends and are stored off the bench | decided |
 | F16 | Weather cover | could | Fitted cover over the top when parked | decided |
-| F17 | Built-in table saw | won't | Not built. See section 5 | decided |
+| F17 | Built-in table saw (FR: scie sur table · NL: tafelzaag) | won't | Not built. See section 5 | decided |
 | F18 | Tool storage on the bench | won't | Power tools are stored indoors: condensation under a roof rusts them | decided |
 
 ## 4. Tools and the bench
@@ -66,22 +70,22 @@ Priority: must / should / could / won't. Status: decided / proposed / open.
 How each tool relates to the bench, and how much it would really be used for this kind of work. Detail
 and sources: [tool guide](../../docs/workshop/tool-guide.md).
 
-| Tool (FR · NL) | Owned? | Used with the bench for | Use | Verdict |
+| Tool | Owned? | Used with the bench for | Use | Verdict |
 |---|---|---|---|---|
-| Circular saw (scie circulaire · cirkelzaag) | yes, blade 160–190 mm | Crosscuts with a square; sheets and rips with a straightedge guide. Cuts the 44 mm frame timber in one pass | high | core |
-| Drill/driver (perceuse-visseuse · accuboormachine) | yes | Every joint | high | core |
-| Jigsaw (scie sauteuse · decoupeerzaag) | yes | Notches, cut-outs, curves | medium | core |
-| Sander (ponceuse · schuurmachine) | yes | Surface prep, easing edges | high | core |
-| Clamps (serre-joints · lijmklemmen) | yes | Holding guides and work to the overhang | high | core |
-| Vise (étau · bankschroef, voortang) | no | Holding boards on edge and upright | high once fitted | core, buy with the bench |
-| Bench dogs Ø20 mm (butées · bankhaken) | no | Holding flat work on the top | medium–high | high value, cheap |
-| Miter saw (scie à onglet · afkortzaag) | no | Repeat crosscuts of frame timber | medium; high on slat-heavy projects | useful, not essential — give it a place, do not build the bench around it |
-| Router (défonceuse · bovenfrees) | no | Rounding edges (matters outdoors), flush trimming; later grooves | medium hand-held; low in a table at first | useful early hand-held; the opening for a table insert is built now |
-| Plunge saw + rail (scie plongeante · invalzaag) | no | Sheet goods, long rips, with far better dust control | medium–high | first cutting upgrade to consider |
-| Pocket-hole jig | no | Fast hidden screw joints | medium | optional |
-| Shop vacuum (aspirateur · bouwstofzuiger) | no, purchase planned | Dust from sander and saws | high | high value |
-| Table saw (scie sur table · tafelzaag) | no | Narrow and repeat rips | low for now | later, only if rips become routine |
-| Planer, jointer, bandsaw, drill press | no | Rough timber, resawing | very low with planed stock | not needed |
+| Circular saw (FR: scie circulaire · NL: cirkelzaag) | yes, blade 160–190 mm | Crosscuts with a square; sheets and rips with a straightedge guide. Cuts the 44 mm frame timber in one pass | high | core |
+| Drill/driver (FR: perceuse-visseuse · NL: accuboormachine) | yes | Every joint | high | core |
+| Jigsaw (FR: scie sauteuse · NL: decoupeerzaag) | yes | Notches, cut-outs, curves | medium | core |
+| Sander (FR: ponceuse · NL: schuurmachine) | yes | Surface prep, easing edges | high | core |
+| Clamps (FR: serre-joints · NL: lijmklemmen) | yes | Holding guides and work to the overhang | high | core |
+| Vise (FR: étau, presse d'établi · NL: bankschroef, voortang) | no | Holding boards on edge and upright | high once fitted | core, buy with the bench |
+| Bench dogs Ø20 mm (FR: butées d'établi · NL: bankhaken) | no | Holding flat work on the top | medium–high | high value, cheap |
+| Miter saw (FR: scie à onglet · NL: afkortzaag) | no | Repeat crosscuts of frame timber | medium; high on slat-heavy projects | useful, not essential — give it a place, do not build the bench around it |
+| Router (FR: défonceuse · NL: bovenfrees) | no | Rounding edges (matters outdoors), flush trimming; later grooves | medium hand-held; low in a table at first | useful early hand-held; the opening for a table insert is built now |
+| Plunge saw + rail (FR: scie plongeante sur rail · NL: invalzaag met geleiderail) | no | Sheet goods, long rips, with far better dust control | medium–high | first cutting upgrade to consider |
+| Pocket-hole jig (FR: gabarit pour vis en biais · NL: pocket-hole boormal) | no | Fast hidden screw joints | medium | optional |
+| Shop vacuum (FR: aspirateur d'atelier · NL: bouwstofzuiger) | no, purchase planned | Dust from sander and saws | high | high value |
+| Table saw (FR: scie sur table · NL: tafelzaag) | no | Narrow and repeat rips | low for now | later, only if rips become routine |
+| Planer (FR: raboteuse · NL: vandiktebank), jointer (FR: dégauchisseuse · NL: vlakbank), bandsaw (FR: scie à ruban · NL: lintzaag), drill press (FR: perceuse à colonne · NL: kolomboormachine) | no | Rough timber, resawing | very low with planed stock | not needed |
 
 ## 5. Cutting sheets and rips: the circular saw question
 
@@ -90,9 +94,9 @@ Three ways to cover the same need:
 
 | Option | What it is | Risk | Cost |
 |---|---|---|---|
-| **A. Saw on top, guided** (recommended) | The saw is used the right way up, running along a home-made plywood straightedge; the sheet lies on sacrificial battens or foam on the bench. A hinged rail over the dog holes can come later for repeat square cuts. A budget plunge saw with rail is the upgrade | As safe as normal circular-saw use; guard and trigger work as designed | about €10 for the guide; €120–150 for a plunge saw later |
-| B. Purpose-built saw table | A commercial table made to take a hand-held saw underneath, with its own guard, safety switch and a riving-knife requirement. It would stand on or beside the bench | Acceptable when used as its manual says, and only with a saw that has a riving knife | about €240–450 |
-| C. Home-made inverted saw in the bench | Saw screwed under an insert plate, trigger tied on, switched at the plug | **High.** No blade guard, usually no riving knife, trigger locked on, no protection against restarting after a power cut, improvised fence. The saw's manual forbids it. Kickback on narrow rips is the typical injury | low |
+| **A. Saw on top, guided** (recommended) | The saw is used the right way up, running along a home-made plywood straightedge; the sheet lies on sacrificial battens (FR: tasseaux · NL: latten) or foam on the bench. A hinged rail over the dog holes can come later for repeat square cuts. A budget plunge saw with rail is the upgrade | As safe as normal circular-saw use; guard and trigger work as designed | about €10 for the guide; €120–150 for a plunge saw later |
+| B. Purpose-built saw table | A commercial table made to take a hand-held saw underneath, with its own guard, safety switch and a riving-knife (FR: couteau diviseur · NL: spouwmes) requirement. It would stand on or beside the bench | Acceptable when used as its manual says, and only with a saw that has a riving knife | about €240–450 |
+| C. Home-made inverted saw in the bench | Saw screwed under an insert plate, trigger tied on, switched at the plug | **High.** No blade guard (FR: protège-lame · NL: beschermkap), usually no riving knife, trigger locked on, no protection against restarting after a power cut, improvised fence. The saw's manual forbids it. Kickback on narrow rips is the typical injury | low |
 
 **Decided 2026-12-27: option A.** The top is designed so that nothing prevents B or a real jobsite saw
 later. Option C is documented because it was asked about; it is not built. Most of the
@@ -116,8 +120,8 @@ open to change until the spec is approved.
 
 **Top**
 
-- Two layers of 18 mm exterior-glued plywood, glued (D4) and screwed: 36 mm. A published basic bench
-  uses the same build.
+- Two layers of 18 mm exterior-glued plywood, glued with D4 wood glue (FR: colle à bois · NL:
+  houtlijm) and screwed: 36 mm. A published basic bench uses the same build.
 - A 3 mm hardboard skin on top, screwed so it can be replaced.
 - Overhang of 50 mm beyond the frame on all four sides, for clamps.
 - Dog holes Ø20 mm on a 96 mm grid over one zone. In a 36 mm top, dogs work, and clamps work when fed
@@ -134,7 +138,8 @@ open to change until the spec is approved.
 
 **Frame**
 
-- Legs and rails from planed spruce 44×94, designed around that width so nothing is ripped.
+- Legs and rails from planed spruce 44×94 (FR: épicéa raboté · NL: vuren geschaafd), designed around
+  that width so nothing is ripped.
 - Rails at two heights on every side, and the lower shelf screwed down as a stiffening panel, so the
   frame does not rack. No diagonal braces (the current model cannot draw them, and panels do the job).
 - Joints screwed through face grain where they carry load, not only into end grain.

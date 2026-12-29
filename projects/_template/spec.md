@@ -1,5 +1,7 @@
 # Spec — <project title>
 
+**English** · [Français](spec.fr.md)
+
 **Status:** draft
 
 > Template. Replace the text in angle brackets, delete what does not apply, and keep the section
@@ -15,7 +17,7 @@
 |---|---|---|
 | Maximum width × depth × height | <mm> | <measured / decided> |
 | Where it lives | <indoors / outdoors / covered outdoors> | |
-| Must it move? | <no / on casters over … floor> | |
+| Must it move? | <no / on casters (FR: roulettes · NL: wielen) over … floor> | |
 | Heaviest load | <what, about how many kg> | |
 | Tools available to build it | see `docs/workshop/tools.md` | |
 | Budget ceiling | <€ or none> | |

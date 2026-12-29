@@ -1,5 +1,7 @@
 # Template project — sample frame
 
+**English** · [Français](README.fr.md)
+
 The starting point for a new project, and the smoke test for the toolchain. It is a small table: four
 legs, rails, a notched lower shelf and an overhanging top. It shows how a design is written; it is not
 a finished piece of furniture.

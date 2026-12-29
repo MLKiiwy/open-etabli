@@ -1,5 +1,7 @@
 # CAD options, and why this stack
 
+**English** · [Français](cad-options.fr.md)
+
 Research from 2026-12-27 into how to produce woodworking plans from code. The requirement: an agent or
 a person edits a text file, and scripts generate — without a GUI — a 3D picture, dimensioned views, an
 exploded view, a cut list, one drawing per part, and a shopping list, all as files that diff well in
@@ -17,7 +19,8 @@ Reasons:
 
 - Woodworking parts here are almost all rectangular, so a CAD kernel is not needed for the outputs
   that matter most (cut list, drawings).
-- The source stays readable for someone who is not a CAD user: a list of boards with numbers.
+- The source stays readable for someone who is not a CAD user: a list of boards
+  (FR: planche · NL: plank) with numbers.
 - OpenSCAD renders a PNG from the command line in seconds, and its app gives sliders to explode the
   model.
 - Every real-world example found pairs a modeller with its own script layer for cut lists and
@@ -61,7 +64,7 @@ projects (Fornjot, CADmium, CadHub).
 | Repository | What it shows |
 |---|---|
 | [dompm/woodworking](https://github.com/dompm/woodworking) | OpenSCAD models → orthographic and exploded PNGs, cut lists, guides. No licence |
-| [fxdave/woodworkers-lib](https://github.com/fxdave/woodworkers-lib) | OpenSCAD panels that print their own cut list |
+| [fxdave/woodworkers-lib](https://github.com/fxdave/woodworkers-lib) | OpenSCAD panels (FR: panneau · NL: plaatmateriaal) that print their own cut list |
 | [CameronBrooks11/tiny-house-scad](https://github.com/CameronBrooks11/tiny-house-scad) | Cut list and buy list from OpenSCAD `echo` |
 | [jtgcyber/home-diy-skills](https://github.com/jtgcyber/home-diy-skills) | build123d "from boxes", with its own dependency-free SVG drawing kit |
 | [PhilipMathieu/wood](https://github.com/PhilipMathieu/wood) | Closest architecture: parts with cut-list metadata, stock file with dated prices, 1D and 2D optimisers, checks. No licence |

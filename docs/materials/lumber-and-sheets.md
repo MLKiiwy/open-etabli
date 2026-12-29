@@ -1,5 +1,7 @@
 # Lumber and sheet goods
 
+**English** · [Français](lumber-and-sheets.fr.md)
+
 What Dutch DIY stores and timber merchants actually stock, and what suits a project that lives outdoors
 under a roof. The machine-readable version, with prices, is [catalog/stock.yaml](../../catalog/stock.yaml);
 this page explains it. Prices and stock were read on 2026-12-27; items marked *unverified* come from
@@ -7,8 +9,8 @@ search results because the shop's own page could not be opened.
 
 ## Planed softwood
 
-The standard structural timber is planed spruce — **vuren geschaafd** (FR: *épicéa raboté*). Sizes on the
-label are the real, finished sizes in millimetres.
+The standard structural timber is planed spruce (FR: épicéa raboté · NL: vuren geschaafd). Sizes on
+the label are the real, finished sizes in millimetres.
 
 | Section (mm) | Typical use | Seen lengths (mm) | Seen price |
 |---|---|---|---|
@@ -29,8 +31,9 @@ Design notes:
 
 - **Design around 44×69, 44×94, 44×144 and 38×89.** They are stocked everywhere and priced sensibly.
   Some in-between sections (44×119, 33×69) were priced far out of line.
-- **Square posts** (69×69, 70×70, 90×90) and **Douglas fir / larch** were not found in the planed-timber
-  listings read; they are usually in the garden-timber range (unverified).
+- **Square posts** (FR: poteaux · NL: palen; 69×69, 70×70, 90×90) and **Douglas fir / larch** (FR:
+  douglas / mélèze · NL: douglas / lariks) were not found in the planed-timber listings read; they are
+  usually in the garden-timber range (unverified).
 - **Lengths** come in a series: 2100, 2400, 2700, 3000, 3600 mm at one chain; 2100, 2400, 2700, 3000,
   3300, 3900 mm at another. Length tolerance is about −10 / +5 mm, and ends are not square: allow a
   trim cut per board.
@@ -41,8 +44,8 @@ Design notes:
 
 ## Sheet goods
 
-Common sheet sizes are 2440×1220 mm; some products come in 2500×1250 or 2500×1220, and small "handy"
-panels in 1220×610.
+Sheet goods (FR: panneaux · NL: plaatmateriaal): common sheet sizes are 2440×1220 mm; some products
+come in 2500×1250 or 2500×1220, and small "handy" panels in 1220×610.
 
 | Material (EN) | NL | FR | Seen size and price | Outdoors under a roof |
 |---|---|---|---|---|
@@ -68,11 +71,12 @@ For a bench top that lives outdoors under a roof (general guidance, not from a r
 
 ## Glue and finish
 
-- **Glue classes (EN 204):** D3 is rated for exterior use where the joint is not exposed to weather;
-  D4 is for weather exposure with surface protection. Use D3 at minimum, D4 for laminating a top.
-- **Fasteners:** coated or A2 stainless screws.
-- **Finish:** stain (NL *beits*, FR *lasure*), varnish (*lak* / *vernis*) or oil (*olie* / *huile*) on
-  every face, with extra coats on end grain and sheet edges.
+- **Wood glue (FR: colle à bois · NL: houtlijm), classes of EN 204:** D3 is rated for exterior use
+  where the joint is not exposed to weather; D4 is for weather exposure with surface protection. Use
+  D3 at minimum, D4 for laminating a top.
+- **Fasteners:** coated or A2 stainless screws (FR: vis · NL: schroeven).
+- **Finish:** stain (FR: lasure · NL: beits), varnish (FR: vernis · NL: lak) or oil (FR: huile · NL:
+  olie) on every face, with extra coats on end grain and sheet edges.
 
 ## Cutting service
 

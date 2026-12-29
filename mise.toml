@@ -16,8 +16,12 @@ description = "Check the toolchain and the skill links"
 run = "scripts/doctor.sh"
 
 [tasks.test]
-description = "Run the unit tests"
-run = "uv run pytest -q"
+description = "Run the unit tests and the translation check"
+run = ["uv run pytest -q", "uv run python scripts/translations.py"]
+
+[tasks.translations]
+description = "Check the French translations; --stamp <file.fr.md> records one as up to date"
+run = "uv run python scripts/translations.py"
 
 [tasks.build]
 description = "Validate a project and generate its plan pack: mise run build <project>"

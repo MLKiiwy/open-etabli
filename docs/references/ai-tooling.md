@@ -1,5 +1,7 @@
 # AI tooling: skills, MCP servers and apps
 
+**English** · [Français](ai-tooling.fr.md)
+
 A survey from 2026-12-27 of agent tooling that could help a woodworking repository: agent skills, MCP
 servers, and apps that generate plans. Short version: nothing off the shelf fits metric, screw-joined
 projects sourced from Dutch shops, but there is a lot worth learning from.
@@ -11,14 +13,14 @@ projects sourced from Dutch shops, but there is a lot worth learning from.
 | Server | Why | Notes |
 |---|---|---|
 | [openscad-mcp](https://github.com/RobertCoop/openscad-mcp) (MIT) | Lets an agent render and inspect `.scad` models interactively | Pinned to 0.6.1. Needs OpenSCAD installed. The build itself does not depend on it |
-| [mcp-youtube-transcript](https://github.com/jkawamoto/mcp-youtube-transcript) (MIT) | Many workbench designs exist only as videos; this reads their transcripts for research | Pinned to tag v0.8.5. Read-only |
+| [mcp-youtube-transcript](https://github.com/jkawamoto/mcp-youtube-transcript) (MIT) | Many workbench (FR: établi · NL: werkbank) designs exist only as videos; this reads their transcripts for research | Pinned to tag v0.8.5. Read-only |
 
 ## Reviewed and not wired
 
 | Server | Verdict |
 |---|---|
 | [build123d-mcp](https://github.com/pzfreo/build123d-mcp) (Apache-2.0, very active) | Best-maintained CAD server found, but for a different stack. It runs agent-written Python behind an import allowlist; its own docs call it local-development only |
-| [NestingCalc](https://nestingcalc.com/) (hosted, closed, no key) | Cutting optimisers and timber calculators. Could cross-check our own packing; part sizes would go to a third party. To try it: `{"type": "http", "url": "https://mcp.nestingcalc.com/mcp"}` |
+| [NestingCalc](https://nestingcalc.com/) (hosted, closed, no key) | Cutting optimisers and timber (FR: bois d'œuvre · NL: hout) calculators. Could cross-check our own packing; part sizes would go to a third party. To try it: `{"type": "http", "url": "https://mcp.nestingcalc.com/mcp"}` |
 | [WoodSketch](https://github.com/FMastro/woodsketch) (Apache-2.0, local app + CLI) | Parametric furniture recipes with cut lists and build sheets; US defaults with metric overrides. Needs its app installed |
 | CutPlan, SmartCut (hosted) | One-tool or tightly limited free tiers. Skip |
 | ShopPrentice Studio (hosted, OAuth) | Designs live in their account. Inspiration only |
@@ -63,8 +65,11 @@ is not), and repositories without a licence.
 1. A Dutch stock catalogue with dated price provenance — no store API exists, so prices are read by a
    person or an agent and confirmed.
 2. Furniture assembly drawings: multi-part views, part numbers, exploded views, per-part sheets.
-3. Screw-joined construction-lumber joinery: screw schedules, pre-drilling, hardware lists.
-4. Workbench checks: racking, caster load, tipping with a vise overhang, top deflection.
-5. Tool-aware planning from the tool inventory, including cut sequences for a circular saw.
-6. A combined board and sheet optimiser with offcut reuse.
+3. Screw-joined construction-lumber joinery: screw (FR: vis à bois · NL: houtschroef) schedules, pre-drilling, hardware lists.
+4. Workbench checks: racking, caster (FR: roulette · NL: wiel) load, tipping with a vise
+   (FR: étau · NL: bankschroef) overhang, top deflection.
+5. Tool-aware planning from the tool inventory, including cut sequences for a circular saw
+   (FR: scie circulaire · NL: cirkelzaag).
+6. A combined board (FR: planche · NL: plank) and sheet (FR: panneau · NL: plaatmateriaal)
+   optimiser with offcut reuse.
 7. Build steps tied to the model.

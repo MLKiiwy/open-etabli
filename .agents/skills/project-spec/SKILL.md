@@ -58,6 +58,15 @@ A spec cannot be approved while any of these is unknown. Ask for the missing one
 
 Priorities follow MoSCoW. Keep "must" short: every must-have costs material, time and complexity.
 
+## The French file
+
+`spec.fr.md` is the translation of `spec.md` and changes with it, in the same edit: same sections,
+same tables, same numbers, same decision lines. Write the English first, then the French, then run
+`mise run translations --stamp projects/<name>/spec.fr.md`. The `Status:` line is identical in both
+files. When the interview is held in French, the spec is still written in English first. Tools,
+materials and hardware carry their French and Dutch terms beside the name
+(`docs/conventions.md`, section Languages).
+
 ## Design lock
 
 When no open question is left that changes the structure, ask the owner to approve. On approval set

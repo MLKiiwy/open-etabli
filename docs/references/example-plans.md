@@ -1,5 +1,7 @@
 # Notes on the example plan packs
 
+**English** · [Français](example-plans.fr.md)
+
 Four commercial plan PDFs are kept locally in `examples/` (gitignored, not redistributable). These
 notes record what their format is and which ideas are worth borrowing. Nothing from the files is
 reproduced here.
@@ -27,10 +29,10 @@ finish, safety notes, and the source model.
 
 | File | Piece | Overall size (mm) | Construction |
 |---|---|---|---|
-| `mobile-etabli-for-woodwork.pdf` (64 pages) | Mobile workbench with a miter-saw area and a table-saw bay | 2400 × 900 × 900 | 80×80 posts and beams, 18 mm panels, 30 mm top in three pieces, six casters, 27 part numbers |
+| `mobile-etabli-for-woodwork.pdf` (64 pages) | Mobile workbench with a miter-saw (FR: scie à onglet · NL: afkortzaag) area and a table-saw (FR: scie sur table · NL: tafelzaag) bay | 2400 × 900 × 900 | 80×80 posts and beams (FR: poteaux et poutres · NL: palen en balken), 18 mm panels (FR: panneaux · NL: plaatmateriaal), 30 mm top in three pieces, six casters (FR: roulettes · NL: wielen), 27 part numbers |
 | `mobile-small-table.pdf` (20 pages) | Slatted work table on casters | 1500 × 800 × 690 | 80×80 legs, 70×25 rails, 100×20 slats, 9 part numbers |
 | `mobile-small-furniture.pdf` (44 pages) | Kitchen trolley with drawer and door | 800 × 600 × 830 | 60×60 legs, 20 mm panels, 19 part numbers |
-| `outside-furniture-along-wall.pdf` (41 pages) | Potting bench with pegboard back | 1240 × 470 × 1300 | 100×20 and 80×20 boards, 18 mm panels, 18 part numbers |
+| `outside-furniture-along-wall.pdf` (41 pages) | Potting bench with pegboard (FR: panneau perforé · NL: gaatjesboard) back | 1240 × 470 × 1300 | 100×20 and 80×20 boards, 18 mm panels, 18 part numbers |
 
 ## Ideas worth borrowing for the workbench
 
@@ -49,6 +51,8 @@ What to change for this project:
 - It is 2400 mm long and uses 80×80 timber and a 30 mm top, neither of which is common Dutch shop
   stock. This project targets about 1500 mm and 44 mm sections with a doubled 18 mm top.
 - It hosts a real table saw. This project has none; see the cutting section of the workbench spec.
-- Many parts have notched corners that need accurate jigsaw or router work. Fewer notches suit the
-  tools owned.
-- Its joinery appears to rely on angled pocket screws throughout; a pocket-hole jig is not owned yet.
+- Many parts have notched corners that need accurate jigsaw (FR: scie sauteuse · NL: decoupeerzaag) or
+  router (FR: défonceuse · NL: bovenfrees) work. Fewer notches suit the tools owned.
+- Its joinery appears to rely on angled pocket screws (FR: vis en biais · NL: pocket-hole schroeven)
+  throughout; a pocket-hole jig (FR: gabarit pour vis en biais · NL: pocket-hole boormal) is not owned
+  yet.

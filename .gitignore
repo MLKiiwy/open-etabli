@@ -1,6 +1,7 @@
 # Third-party reference plans: local only, never published
 examples/*
 !examples/README.md
+!examples/README.fr.md
 
 # Local-only agent context and personal notes
 CLAUDE.local.md

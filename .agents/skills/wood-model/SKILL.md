@@ -47,6 +47,10 @@ Rules:
   shelf heights, clear openings, overhangs.
 - Add a stock item to `catalog/stock.yaml` (with a dated offer) before using it. Never invent a
   section.
+- Every text the plan pack prints carries its French version: the design's title, part names, part
+  notes, hardware notes and `Design.notes` are written `Text("leg", fr="pied")`. Change both when one
+  changes. Take part words from `docs/glossary.md`. Notes on holes and cut-outs and fixture names
+  appear only on the drawings and stay plain English strings.
 
 ## Screw joinery conventions
 
@@ -71,6 +75,7 @@ These are working rules of thumb, not engineering values; the `design-review` sk
 | `too-big-for-sheet` | Panel over 2440 × 1220 | Split the panel over a rail |
 | `hole-outside` | Negative coordinate misread | `x=-25` means 25 mm from the far end |
 | `cutout-outside` | An opening touching or crossing an edge | Use a `Notch` for an opening that reaches the edge |
+| `untranslated` (warning) | A name or note written as a plain string | Write it as `Text("…", fr="…")` |
 
 If a design needs something the model cannot express (an angled brace, a half-lap), do not fake it
 with a wrong box. Leave it out of the model, describe it in `Design.notes`, and tell the owner.
