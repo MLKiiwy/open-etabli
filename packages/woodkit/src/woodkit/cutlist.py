@@ -6,6 +6,7 @@ import csv
 import io
 from dataclasses import dataclass, field
 
+from .i18n import counted, say, t
 from .model import Resolved
 
 
@@ -53,16 +54,16 @@ def ref_of(rows: list[CutRow]) -> dict[int, int]:
     return {inst.index: row.ref for row in rows for inst in row.instances}
 
 
-def _features(row: CutRow) -> str:
+def _features(row: CutRow, lang: str = "en") -> str:
     bits = []
     if row.holes:
-        bits.append(f"{row.holes} hole{'s' if row.holes > 1 else ''}")
+        bits.append(counted(row.holes, "hole", lang))
     if row.notches:
-        bits.append(f"{row.notches} notch{'es' if row.notches > 1 else ''}")
+        bits.append(counted(row.notches, "notch", lang))
     if row.cutouts:
-        bits.append(f"{row.cutouts} cut-out{'s' if row.cutouts > 1 else ''}")
+        bits.append(counted(row.cutouts, "cut-out", lang))
     if row.note:
-        bits.append(row.note)
+        bits.append(say(row.note, lang))
     return ", ".join(bits)
 
 
@@ -76,19 +77,23 @@ def cutlist_csv(rows: list[CutRow]) -> str:
     return buf.getvalue()
 
 
-def cutlist_md(rows: list[CutRow], title: str) -> str:
+def cutlist_md(rows: list[CutRow], title: str, lang: str = "en") -> str:
+    head = ["No.", "Part", "Qty", "Length", "Width", "Thickness", "Stock", "Features"]
     lines = [
-        f"# Cut list — {title}",
+        "# " + t("Cut list — {title}", lang, title=say(title, lang)),
         "",
-        "All dimensions in millimetres. Generated from `model/design.py`; do not edit.",
+        t("**English** · [Français]({name}.fr.md)", lang, name="cutlist"),
         "",
-        "| No. | Part | Qty | Length | Width | Thickness | Stock | Features |",
+        t("All dimensions in millimetres. Generated from `model/design.py`; do not edit.", lang),
+        "",
+        "| " + " | ".join(t(h, lang) for h in head) + " |",
         "|---:|---|---:|---:|---:|---:|---|---|",
     ]
     for r in rows:
         lines.append(
-            f"| {r.ref} | {r.name} | {r.qty} | {r.length:g} | {r.width:g} | {r.thickness:g} "
-            f"| `{r.stock}` | {_features(r)} |"
+            f"| {r.ref} | {say(r.name, lang)} | {r.qty} | {r.length:g} | {r.width:g} | {r.thickness:g} "
+            f"| `{r.stock}` | {_features(r, lang)} |"
         )
-    lines += ["", f"{sum(r.qty for r in rows)} pieces, {len(rows)} different parts.", ""]
+    lines += ["", t("{pieces} pieces, {parts} different parts.", lang,
+                    pieces=sum(r.qty for r in rows), parts=len(rows)), ""]
     return "\n".join(lines)

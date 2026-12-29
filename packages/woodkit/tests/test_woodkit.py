@@ -2,10 +2,11 @@ from pathlib import Path
 
 import pytest
 
-from woodkit import Board, Design, Hole, Notch, Panel
-from woodkit.bom import build_bom, pack_lengths, pack_sheets, plan_boards
+from woodkit import Board, Design, Hardware, Hole, Notch, Panel, Text
+from woodkit.bom import bom_md, build_bom, pack_lengths, pack_sheets, plan_boards
 from woodkit.checks import run_checks
-from woodkit.cutlist import build_cutlist, cutlist_csv
+from woodkit.cutlist import build_cutlist, cutlist_csv, cutlist_md
+from woodkit.i18n import FR, money, stock_label
 from woodkit.model import ModelError, resolve
 from woodkit.scad import emit_scad
 from woodkit.stock import find_catalog, load_catalog
@@ -122,7 +123,6 @@ def test_pack_sheets_counts_sheets():
 
 
 def test_bom_totals_only_priced_lines(catalog):
-    from woodkit import Hardware
     d = Design("t", "t", [Board("rail", "vuren-44x94", 1200), Panel("top", "plywood-pine-18", (1200, 600))],
                hardware=[Hardware("caster-100-brake-150kg", 4), Hardware("screw-4x30", 1)])
     bom = build_bom(d, build_cutlist(resolve(d, catalog)), catalog)
@@ -203,3 +203,43 @@ def test_side_view_from_the_right_has_the_front_on_the_right(catalog):
     # overall depth 544: the front leg (94 deep) is drawn at the right, the back post at the left
     assert 'x="450" y="0" width="94" height="500"' in side
     assert 'x="0" y="200" width="44" height="300"' in side
+
+
+def test_text_is_its_english_string_and_carries_the_french(catalog):
+    leg = Board(Text("leg", fr="pied"), "vuren-44x94", 800, axis="z", holes=[Hole(50, 20)],
+                note=Text("glued", fr="collé"))
+    d = Design("t", Text("Table", fr="Table basse"), [leg, leg.placed(500, 0, 0), Board("leg", "vuren-44x94", 700, at=(0, 500, 0))])
+    rows = build_cutlist(resolve(d, catalog))
+    assert [(r.name, r.qty) for r in rows] == [("leg", 2), ("leg", 1)]
+    english, french = cutlist_md(rows, d.title), cutlist_md(rows, d.title, "fr")
+    assert "# Cut list — Table\n" in english and "| leg | 2 |" in english and "1 hole, glued" in english
+    assert "# Fiche de débit — Table basse\n" in french and "| pied | 2 |" in french and "1 trou, collé" in french
+    assert "[Français](cutlist.fr.md)" in english and "[English](cutlist.md)" in french
+    assert "pied" not in cutlist_csv(rows)  # the CSV exists once, in English
+
+
+def test_a_text_without_french_is_reported_once(catalog):
+    d = Design("t", Text("Table", fr="Table"),
+               [Board("rail", "vuren-44x94", 500), Board("rail", "vuren-44x94", 500, at=(0, 100, 0))],
+               hardware=[Hardware("screw-4x40", 1, "some")], notes=[Text("Glue it.", fr="Coller.")])
+    findings = [f for f in run_checks(d, resolve(d, catalog)) if f.code == "untranslated"]
+    assert [f.severity for f in findings] == ["warn", "warn"]
+    assert '"rail"' in findings[0].message and '"some"' in findings[1].message
+
+
+def test_shopping_list_names_stock_in_three_languages(catalog):
+    d = Design("t", "t", [Board("rail", "vuren-44x94", 1200), Panel("top", "plywood-pine-18", (1200, 600))],
+               hardware=[Hardware("caster-100-brake-150kg", 4), Hardware("screw-4x30", 1), Hardware("no-such-key", 1)])
+    bom = build_bom(d, build_cutlist(resolve(d, catalog)), catalog)
+    spruce = catalog.get("vuren-44x94")
+    assert stock_label(spruce, "en") == "planed spruce 44×94 (FR: épicéa raboté 44×94 · NL: vuren geschaafd 44×94)"
+    assert stock_label(spruce, "fr") == "épicéa raboté 44×94 (EN: planed spruce 44×94 · NL: vuren geschaafd 44×94)"
+    english, french = bom_md(bom, d), bom_md(bom, d, "fr")
+    assert stock_label(spruce, "en") in english and stock_label(spruce, "fr") in french
+    assert "€7.20" in english and "7,20 €" in french
+    assert money(1234.5, "fr") == "1 234,50 €" and money(None, "fr") == "—"
+    # same tables in both languages, and no English sentence left in the French file
+    assert english.count("\n|") == french.count("\n|")
+    for sentence in ("Check prices", "not in catalogue", "unverified", "Price source", "How to cut"):
+        assert sentence in english and sentence not in french
+    assert all(FR.values())

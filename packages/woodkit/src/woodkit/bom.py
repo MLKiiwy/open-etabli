@@ -5,6 +5,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from .cutlist import CutRow
+from .i18n import money, percent, say, stock_label, t
 from .model import Design
 from .stock import Catalog, Offer, Stock
 
@@ -191,80 +192,90 @@ def build_bom(design: Design, rows: list[CutRow], catalog: Catalog) -> Bom:
     return bom
 
 
-def _money(value: float | None) -> str:
-    return "—" if value is None else f"€{value:,.2f}"
-
-
-def _source(offer: Offer | None) -> str:
+def _source(offer: Offer | None, lang: str) -> str:
     if offer is None:
-        return "no offer in catalogue"
+        return t("no offer in catalogue", lang)
     name = f"[{offer.supplier}]({offer.url})" if offer.url else offer.supplier
-    flag = "" if offer.verified else " (unverified)"
-    return f"{name}, {offer.checked or 'undated'}{flag}"
+    flag = "" if offer.verified else f" ({t('unverified', lang)})"
+    return f"{name}, {offer.checked or t('undated', lang)}{flag}"
 
 
-def bom_md(bom: Bom, design: Design) -> str:
+def bom_md(bom: Bom, design: Design, lang: str = "en") -> str:
+    def price(offer: Offer | None) -> str:
+        return money(offer.price if offer else None, lang)
+
+    colon = " :" if lang == "fr" else ":"
+
+    def head(*columns: str) -> str:
+        return "| " + " | ".join(t(c, lang) for c in columns) + " |"
+
     out = [
-        f"# Shopping list — {design.title}",
+        "# " + t("Shopping list — {title}", lang, title=say(design.title, lang)),
         "",
-        "Generated from `model/design.py` and `catalog/stock.yaml`; do not edit.",
-        f"Board lengths allow {design.kerf:g} mm per saw cut and {design.end_trim:g} mm per board for squaring an end.",
+        t("**English** · [Français]({name}.fr.md)", lang, name="bom"),
+        "",
+        t("Generated from `model/design.py` and `catalog/stock.yaml`; do not edit.", lang),
+        t("Board lengths allow {kerf:g} mm per saw cut and {trim:g} mm per board for squaring an end.",
+          lang, kerf=design.kerf, trim=design.end_trim),
         "",
     ]
     if bom.boards:
         out += [
-            "## Boards",
+            "## " + t("Boards", lang),
             "",
-            "| Stock | Buy | Each | Cost | Waste | Price source |",
+            head("Stock", "Buy", "Each", "Cost", "Waste", "Price source"),
             "|---|---|---:|---:|---:|---|",
         ]
         for p in bom.boards:
             out.append(
-                f"| {p.stock.label} (`{p.stock.key}`) | {p.count} × {p.buy_length:g} mm "
-                f"| {_money(p.offer.price if p.offer else None)} | {_money(p.cost)} "
-                f"| {p.waste_pct:.0f}% | {_source(p.offer)} |"
+                f"| {stock_label(p.stock, lang)} (`{p.stock.key}`) | {p.count} × {p.buy_length:g} mm "
+                f"| {price(p.offer)} | {money(p.cost, lang)} "
+                f"| {percent(p.waste_pct, lang)} | {_source(p.offer, lang)} |"
             )
-        out += ["", "How to cut each board:", ""]
+        out += ["", t("How to cut each board:", lang), ""]
         for p in bom.boards:
             for i, pieces in enumerate(p.boards, 1):
-                out.append(f"- `{p.stock.key}` board {i} ({p.buy_length:g} mm): "
+                out.append(f"- `{p.stock.key}` {t('board', lang)} {i} ({p.buy_length:g} mm){colon} "
                            + " + ".join(f"{x:g}" for x in pieces))
         out.append("")
     if bom.sheets:
         out += [
-            "## Sheets",
+            "## " + t("Sheets", lang),
             "",
-            "| Stock | Buy | Each | Cost | Waste | Price source |",
+            head("Stock", "Buy", "Each", "Cost", "Waste", "Price source"),
             "|---|---|---:|---:|---:|---|",
         ]
         for s in bom.sheets:
             out.append(
-                f"| {s.stock.label} (`{s.stock.key}`) | {s.sheets} × {s.stock.sheet[0]:g} × {s.stock.sheet[1]:g} mm "
-                f"({s.pieces} pieces) | {_money(s.offer.price if s.offer else None)} | {_money(s.cost)} "
-                f"| {s.waste_pct:.0f}% | {_source(s.offer)} |"
+                f"| {stock_label(s.stock, lang)} (`{s.stock.key}`) "
+                f"| {s.sheets} × {s.stock.sheet[0]:g} × {s.stock.sheet[1]:g} mm "
+                f"({s.pieces} {t('pieces', lang)}) | {price(s.offer)} | {money(s.cost, lang)} "
+                f"| {percent(s.waste_pct, lang)} | {_source(s.offer, lang)} |"
             )
         out.append("")
     if bom.hardware:
         out += [
-            "## Hardware",
+            "## " + t("Hardware", lang),
             "",
-            "| Item | Qty | Each | Cost | Price source |",
+            head("Item", "Qty", "Each", "Cost", "Price source"),
             "|---|---:|---:|---:|---|",
         ]
         for h in bom.hardware:
-            label = f"{h.stock.label} (`{h.key}`)" if h.stock else f"`{h.key}` — not in catalogue"
+            label = (f"{stock_label(h.stock, lang)} (`{h.key}`)" if h.stock
+                     else f"`{h.key}` — {t('not in catalogue', lang)}")
             if h.note:
-                label += f" — {h.note}"
-            out.append(f"| {label} | {h.qty} | {_money(h.offer.price if h.offer else None)} "
-                       f"| {_money(h.cost)} | {_source(h.offer)} |")
+                label += f" — {say(h.note, lang)}"
+            out.append(f"| {label} | {h.qty} | {price(h.offer)} "
+                       f"| {money(h.cost, lang)} | {_source(h.offer, lang)} |")
         out.append("")
-    out.append(f"**Total of priced lines: {_money(bom.total)}**")
+    out.append("**" + t("Total of priced lines: {total}", lang, total=money(bom.total, lang)) + "**")
     caveats = []
     if bom.unpriced:
-        caveats.append(f"{bom.unpriced} line(s) have no price and are not in the total")
+        caveats.append(t("{n} line(s) have no price and are not in the total", lang, n=bom.unpriced))
     if bom.unverified:
-        caveats.append(f"{bom.unverified} price(s) are unverified")
+        caveats.append(t("{n} price(s) are unverified", lang, n=bom.unverified))
     if caveats:
-        out += ["", "Note: " + "; ".join(caveats) + ". Check prices in the shop before buying."]
+        out += ["", t("Note: {caveats}. Check prices in the shop before buying.", lang,
+                      caveats="; ".join(caveats) if lang == "en" else " ; ".join(caveats))]
     out.append("")
     return "\n".join(out)

@@ -7,8 +7,9 @@ cut list, shopping list, drawings, 3D model — is generated from that list.
 All dimensions are millimetres. Axes: X = width, Y = depth, Z = height.
 """
 
+from .i18n import Text
 from .model import Board, Cutout, Design, Dim, Fixture, Hardware, Hole, Notch, Panel, Part
 
 __version__ = "0.1.0"
 
-__all__ = ["Board", "Panel", "Part", "Hole", "Notch", "Cutout", "Hardware", "Fixture", "Dim", "Design", "__version__"]
+__all__ = ["Board", "Panel", "Part", "Hole", "Notch", "Cutout", "Hardware", "Fixture", "Dim", "Design", "Text", "__version__"]

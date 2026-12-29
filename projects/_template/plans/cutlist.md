@@ -1,5 +1,7 @@
 # Cut list — Sample frame
 
+**English** · [Français](cutlist.fr.md)
+
 All dimensions in millimetres. Generated from `model/design.py`; do not edit.
 
 | No. | Part | Qty | Length | Width | Thickness | Stock | Features |

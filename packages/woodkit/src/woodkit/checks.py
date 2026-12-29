@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from dataclasses import asdict, dataclass
 
+from .i18n import has
 from .model import Design, Resolved, bounds
 
 TOL = 0.5  # mm; overlaps or overruns smaller than this are ignored
@@ -26,7 +27,20 @@ def run_checks(design: Design, parts: list[Resolved]) -> list[Finding]:
     out += check_features(parts)
     out += check_collisions(parts)
     out += check_envelope(design, parts)
+    out += check_translations(design)
     return out
+
+
+def check_translations(design: Design) -> list[Finding]:
+    """Every text of the design that the French plan pack prints needs a French version."""
+    texts = [design.title, *design.notes]
+    for part in design.parts:
+        texts += [part.name, part.note]
+    texts += [h.note for h in design.hardware]
+    missing = list(dict.fromkeys(str(x) for x in texts if x and not has(x, "fr")))
+    return [Finding("warn", "untranslated",
+                    f'no French text for "{text}": write it as Text("…", fr="…") in design.py')
+            for text in missing]
 
 
 def check_stock_fit(design: Design, parts: list[Resolved]) -> list[Finding]:
