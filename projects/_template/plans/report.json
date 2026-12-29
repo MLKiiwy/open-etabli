@@ -26,8 +26,14 @@
     "different_parts": 6
   },
   "shopping": {
-    "total_priced_eur": 75.58,
+    "total_priced_eur": 72.63,
     "lines_without_price": 0,
-    "unverified_prices": 0
+    "unverified_prices": 1,
+    "wood_supplier": "hornbach",
+    "wood_by_supplier": {
+      "hornbach": 54.95,
+      "gamma": 99.15,
+      "praxis": null
+    }
   }
 }

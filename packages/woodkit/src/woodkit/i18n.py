@@ -109,6 +109,25 @@ FR = {
     "How to cut each board:": "Débit de chaque planche :",
     "board": "planche",
     "Sheets": "Panneaux",
+    "All the wood from one supplier": "Tout le bois chez un seul fournisseur",
+    "The boards and sheets above are priced at {supplier}, so the wood is a single "
+    "order. The same list at each supplier in the catalogue:":
+        "Les planches et les panneaux ci-dessus sont chiffrés chez {supplier} : le bois fait une seule "
+        "commande. La même liste chez chaque fournisseur du catalogue :",
+    "No supplier in the catalogue sells every board and sheet, so each line above "
+    "takes the cheapest offer. What each supplier covers:":
+        "Aucun fournisseur du catalogue ne vend toutes les planches et tous les panneaux : chaque ligne "
+        "ci-dessus prend l'offre la moins chère. Ce que couvre chaque fournisseur :",
+    "Supplier": "Fournisseur",
+    "Wood total": "Total bois",
+    "Remarks": "Remarques",
+    "used above": "retenu ci-dessus",
+    "no price for": "pas de prix pour",
+    "With the shop's free card": "Avec la carte gratuite du magasin",
+    "Delivery and cutting fees are not in these totals. The supplier is chosen on the "
+    "list price; set `wood_supplier` in `design.py` to name another.":
+        "La livraison et les frais de coupe ne sont pas dans ces totaux. Le fournisseur est choisi sur le "
+        "prix affiché ; indiquer `wood_supplier` dans `design.py` pour en retenir un autre.",
     "pieces": "pièces",
     "Hardware": "Quincaillerie",
     "Item": "Article",

@@ -9,7 +9,7 @@ from woodkit.cutlist import build_cutlist, cutlist_csv, cutlist_md
 from woodkit.i18n import FR, money, stock_label
 from woodkit.model import ModelError, resolve
 from woodkit.scad import emit_scad
-from woodkit.stock import find_catalog, load_catalog
+from woodkit.stock import Catalog, Offer, Stock, find_catalog, load_catalog
 from woodkit.svg import part_svg, view_svg
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -111,6 +111,10 @@ def test_plan_boards_prefers_cheapest_plan(catalog):
     # 2700 @ 4.85 takes two pieces per board -> 2 boards = 9.70; 3000 @ 5.40 also 2 boards = 10.80
     assert (plan.buy_length, plan.count) == (2700, 2)
     assert plan.cost == pytest.approx(9.70)
+    # 44×94 costs the same per metre at every length: 8 × 2700 and 6 × 3600 tie, and the shorter board wins
+    frame = [1400] * 4 + [1000] * 4 + [750] * 2 + [689] * 4 + [595] * 4 + [562] * 3 + [474] * 4 + [250] * 2
+    tie = plan_boards(catalog.get("vuren-44x94"), frame, kerf=3, end_trim=10, supplier="hornbach")
+    assert (tie.buy_length, tie.count) == (2700, 8)
 
 
 def test_pack_sheets_counts_sheets():
@@ -126,7 +130,8 @@ def test_bom_totals_only_priced_lines(catalog):
     d = Design("t", "t", [Board("rail", "vuren-44x94", 1200), Panel("top", "plywood-pine-18", (1200, 600))],
                hardware=[Hardware("caster-100-brake-150kg", 4), Hardware("screw-4x30", 1)])
     bom = build_bom(d, build_cutlist(resolve(d, catalog)), catalog)
-    assert bom.total == pytest.approx(7.20 + 31.45 + 4 * 18.15)
+    # a 1200 mm rail comes out of the shortest board, 2100 mm at 5.60
+    assert bom.total == pytest.approx(5.60 + 31.45 + 4 * 18.15)
     assert bom.unpriced == 1
 
 
@@ -236,10 +241,48 @@ def test_shopping_list_names_stock_in_three_languages(catalog):
     assert stock_label(spruce, "fr") == "épicéa raboté 44×94 (EN: planed spruce 44×94 · NL: vuren geschaafd 44×94)"
     english, french = bom_md(bom, d), bom_md(bom, d, "fr")
     assert stock_label(spruce, "en") in english and stock_label(spruce, "fr") in french
-    assert "€7.20" in english and "7,20 €" in french
+    assert "€5.60" in english and "5,60 €" in french
     assert money(1234.5, "fr") == "1 234,50 €" and money(None, "fr") == "—"
     # same tables in both languages, and no English sentence left in the French file
     assert english.count("\n|") == french.count("\n|")
     for sentence in ("Check prices", "not in catalogue", "unverified", "Price source", "How to cut"):
         assert sentence in english and sentence not in french
     assert all(FR.values())
+
+
+def test_wood_is_priced_at_one_supplier():
+    def offers(*rows):
+        return tuple(Offer(supplier, price, length, checked="2026-01-01", verified=supplier != "b") for supplier, price, length in rows)
+
+    names = {"en": "x", "fr": "x", "nl": "x"}
+    cat = Catalog({
+        # a sells boards cheaply and sheets dearly; b the reverse; c has no sheet
+        "board": Stock("board", "lumber", names, 44, 94, offers=offers(("a", 5.0, 2700), ("b", 9.0, 2400), ("c", 1.0, 2700))),
+        "sheet": Stock("sheet", "sheet", names, 18, sheet=(2440, 1220), offers=offers(("a", 40.0, None), ("b", 30.0, None))),
+    })
+    d = Design("t", "t", [Board("rail", "board", 1300), Board("rail", "board", 1300, at=(0, 100, 0)),
+                          Panel("top", "sheet", (1200, 600), at=(0, 0, 200))])
+    rows = build_cutlist(resolve(d, cat))
+    bom = build_bom(d, rows, cat)
+    quotes = {q.supplier: q for q in bom.quotes}
+    # a: one 2700 board takes both rails = 5 + 40; b: 2400 takes one rail per board = 18 + 30; c cannot supply the sheet
+    assert quotes["a"].total == pytest.approx(45) and quotes["b"].total == pytest.approx(48)
+    assert not quotes["c"].complete and [s.key for s in quotes["c"].missing] == ["sheet"]
+    # the cheapest line by line would be c's board and b's sheet; one order means a for both
+    assert bom.wood_supplier == "a" and {line.offer.supplier for line in [*bom.boards, *bom.sheets]} == {"a"}
+    assert bom.total == pytest.approx(45)
+    # the design can name its supplier
+    d.wood_supplier = "b"
+    pinned = build_bom(d, rows, cat)
+    assert pinned.wood_supplier == "b" and pinned.total == pytest.approx(48) and pinned.boards[0].count == 2
+    english, french = bom_md(pinned, d), bom_md(pinned, d, "fr")
+    assert "All the wood from one supplier" in english and "Tout le bois chez un seul fournisseur" in french
+    assert english.count("\n|") == french.count("\n|")
+    # a loyalty-card price is shown beside the list price and does not decide the supplier
+    carded = Catalog({**cat.items, "board": Stock("board", "lumber", names, 44, 94, offers=(
+        Offer("a", 5.0, 2700, checked="2026-01-01"), Offer("b", 9.0, 2400, checked="2026-01-01", card_price=2.0)))})
+    d.wood_supplier = None
+    quoted = build_bom(d, rows, carded)
+    b = next(q for q in quoted.quotes if q.supplier == "b")
+    assert (b.total, b.card_total) == (pytest.approx(48), pytest.approx(34)) and quoted.wood_supplier == "a"
+    assert "€34.00" in bom_md(quoted, d) and "34,00 €" in bom_md(quoted, d, "fr")

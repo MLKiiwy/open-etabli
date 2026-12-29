@@ -26,8 +26,20 @@ Débit de chaque planche :
 
 | Matériau | Acheter | Prix unitaire | Coût | Chutes | Source du prix |
 |---|---|---:|---:|---:|---|
-| contreplaqué pin 18 mm (EN: pine construction plywood 18 mm · NL: elliotis pine constructieplaat 18 mm) (`plywood-pine-18`) | 3 × 2440 × 1220 mm (9 pièces) | 31,45 € | 94,35 € | 45 % | [hornbach](https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/plaatmateriaal/S4485/), 2026-12-27 |
-| isorel 3 mm (EN: hardboard 3 mm · NL: hardboard 3 mm) (`hardboard-3`) | 2 × 2440 × 1220 mm (3 pièces) | 8,48 € | 16,96 € | 67 % | [hornbach](https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/plaatmateriaal/S4485/), 2026-12-27 |
+| contreplaqué pin 18 mm (EN: pine construction plywood 18 mm · NL: elliotis pine constructieplaat 18 mm) (`plywood-pine-18`) | 3 × 2440 × 1220 mm (9 pièces) | 31,45 € | 94,35 € | 45 % | [hornbach](https://www.hornbach.nl/p/constructieplaat-elliotis-pine-2-zijdige-tong-groef-2440x1220x18-mm/10000082/), 2026-12-29 |
+| isorel 3 mm (EN: hardboard 3 mm · NL: hardboard 3 mm) (`hardboard-3`) | 2 × 2440 × 1220 mm (3 pièces) | 8,48 € | 16,96 € | 67 % | [hornbach](https://www.hornbach.nl/p/hardboardplaat-2440x1220x3-mm/10000091/), 2026-12-29 |
+
+## Tout le bois chez un seul fournisseur
+
+Les planches et les panneaux ci-dessus sont chiffrés chez hornbach : le bois fait une seule commande. La même liste chez chaque fournisseur du catalogue :
+
+| Fournisseur | Planches | Panneaux | Total bois | Avec la carte gratuite du magasin | Remarques |
+|---|---|---|---:|---:|---|
+| hornbach | 8 × 44×94 × 2700 mm | 3 × 18 mm, 2 × 3 mm | 168,91 € | — | retenu ci-dessus |
+| gamma | 8 × 44×94 × 2700 mm | 3 × 18 mm, 2 × 3 mm | 290,67 € | 212,27 € | 3 prix non vérifié(s) |
+| praxis | 8 × 44×94 × 2700 mm | 3 × 18 mm, 2 × 3 mm | 302,55 € | — |  |
+
+La livraison et les frais de coupe ne sont pas dans ces totaux. Le fournisseur est choisi sur le prix affiché ; indiquer `wood_supplier` dans `design.py` pour en retenir un autre.
 
 ## Quincaillerie
 

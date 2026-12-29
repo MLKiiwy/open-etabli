@@ -2,7 +2,8 @@
 #
 # Every part in a design references a key in this file. Add an item here before using it.
 # A price is only as good as its date: `checked` is when it was seen, `verified: true` means
-# the catalogue page was opened and read (false = taken from a search result or a listing).
+# the product page was opened and read (false = taken from a search result or a listing).
+# `card_price` is the price with the shop's free loyalty card, where it differs from the list price.
 # Hornbach prices were read with one Dutch store selected; check your own store before buying.
 #
 # Dimensions in mm, prices in EUR including VAT.
@@ -10,7 +11,7 @@
 meta:
   region: greater Amsterdam, NL
   currency: EUR
-  last_review: 2026-12-27
+  last_review: 2026-12-29
 
 lumber:
   vuren-18x69:
@@ -18,66 +19,119 @@ lumber:
     thickness: 18
     width: 69
     offers:
-      - {supplier: hornbach, length: 2100, price: 2.48, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/"}
+      - {supplier: hornbach, length: 2100, price: 2.48, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/konsta-vuren-lat-geschaafd-18-x-69-x-2100-mm/5185392/"}
+      - {supplier: hornbach, length: 2700, price: 3.30, checked: 2026-12-29, verified: false,
+         url: "https://www.hornbach.nl/p/konsta-vuren-lat-geschaafd-18-x-69-x-2700-mm/5185393/"}
+      - {supplier: hornbach, length: 3600, price: 4.40, checked: 2026-12-29, verified: false,
+         url: "https://www.hornbach.nl/p/konsta-vuren-lat-geschaafd-18-x-69-x-3600-mm/5185394/"}
   vuren-18x94:
     name: {en: "planed spruce 18×94", nl: "vuren geschaafd 18×94", fr: "épicéa raboté 18×94"}
     thickness: 18
     width: 94
     offers:
-      - {supplier: hornbach, length: 2100, price: 4.16, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/"}
+      - {supplier: hornbach, length: 2100, price: 4.16, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/konsta-vuren-plank-geschaafd-18-x-94-x-2100-mm/5185395/"}
+      - {supplier: hornbach, length: 2700, price: 5.35, checked: 2026-12-29, verified: false,
+         url: "https://www.hornbach.nl/p/konsta-vuren-plank-geschaafd-18-x-94-x-2700-mm/5185865/"}
+      - {supplier: hornbach, length: 3600, price: 7.13, checked: 2026-12-29, verified: false,
+         url: "https://www.hornbach.nl/p/konsta-vuren-plank-geschaafd-18-x-94-x-3600-mm/5185866/"}
   vuren-18x144:
     name: {en: "planed spruce 18×144", nl: "vuren geschaafd 18×144", fr: "épicéa raboté 18×144"}
     thickness: 18
     width: 144
     offers:
-      - {supplier: hornbach, length: 2100, price: 6.93, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/"}
+      - {supplier: hornbach, length: 2100, price: 6.93, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/konsta-vuren-plank-geschaafd-18-x-144-x-ca-2100-mm/5185870/"}
+      - {supplier: hornbach, length: 2700, price: 8.91, checked: 2026-12-29, verified: false,
+         url: "https://www.hornbach.nl/p/konsta-vuren-plank-geschaafd-18-x-144-x-ca-2700-mm/5185871/"}
+      - {supplier: hornbach, length: 3600, price: 11.88, checked: 2026-12-29, verified: false,
+         url: "https://www.hornbach.nl/p/konsta-vuren-plank-geschaafd-18-x-144-x-ca-3600-mm/5185872/"}
   vuren-44x44:
     name: {en: "planed spruce 44×44", nl: "vuren geschaafd 44×44", fr: "épicéa raboté 44×44"}
     thickness: 44
     width: 44
     offers:
-      - {supplier: hornbach, length: 2700, price: 4.00, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/"}
+      - {supplier: hornbach, length: 2100, price: 3.09, checked: 2026-12-29, verified: false,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-44-x-ca-2100-mm/5185883/"}
+      - {supplier: hornbach, length: 2400, price: 3.55, checked: 2026-12-29, verified: false,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-44-x-ca-2400-mm/5185884/"}
+      - {supplier: hornbach, length: 2700, price: 4.00, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-44-x-ca-2700-mm/5185885/"}
+      - {supplier: hornbach, length: 3600, price: 5.29, checked: 2026-12-29, verified: false,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-44-x-ca-3600-mm/5185886/"}
   vuren-44x69:
     name: {en: "planed spruce 44×69", nl: "vuren geschaafd 44×69", fr: "épicéa raboté 44×69"}
     thickness: 44
     width: 69
-    note: "Also sold in 2100, 2400 and 3600 mm; only the lengths with a seen price are listed."
     offers:
-      - {supplier: hornbach, length: 2700, price: 4.85, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/"}
-      - {supplier: hornbach, length: 3000, price: 5.40, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/"}
-      - {supplier: gamma, length: 2700, price: 9.79, checked: 2026-12-27, verified: false,
-         note: "list price; about 5.49 with the free loyalty card", url: "https://www.gamma.nl"}
+      - {supplier: hornbach, length: 2100, price: 3.79, checked: 2026-12-29, verified: false,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-69-x-ca-2100-mm/5185887/"}
+      - {supplier: hornbach, length: 2400, price: 4.30, checked: 2026-12-29, verified: false,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-69-x-ca-2400-mm/5185888/"}
+      - {supplier: hornbach, length: 2700, price: 4.85, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-69-x-ca-2700-mm/5185889/"}
+      - {supplier: hornbach, length: 3000, price: 5.40, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-69-x-ca-3000-mm/5185890/"}
+      - {supplier: hornbach, length: 3600, price: 6.49, checked: 2026-12-29, verified: false,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-69-x-ca-3600-mm/5185891/"}
+      - {supplier: gamma, length: 2700, price: 9.79, card_price: 5.49, checked: 2026-12-27, verified: false,
+         note: "list price; card price from a search result", url: "https://www.gamma.nl"}
   vuren-44x94:
     name: {en: "planed spruce 44×94", nl: "vuren geschaafd 44×94", fr: "épicéa raboté 44×94"}
     thickness: 44
     width: 94
-    note: "Hornbach lists it as 'KONSTA vuren balk geschaafd 44 x 94' under Balken (beams), not under planed timber; the page states indoor use and a length tolerance of -10/+5 mm."
+    note: "Hornbach lists it as 'KONSTA vuren balk geschaafd 44 x 94' under Balken (beams), not under planed timber; the page states indoor use and a length tolerance of -10/+5 mm. Gamma sells it as 'Bouwhout vuren geschaafd 44x94 mm'; its site refuses automated access, so its prices come from search snippets. Praxis sells it as 'Schaaflat - Vuren - C18 - 44x94mm', in 2100 and 2700 mm only, for collection in store."
     offers:
+      - {supplier: hornbach, length: 2100, price: 5.60, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-94-x-ca-2100-mm/5185893/"}
+      - {supplier: hornbach, length: 2400, price: 6.40, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-94-x-ca-2400-mm/5185894/"}
       - {supplier: hornbach, length: 2700, price: 7.20, checked: 2026-12-29, verified: true,
          url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-94-x-ca-2700-mm/5185895/"}
-      - {supplier: gamma, length: 2400, price: 17.79, checked: 2026-12-27, verified: false, url: "https://www.gamma.nl"}
-      - {supplier: gamma, length: 3900, price: 28.49, checked: 2026-12-27, verified: false, url: "https://www.gamma.nl"}
+      - {supplier: hornbach, length: 3000, price: 8.00, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-94-x-ca-3000-mm/5185896/"}
+      - {supplier: hornbach, length: 3600, price: 9.60, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-94-x-ca-3600-mm/5185914/"}
+      - {supplier: hornbach, length: 4500, price: 12.00, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-94-x-4500-mm/8238898/"}
+      - {supplier: gamma, length: 2100, price: 15.29, card_price: 7.89, note: "card price from a search snippet; it may be a temporary offer", checked: 2026-12-29, verified: false,
+         url: "https://www.gamma.nl/assortiment/bouwhout-vuren-geschaafd-44x94-mm-210-cm/p/B736931"}
+      - {supplier: gamma, length: 2400, price: 17.79, card_price: 8.99, note: "card price from a search snippet; it may be a temporary offer", checked: 2026-12-29, verified: false,
+         url: "https://www.gamma.nl/assortiment/bouwhout-vuren-geschaafd-44x94-mm-240-cm/p/B736958"}
+      - {supplier: gamma, length: 2700, price: 19.99, card_price: 10.19, note: "card price from a search snippet; it may be a temporary offer", checked: 2026-12-29, verified: false,
+         url: "https://www.gamma.nl/assortiment/bouwhout-vuren-geschaafd-44x94-mm-270-cm/p/B736966"}
+      - {supplier: gamma, length: 3000, price: 22.49, card_price: 11.29, note: "card price from a search snippet; it may be a temporary offer", checked: 2026-12-29, verified: false,
+         url: "https://www.gamma.nl/assortiment/bouwhout-vuren-geschaafd-44x94-mm-300-cm/p/B348127"}
+      - {supplier: gamma, length: 3300, price: 24.49, checked: 2026-12-29, verified: false,
+         url: "https://www.gamma.nl/assortiment/bouwhout-vuren-geschaafd-44x94-mm-330-cm/p/B736974"}
+      - {supplier: gamma, length: 3900, price: 28.49, checked: 2026-12-29, verified: false,
+         url: "https://www.gamma.nl/assortiment/bouwhout-vuren-geschaafd-44x94-mm-390-cm/p/B736982"}
+      - {supplier: praxis, length: 2100, price: 15.30, checked: 2026-12-29, verified: true, note: "a 20% Praxis Plus offer on one article ran until 2027-01-03; it is not in this price",
+         url: "https://www.praxis.nl/hout-ramen-trappen-deuren/hout/latten-regels/schaaflat-vuren-c18-44x94mm-210cm/10461231"}
+      - {supplier: praxis, length: 2700, price: 20.40, checked: 2026-12-29, verified: true, note: "a 20% Praxis Plus offer on one article ran until 2027-01-03; it is not in this price",
+         url: "https://www.praxis.nl/hout-ramen-trappen-deuren/hout/latten-regels/schaaflat-vuren-c18-44x94mm-270cm/10461232"}
   vuren-44x144:
     name: {en: "planed spruce 44×144", nl: "vuren geschaafd 44×144", fr: "épicéa raboté 44×144"}
     thickness: 44
     width: 144
     offers:
-      - {supplier: hornbach, length: 3000, price: 12.49, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/geschaafd-hout/S4536/"}
+      - {supplier: hornbach, length: 3000, price: 12.49, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-144-x-ca-3000-mm/5185918/"}
+      - {supplier: hornbach, length: 3600, price: 14.99, checked: 2026-12-29, verified: false,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-144-x-ca-3600-mm/5185953/"}
+      - {supplier: hornbach, length: 4200, price: 18.99, checked: 2026-12-29, verified: false,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-44-x-144-x-ca-4200-mm/5185919/"}
   sls-38x89:
     name: {en: "framing timber CLS 38×89", nl: "vuren SLS 38×89", fr: "bois d'ossature 38×89"}
     thickness: 38
     width: 89
-    note: "Rounded corners. The cheapest structural section; same size as a North American 2×4."
+    note: "Rounded corners. The cheapest structural section; same size as a North American 2×4. Hornbach sells it as CLS and states strength class C24."
     offers:
-      - {supplier: hornbach, length: 2700, price: 6.05, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/balken/S4533/"}
+      - {supplier: hornbach, length: 2700, price: 6.05, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-cls-38-x-89-x-2700-mm/8238896/"}
+      - {supplier: hornbach, length: 4200, price: 9.41, checked: 2026-12-29, verified: false,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-cls-38-x-89-x-4200-mm/8238897/"}
       - {supplier: gamma, length: 2100, price: 9.29, checked: 2026-12-27, verified: false, url: "https://www.gamma.nl"}
       - {supplier: gamma, length: 3000, price: 13.39, checked: 2026-12-27, verified: false, url: "https://www.gamma.nl"}
   vuren-69x94:
@@ -86,66 +140,79 @@ lumber:
     width: 94
     note: "Expensive for what it is; two 44×94 screwed together cost less."
     offers:
-      - {supplier: hornbach, length: 2700, price: 17.22, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/balken/S4533/"}
+      - {supplier: hornbach, length: 2700, price: 17.22, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/konsta-vuren-balk-geschaafd-69-x-94-x-2700-mm/8238899/"}
 
 sheets:
   plywood-pine-18:
     name: {en: "pine construction plywood 18 mm", nl: "elliotis pine constructieplaat 18 mm", fr: "contreplaqué pin 18 mm"}
     thickness: 18
     sheet: [2440, 1220]
-    outdoor: "Exterior glue. Fine under a roof if edges are sealed and all faces finished."
+    outdoor: "The shop page lists indoor and outdoor use and states no glue class. Fine under a roof if edges are sealed and all faces finished."
+    note: "Hornbach sells the 18 mm sheet as 'Constructieplaat Elliotis Pine 2-zijdige tong & groef': grade C+/C, with a tongue and a groove on the two long edges. Saw them off wherever a square edge is needed."
     offers:
-      - {supplier: hornbach, price: 31.45, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/plaatmateriaal/S4485/"}
+      - {supplier: hornbach, price: 31.45, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/constructieplaat-elliotis-pine-2-zijdige-tong-groef-2440x1220x18-mm/10000082/"}
+      - {supplier: praxis, price: 39.79, checked: 2026-12-29, verified: true,
+         note: "Underlayment T&G 122x244cm 18mm, Elliotis pine; the page says indoor, splash-proof, seal the edges",
+         url: "https://www.praxis.nl/hout-ramen-trappen-deuren/hout/plaatmateriaal/underlayment/underlayment-t-g-122x244cm-18mm/5306959"}
+      - {supplier: gamma, price: 35.99, checked: 2026-12-29, verified: false,
+         note: "Underlayment plaat Elliottis 244 x 122 cm 18 mm geschuurd; search snippets disagree: 33.99 and 35.99",
+         url: "https://www.gamma.nl/assortiment/underlayment-plaat-elliottis-244-x-122-cm-18-mm-geschuurd/p/B055065"}
   underlayment-18:
     name: {en: "underlayment plywood 18 mm (tongue and groove)", nl: "underlayment 18 mm", fr: "panneau de sous-couche 18 mm"}
     thickness: 18
     sheet: [2440, 1220]
-    outdoor: "Exterior glue; rough faces. Good hidden core for a laminated top."
+    outdoor: "The shop page lists indoor and damp-room use and states no glue class. Rough faces; a hidden core for a laminated top."
+    note: "Radiata pine, grade B/C, tongue and groove on the two long edges."
     offers:
-      - {supplier: hornbach, price: 52.74, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/plaatmateriaal/S4485/"}
+      - {supplier: hornbach, price: 52.74, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/underlayment-radiata-pine-2-zijdige-tong-groef-2440x1220x18-mm/10000089/"}
   betonplex-12:
     name: {en: "film-faced plywood 12 mm", nl: "betonplex 12 mm", fr: "contreplaqué filmé 12 mm"}
     thickness: 12
     sheet: [2500, 1250]
-    outdoor: "Best weather resistance of the common sheets; hard, slippery, wipe-clean faces."
+    outdoor: "Exterior glue stated on the shop page. Best weather resistance of the common sheets; hard, slippery, wipe-clean faces."
     offers:
-      - {supplier: hornbach, price: 57.49, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/plaatmateriaal/S4485/"}
+      - {supplier: hornbach, price: 57.49, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/betonplex-acacia-2500x1250x12-mm/12628592/"}
   okoume-18:
     name: {en: "okoumé plywood 18 mm, primed", nl: "okoumé multiplex 18 mm gegrond", fr: "contreplaqué okoumé 18 mm apprêté"}
     thickness: 18
     sheet: [2500, 1220]
     outdoor: "Made for exterior joinery. Expensive."
     offers:
-      - {supplier: hornbach, price: 159.00, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/plaatmateriaal/S4485/"}
+      - {supplier: hornbach, price: 159.00, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/jumbo-okoume-gegrond-250x122-cm-18-mm/12564467/"}
   osb3-18:
     name: {en: "OSB-3 18 mm (tongue and groove)", nl: "OSB-3 18 mm", fr: "OSB 3 18 mm"}
     thickness: 18
     sheet: [2440, 1220]
     outdoor: "Shelves and hidden panels only; edges swell when wet."
     offers:
-      - {supplier: hornbach, price: 24.95, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/plaatmateriaal/S4485/"}
+      - {supplier: hornbach, price: 24.95, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/constructieplaat-osb-iii-2-zijdige-tong-groef-2440x1220x18-mm/6800343/"}
   mdf-18:
     name: {en: "MDF 18 mm", nl: "MDF 18 mm", fr: "MDF 18 mm"}
     thickness: 18
     sheet: [2440, 1220]
     outdoor: "Not for outdoor use, even under a roof."
     offers:
-      - {supplier: hornbach, price: 29.49, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/plaatmateriaal/S4485/"}
+      - {supplier: hornbach, price: 29.49, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/mdf-plaat-2440x1220x18-mm-ldf/12294938/"}
   hardboard-3:
     name: {en: "hardboard 3 mm", nl: "hardboard 3 mm", fr: "isorel 3 mm"}
     thickness: 3
     sheet: [2440, 1220]
-    outdoor: "Use as a replaceable sacrificial skin on a bench top; expect to renew it."
+    outdoor: "The shop page lists indoor use only. Use as a replaceable sacrificial skin on a bench top; expect to renew it."
     offers:
-      - {supplier: hornbach, price: 8.48, checked: 2026-12-27, verified: true,
-         url: "https://www.hornbach.nl/c/bouwstoffen-hout-ramen-deuren/hout-plaatmateriaal/plaatmateriaal/S4485/"}
+      - {supplier: hornbach, price: 8.48, checked: 2026-12-29, verified: true,
+         url: "https://www.hornbach.nl/p/hardboardplaat-2440x1220x3-mm/10000091/"}
+      - {supplier: praxis, price: 9.99, checked: 2026-12-29, verified: true,
+         url: "https://www.praxis.nl/hout-ramen-trappen-deuren/hout/plaatmateriaal/hardboard/hardboardplaat-naturel-3mm-122x244cm/10489109"}
+      - {supplier: gamma, price: 11.39, checked: 2026-12-29, verified: false,
+         note: "sold as 3.2 mm; search snippets disagree: 9.99 and 11.39",
+         url: "https://www.gamma.nl/assortiment/hardboard-plaat-naturel-122-x-244-cm-3-2-mm/p/B110029"}
 
 hardware:
   caster-100-brake-150kg:

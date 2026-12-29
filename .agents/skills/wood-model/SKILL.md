@@ -30,7 +30,8 @@ Start from `projects/_template/model/design.py`. Keep this order in the file:
 5. **Placement** — `part.placed(x, y, z)` for each copy, in assembly order.
 6. **`design = Design(...)`** — with hardware, envelope, extra dimensions and notes. Set `ground`
    when the piece stands on casters or feet, and add a `Fixture` box for each bought item worth
-   seeing in the drawings (casters, a vise).
+   seeing in the drawings (casters, a vise). `wood_supplier="<name>"` pins the supplier all boards
+   and sheets are priced at; leave it out to take the cheapest one that sells them all.
 
 Rules:
 

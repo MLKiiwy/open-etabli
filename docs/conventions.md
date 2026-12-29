@@ -72,6 +72,18 @@ Numbers follow the order in which parts first appear in `design.py`, so put stru
 - **End trim:** 10 mm per bought board for squaring a rough end (`Design.end_trim`).
 - Board lengths in the shopping list include both. Part dimensions are always finished sizes.
 
+## Buying the wood
+
+- **One supplier for the wood.** All the boards and sheets of a project are bought from one supplier,
+  so the wood is a single order or a single trip. The shopping list prices them at
+  `Design.wood_supplier`, or, when that is not set, at the cheapest supplier in the catalogue that
+  sells every one of them, and it compares the same list at each supplier. Hardware can come from
+  elsewhere.
+- **List price decides.** A price with a shop's free loyalty card (`card_price` in the catalogue) is
+  shown beside the list price; it does not choose the supplier, because such prices are often
+  temporary.
+- **At equal cost the shorter board is bought:** it is easier to carry home.
+
 ## Plan pack
 
 `mise run build <project>` writes `projects/<project>/plans/`:
@@ -84,7 +96,7 @@ Numbers follow the order in which parts first appear in `design.py`, so put stru
 | `parts/NN-name.svg` | One sheet per cut-list number: outline, holes, notches, chain dimensions |
 | `cutlist.md`, `cutlist.fr.md` | Number, name, quantity, length, width, thickness, stock |
 | `cutlist.csv` | The same list as data, in English |
-| `bom.md`, `bom.fr.md` | Boards per length with a cutting order, sheets, hardware, prices with source and date; every item named in English, French and Dutch |
+| `bom.md`, `bom.fr.md` | Boards per length with a cutting order, sheets, the wood priced at each supplier, hardware, prices with source and date; every item named in English, French and Dutch |
 | `model.scad` | 3D model; open in OpenSCAD and use the Customizer to explode it or step through assembly |
 | `report.json` | Automatic checks and build status |
 

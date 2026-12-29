@@ -14,6 +14,13 @@ Every part references a key in `catalog/stock.yaml`. This skill keeps that file 
 - **A price needs a date and a source.** Each offer has `supplier`, `url`, `checked` (ISO date) and
   `verified`. Set `verified: true` only when the product or catalogue page itself was opened and
   read. A figure from a search-result snippet is `verified: false`.
+- **One supplier for the wood.** The owner buys all the boards and sheets of a project from one
+  supplier. The shopping list does this by itself: it prices the wood at `Design.wood_supplier`, or
+  at the cheapest supplier that sells every board and sheet, and compares the suppliers. So an
+  offer only helps if that supplier also has offers for the other wood of the design: when adding
+  a supplier, add its offer for each stock key the project uses. Hardware can come from elsewhere.
+- **Loyalty-card prices** go in `card_price`, beside the list `price`. Temporary promotions go in
+  the offer's `note`, not in a price field.
 - **Never invent a price.** Unknown is `price: null`; the shopping list then shows the line as
   unpriced and leaves it out of the total.
 - **Location privacy.** The sourcing area is "greater Amsterdam". The exact reference point for
@@ -54,4 +61,5 @@ hardware, each with price, source and date. Before the owner goes shopping, add 
 generator does not know yet — glue, finish, sandpaper, drill bits — as a short list in the reply, not
 in the generated file.
 
-State the total as "priced lines only", and name the unpriced and unverified lines.
+State the total as "priced lines only", and name the unpriced and unverified lines. When comparing
+suppliers, say that delivery and cutting fees are not in the totals, and give them where known.

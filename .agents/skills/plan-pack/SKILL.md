@@ -33,7 +33,9 @@ pass.
 3. **Cut list** (`cutlist.md`): the number of pieces matches what the design intends; no two lines
    that should be one (a sign that two "identical" parts differ by a hole or a millimetre).
 4. **Shopping list** (`bom.md`): each board's cutting order adds up to less than its length; waste is
-   plausible; every price has a date; lines without a price are called out.
+   plausible; every price has a date; lines without a price are called out; the boards and sheets
+   all come from the supplier named under "All the wood from one supplier", and that table's
+   unverified prices are named when the totals are quoted.
 5. **Hero and exploded renders:** nothing floating, nothing passing through anything else, the piece
    looks like the spec.
 6. **Views** (previews of `views/*.svg`): overall dimensions equal the report; extra dimensions are

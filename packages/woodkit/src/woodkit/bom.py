@@ -33,6 +33,10 @@ class BoardPlan:
     def cost(self) -> float | None:
         return None if not self.offer or self.offer.price is None else self.count * self.offer.price
 
+    @property
+    def card_cost(self) -> float | None:
+        return None if self.cost is None else self.count * self.offer.with_card
+
 
 @dataclass
 class SheetPlan:
@@ -51,6 +55,10 @@ class SheetPlan:
     def cost(self) -> float | None:
         return None if not self.offer or self.offer.price is None else self.sheets * self.offer.price
 
+    @property
+    def card_cost(self) -> float | None:
+        return None if self.cost is None else self.sheets * self.offer.with_card
+
 
 @dataclass
 class HardwareLine:
@@ -66,10 +74,43 @@ class HardwareLine:
 
 
 @dataclass
+class WoodQuote:
+    """All the boards and sheets of a design, bought from one supplier."""
+
+    supplier: str
+    boards: list[BoardPlan] = field(default_factory=list)
+    sheets: list[SheetPlan] = field(default_factory=list)
+    missing: list[Stock] = field(default_factory=list)  # no priced offer here, or no length long enough
+
+    @property
+    def lines(self):
+        return [*self.boards, *self.sheets]
+
+    @property
+    def complete(self) -> bool:
+        return not self.missing
+
+    @property
+    def total(self) -> float:
+        return sum(line.cost or 0 for line in self.lines)
+
+    @property
+    def card_total(self) -> float:
+        """The total with the shop's free loyalty card, where the catalogue has such a price."""
+        return sum(line.card_cost or 0 for line in self.lines)
+
+    @property
+    def unverified(self) -> int:
+        return sum(1 for line in self.lines if line.offer and not line.offer.verified)
+
+
+@dataclass
 class Bom:
     boards: list[BoardPlan] = field(default_factory=list)
     sheets: list[SheetPlan] = field(default_factory=list)
     hardware: list[HardwareLine] = field(default_factory=list)
+    quotes: list[WoodQuote] = field(default_factory=list)  # the wood priced at each supplier
+    wood_supplier: str | None = None  # the supplier the boards and sheets above are priced at
 
     @property
     def lines(self):
@@ -110,16 +151,21 @@ def pack_lengths(pieces: list[float], stock_length: float, kerf: float, end_trim
     return boards
 
 
-def plan_boards(stock: Stock, pieces: list[float], kerf: float, end_trim: float) -> BoardPlan | None:
-    """Pick the single stock length that is cheapest (or wastes least when unpriced)."""
+def plan_boards(stock: Stock, pieces: list[float], kerf: float, end_trim: float,
+                supplier: str | None = None) -> BoardPlan | None:
+    """Pick the single stock length that is cheapest (or wastes least when unpriced); ties go to the shorter board.
+
+    With a supplier, only the lengths that supplier sells are considered.
+    """
     best: BoardPlan | None = None
     best_key = None
-    for length in stock.lengths:
+    for length in stock.lengths_from(supplier):
         boards = pack_lengths(pieces, length, kerf, end_trim)
         if boards is None:
             continue
-        plan = BoardPlan(stock, length, boards, stock.best_offer(length))
-        key = (plan.cost is None, plan.cost if plan.cost is not None else 0, plan.count * length)
+        plan = BoardPlan(stock, length, boards, stock.best_offer(length, supplier))
+        # equal cost: least wood bought, then the shorter board, which is easier to carry home
+        key = (plan.cost is None, round(plan.cost, 2) if plan.cost is not None else 0, plan.count * length, length)
         if best_key is None or key < best_key:
             best, best_key = plan, key
     return best
@@ -167,25 +213,57 @@ def pack_sheets(rects: list[tuple[float, float]], sheet: tuple[float, float], ke
     return min(_shelf_pack(along, sheet_l, sheet_w, kerf), _shelf_pack(across, sheet_l, sheet_w, kerf))
 
 
-def build_bom(design: Design, rows: list[CutRow], catalog: Catalog) -> Bom:
-    bom = Bom()
-    by_stock: dict[str, list[CutRow]] = {}
-    for row in rows:
-        by_stock.setdefault(row.stock, []).append(row)
+def _wood(design: Design, by_stock: dict[str, list[CutRow]], catalog: Catalog,
+          supplier: str | None) -> WoodQuote:
+    """Plan every board and sheet with one supplier's offers (any supplier when None)."""
+    quote = WoodQuote(supplier or "")
     for key, group in by_stock.items():
         stock = catalog.get(key)
         if stock is None:
             continue
         if stock.kind == "lumber":
             pieces = [r.length for r in group for _ in range(r.qty)]
-            plan = plan_boards(stock, pieces, design.kerf, design.end_trim)
-            if plan:
-                bom.boards.append(plan)
+            plan = plan_boards(stock, pieces, design.kerf, design.end_trim, supplier)
+            if plan and (supplier is None or plan.cost is not None):
+                quote.boards.append(plan)
+            else:
+                quote.missing.append(stock)
         elif stock.kind == "sheet" and stock.sheet:
             rects = [(r.length, r.width) for r in group for _ in range(r.qty)]
             count = pack_sheets(rects, stock.sheet, design.kerf)
-            if count:
-                bom.sheets.append(SheetPlan(stock, count, len(rects), sum(a * b for a, b in rects), stock.best_offer()))
+            offer = stock.best_offer(supplier=supplier)
+            if count and (supplier is None or (offer and offer.price is not None)):
+                quote.sheets.append(SheetPlan(stock, count, len(rects), sum(a * b for a, b in rects), offer))
+            elif count:
+                quote.missing.append(stock)
+    return quote
+
+
+def build_bom(design: Design, rows: list[CutRow], catalog: Catalog) -> Bom:
+    """Boards and sheets are priced at one supplier, so the wood is a single order.
+
+    That supplier is `design.wood_supplier`, else the cheapest one that sells every board and
+    sheet of the design. Lines it cannot supply fall back to the cheapest offer anywhere.
+    """
+    bom = Bom()
+    by_stock: dict[str, list[CutRow]] = {}
+    for row in rows:
+        by_stock.setdefault(row.stock, []).append(row)
+    anywhere = _wood(design, by_stock, catalog, None)
+    wood = [line.stock for line in anywhere.lines]
+    suppliers = list(dict.fromkeys(s for stock in wood for s in stock.suppliers))
+    bom.quotes = [_wood(design, by_stock, catalog, s) for s in suppliers]
+    chosen = next((q for q in bom.quotes if q.supplier == design.wood_supplier), None)
+    if chosen is None:
+        complete = [q for q in bom.quotes if q.complete]
+        chosen = min(complete, key=lambda q: q.total) if complete else None
+    if chosen is None:
+        bom.boards, bom.sheets = anywhere.boards, anywhere.sheets
+    else:
+        bom.wood_supplier = chosen.supplier
+        own = {line.stock.key: line for line in chosen.lines}
+        bom.boards = [own.get(p.stock.key, p) for p in anywhere.boards]
+        bom.sheets = [own.get(s.stock.key, s) for s in anywhere.sheets]
     for h in design.hardware:
         stock = catalog.get(h.key)
         bom.hardware.append(HardwareLine(stock, h.key, h.qty, h.note, stock.best_offer() if stock else None))
@@ -253,6 +331,35 @@ def bom_md(bom: Bom, design: Design, lang: str = "en") -> str:
                 f"| {percent(s.waste_pct, lang)} | {_source(s.offer, lang)} |"
             )
         out.append("")
+    if len(bom.quotes) > 1 or (bom.quotes and not bom.wood_supplier):
+        out += ["## " + t("All the wood from one supplier", lang), ""]
+        if bom.wood_supplier:
+            out.append(t("The boards and sheets above are priced at {supplier}, so the wood is a single "
+                         "order. The same list at each supplier in the catalogue:", lang,
+                         supplier=bom.wood_supplier))
+        else:
+            out.append(t("No supplier in the catalogue sells every board and sheet, so each line above "
+                         "takes the cheapest offer. What each supplier covers:", lang))
+        out += ["", head("Supplier", "Boards", "Sheets", "Wood total", "With the shop's free card", "Remarks"),
+                "|---|---|---|---:|---:|---|"]
+        for q in sorted(bom.quotes, key=lambda q: (not q.complete, q.total)):
+            remarks = []
+            if q.supplier == bom.wood_supplier:
+                remarks.append(t("used above", lang))
+            if q.missing:
+                remarks.append(t("no price for", lang) + colon + " "
+                               + ", ".join(s.names.get(lang, s.label) for s in q.missing))
+            if q.unverified:
+                remarks.append(t("{n} price(s) are unverified", lang, n=q.unverified))
+            boards = ", ".join(f"{p.count} × {p.stock.thickness:g}×{p.stock.width:g} × {p.buy_length:g} mm"
+                               for p in q.boards) or "—"
+            sheets = ", ".join(f"{s.sheets} × {s.stock.thickness:g} mm" for s in q.sheets) or "—"
+            card = money(q.card_total, lang) if q.complete and abs(q.card_total - q.total) > 0.005 else "—"
+            out.append(f"| {q.supplier} | {boards} | {sheets} "
+                       f"| {money(q.total, lang) if q.complete else '—'} | {card} "
+                       f"| {('; ' if lang == 'en' else ' ; ').join(remarks)} |")
+        out += ["", t("Delivery and cutting fees are not in these totals. The supplier is chosen on the "
+                      "list price; set `wood_supplier` in `design.py` to name another.", lang), ""]
     if bom.hardware:
         out += [
             "## " + t("Hardware", lang),

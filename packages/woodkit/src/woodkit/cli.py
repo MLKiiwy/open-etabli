@@ -131,6 +131,8 @@ def cmd_build(args) -> int:
         "total_priced_eur": round(bom.total, 2),
         "lines_without_price": bom.unpriced,
         "unverified_prices": bom.unverified,
+        "wood_supplier": bom.wood_supplier,
+        "wood_by_supplier": {q.supplier: round(q.total, 2) if q.complete else None for q in bom.quotes},
     }
     (plans / "report.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     for lang in LANGS:

@@ -183,6 +183,7 @@ class Design:
     ground: float | None = None  # Z of the floor, when the wood starts above it (casters, feet)
     kerf: float = 3.0  # saw blade width lost at every cut
     end_trim: float = 10.0  # allowance per bought board for squaring a rough end
+    wood_supplier: str | None = None  # buy all boards and sheets here; None = the cheapest that sells them all
     dims: list[Dim] = field(default_factory=list)
     notes: list[str] = field(default_factory=list)
     fixtures: list[Fixture] = field(default_factory=list)

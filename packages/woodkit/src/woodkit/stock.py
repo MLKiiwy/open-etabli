@@ -17,6 +17,11 @@ class Offer:
     checked: str = ""  # ISO date the price was seen
     verified: bool = False  # True only if the product page itself was opened
     note: str = ""
+    card_price: float | None = None  # price with the shop's free loyalty card, when it differs
+
+    @property
+    def with_card(self) -> float | None:
+        return self.card_price if self.card_price is not None else self.price
 
 
 @dataclass(frozen=True)
@@ -37,11 +42,20 @@ class Stock:
 
     @property
     def lengths(self) -> list[float]:
-        return sorted({o.length for o in self.offers if o.length})
+        return self.lengths_from()
 
-    def best_offer(self, length: float | None = None) -> Offer | None:
-        """Cheapest priced offer (for a given length when it matters); else any offer."""
-        pool = [o for o in self.offers if length is None or o.length == length]
+    @property
+    def suppliers(self) -> list[str]:
+        """Suppliers with an offer, in catalogue order."""
+        return list(dict.fromkeys(o.supplier for o in self.offers))
+
+    def lengths_from(self, supplier: str | None = None) -> list[float]:
+        return sorted({o.length for o in self.offers if o.length and supplier in (None, o.supplier)})
+
+    def best_offer(self, length: float | None = None, supplier: str | None = None) -> Offer | None:
+        """Cheapest priced offer (for a given length, from a given supplier, when they matter); else any offer."""
+        pool = [o for o in self.offers
+                if (length is None or o.length == length) and supplier in (None, o.supplier)]
         priced = [o for o in pool if o.price is not None]
         if priced:
             return min(priced, key=lambda o: o.price)
@@ -92,6 +106,7 @@ def _stock(key: str, kind: str, raw: dict) -> Stock:
             checked=str(o.get("checked", "")),
             verified=bool(o.get("verified", False)),
             note=o.get("note", ""),
+            card_price=o.get("card_price"),
         )
         for o in raw.get("offers", [])
     )

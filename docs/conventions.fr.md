@@ -1,4 +1,4 @@
-<!-- Translation of conventions.md (sha256:9ba3120f91fb). English is the source: edit it first, then update this file and run `mise run translations --stamp docs/conventions.fr.md`. -->
+<!-- Translation of conventions.md (sha256:fc1c5790ed15). English is the source: edit it first, then update this file and run `mise run translations --stamp docs/conventions.fr.md`. -->
 # Conventions
 
 [English](conventions.md) · **Français**
@@ -81,6 +81,18 @@ entailles) partagent un numéro. Les numéros suivent l'ordre de première appar
 - Les longueurs de planches de la liste d'achats comprennent les deux. Les dimensions des pièces sont
   toujours des cotes finies.
 
+## Acheter le bois
+
+- **Un seul fournisseur pour le bois.** Toutes les planches et tous les panneaux d'un projet
+  s'achètent chez un seul fournisseur : le bois fait une seule commande ou un seul trajet. La liste
+  d'achats les chiffre chez `Design.wood_supplier` ou, s'il n'est pas renseigné, chez le fournisseur
+  du catalogue le moins cher qui les vend tous, et elle compare la même liste chez chaque
+  fournisseur. La quincaillerie peut venir d'ailleurs.
+- **Le prix affiché décide.** Un prix avec la carte de fidélité gratuite d'un magasin (`card_price`
+  dans le catalogue) figure à côté du prix affiché ; il ne choisit pas le fournisseur, car ces prix
+  sont souvent temporaires.
+- **À coût égal, on achète la planche la plus courte :** elle est plus facile à rapporter.
+
 ## Dossier de plans
 
 `mise run build <project>` écrit `projects/<project>/plans/` :
@@ -93,7 +105,7 @@ entailles) partagent un numéro. Les numéros suivent l'ordre de première appar
 | `parts/NN-name.svg` | Une feuille par numéro de la fiche de débit : contour, trous, entailles, cotes en chaîne |
 | `cutlist.md`, `cutlist.fr.md` | Numéro, nom, quantité, longueur, largeur, épaisseur, matériau |
 | `cutlist.csv` | La même liste sous forme de données, en anglais |
-| `bom.md`, `bom.fr.md` | Planches par longueur avec un ordre de débit, panneaux, quincaillerie, prix avec source et date ; chaque article nommé en anglais, en français et en néerlandais |
+| `bom.md`, `bom.fr.md` | Planches par longueur avec un ordre de débit, panneaux, le bois chiffré chez chaque fournisseur, quincaillerie, prix avec source et date ; chaque article nommé en anglais, en français et en néerlandais |
 | `model.scad` | Modèle 3D ; l'ouvrir dans OpenSCAD et utiliser le Customizer pour l'éclater ou suivre le montage pas à pas |
 | `report.json` | Vérifications automatiques et état de la construction |
 
