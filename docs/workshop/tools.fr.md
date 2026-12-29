@@ -1,4 +1,4 @@
-<!-- Translation of tools.md (sha256:2ce72ce23d0e). English is the source: edit it first, then update this file and run `mise run translations --stamp docs/workshop/tools.fr.md`. -->
+<!-- Translation of tools.md (sha256:10db43f1fa1e). English is the source: edit it first, then update this file and run `mise run translations --stamp docs/workshop/tools.fr.md`. -->
 # Inventaire des outils
 
 [English](tools.md) · **Français**
@@ -24,7 +24,7 @@ Valeurs de statut : `owned` (possédé), `to confirm` (supposé disponible, pas 
 | Miter saw | scie à onglet | afkortzaag, verstekzaag | wishlist | Non possédée. À l'achat, relever l'encombrement et la hauteur de table pour que l'établi puisse l'accueillir |
 | Table saw | scie sur table | tafelzaag | not owned | Non prévue. Voir la section sur la coupe du cahier des charges de l'établi |
 | Plunge saw + guide rail | scie plongeante sur rail | invalzaag met geleiderail | wishlist | Première amélioration de coupe à envisager |
-| Shop vacuum / dust extractor | aspirateur d'atelier | bouwstofzuiger | wishlist | Non possédé ; achat prévu. L'établi lui réserve une place |
+| Shop vacuum / dust extractor | aspirateur d'atelier | bouwstofzuiger | planned | Pas encore possédé. L'établi lui réserve une place |
 
 ## Maintien des pièces
 

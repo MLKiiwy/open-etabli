@@ -64,7 +64,7 @@ guidance, not legal advice.
 | [Bosch DIY — werkbank](https://www.bosch-diy.com/nl/nl/all-about-diy/step-by-step-project/zelf-een-werkbank-maken) | NL, DE · free · metric | Guide without cut list; the router-table project has a full parts list | Opened |
 | [Samuel Mamias](https://www.samuelmamias.com/) | FR · e-mail signup · metric | Workbench and trestle plans | Opened |
 | [Bordet — MicroJig établi](https://www.bordet.fr/Files/131539/22857226147902.pdf) | FR · free · metric | 9-page PDF with steps and part sizes | Read in full |
-| [hausjournal.net](https://www.hausjournal.net/handkreissaege-im-tisch-einbauen) | DE · free | Method and safety for a hand saw built into a table | Opened |
+| [hausjournal.net](https://www.hausjournal.net/handkreissaege-im-tisch-einbauen) | DE · free | Method and safety for a hand-held circular saw (FR: scie circulaire · NL: cirkelzaag) built into a table | Opened |
 | Hornbach, GAMMA, Praxis drawings | NL · free · metric | Garden and scaffold-wood furniture; no workbench found | Not opened |
 
 Paid marketplaces (Etsy, Gumroad) sell PDF plans for a few euros, many generated from CAD, some
@@ -90,7 +90,7 @@ reputations or inconsistent pricing and are best avoided.
 | 13 | [Bosch DIY workbench](https://www.bosch-diy.com/nl/nl/all-about-diy/step-by-step-project/zelf-een-werkbank-maken) | At least 1600×800 mm; timber frame; phenolic (FR: contreplaqué filmé · NL: betonplex) or glued panel (FR: panneau lamellé-collé · NL: timmerpaneel) top with hardboard (FR: isorel · NL: hardboard) skin | Height from a wrist-to-floor rule; pedal lifting casters (FR: roulettes escamotables · NL: hefwielen) | Opened |
 | 14 | [Bosch DIY router table](https://www.bosch-diy.com/nl/nl/all-about-diy/step-by-step-project/zelf-een-freestafel-maken) | Top 1050×610 mm, 18 mm birch ply | Flush insert plate (FR: plaque d'insertion · NL: inlegplaat), T-tracks (FR: rail en T · NL: T-profiel, T-rail), fence sizes | Opened |
 | 15 | [Bordet MicroJig établi](https://www.bordet.fr/Files/131539/22857226147902.pdf) | Top 1140×740 mm; 19 mm ply + 19 mm MDF | Laminated top; 100 mm clamp-groove (clamp, FR: serre-joint · NL: lijmklem) grid | Read in full |
-| 16 | [hausjournal — hand saw in a table](https://www.hausjournal.net/handkreissaege-im-tisch-einbauen) | — | States the minimum: riving knife (FR: couteau diviseur · NL: spouwmes), guard (FR: protège-lame · NL: beschermkap), restart protection, RCD; calls it "not advisable" | Opened |
+| 16 | [hausjournal — circular saw in a table](https://www.hausjournal.net/handkreissaege-im-tisch-einbauen) | — | States the minimum: riving knife (FR: couteau diviseur · NL: spouwmes), guard (FR: protège-lame · NL: beschermkap), restart protection, RCD; calls it "not advisable" | Opened |
 | 17 | [woodgears — router and saw table](https://woodgears.ca/uli/index.html) | Ply sheet on knock-down sawhorses | Plunge saw (FR: scie plongeante · NL: invalzaag) held in a cavity by blocks | Opened |
 | 18 | [Family Handyman flip-top bench](https://www.familyhandyman.com/project/how-to-build-a-flip-top-workbench/) | 19 mm ply cabinets | Tool platform pivots on a threaded rod (FR: tige filetée · NL: draadeind) | Opened |
 | 19 | [Saws on Skates flip-top cart](https://sawsonskates.com/how-to-2x4-flip-top-workbench-cart-free-diy-plans/) | 2×4 frame | Carriage-bolt (FR: boulon poêlier · NL: slotbout) pivot with nylon spacers | Opened |

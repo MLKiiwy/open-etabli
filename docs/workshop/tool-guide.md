@@ -171,7 +171,7 @@ accessories do not fit.
 
 ## Sources
 
-Tool lists (all opened 2026-12-27):
+The ten tool lists (all opened 2026-12-27):
 
 - Fine Woodworking, "Choosing tools: how to do more with less" — https://www.finewoodworking.com/project-guides/beginner-projects/choosing-tools-how-to-do-more-with-less
 - Popular Woodworking, "The core power tools" — https://popularwoodworking.com/tools/the-core-power-tools
@@ -183,6 +183,9 @@ Tool lists (all opened 2026-12-27):
 - Dictum (DE) — https://www.dictum.com/en/blog/tool-knowledge/basic-tool-equipment-for-the-woodworking-shop
 - id.nl (NL) — https://id.nl/huis-en-entertainment/huishouden/tuin-klussen/checklist-klustools-elektrisch-gereedschap-dat-elke-doe-het-zelver-moet-hebben
 - Steve Ramsey, Weekend Woodworker tool guide (an older copy was read; the current one could not be opened)
+
+Also read on the table saw question, and not counted among the ten lists:
+
 - Vic Tesolin, "Who needs a table saw" — https://www.finewoodworking.com/2022/04/25/who-needs-a-table-saw
 
 Saw safety:

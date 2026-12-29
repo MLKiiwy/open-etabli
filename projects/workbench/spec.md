@@ -49,7 +49,7 @@ Priority: must / should / could / won't. Status: decided / proposed / open.
 | F1 | Flat, rigid work and assembly surface | must | Two layers of 18 mm exterior-glued plywood (FR: contreplaqué · NL: multiplex) on a rail frame | decided |
 | F2 | Rolls in and out of the bay, stays put in use | must | Four swivel casters with brake (FR: roulettes pivotantes à frein · NL: zwenkwielen met rem) Ø100 mm that lock wheel and swivel; legs designed so a lifting mechanism can be added later | decided |
 | F3 | Survives outdoors under a roof | must | Exterior-glued sheets, sealed edges, finish on all faces, coated screws | decided |
-| F4 | Holds a workpiece: clamping | must | Top overhangs the frame by 40–60 mm on the front and both ends | decided |
+| F4 | Holds a workpiece: clamping | must | Top overhangs the frame by 50 mm on all four sides | decided |
 | F5 | Holds a workpiece: vise | must | Small front vise (FR: presse d'établi · NL: voortang) with a cast-iron carriage and a wooden jaw, on the front, left of centre; an engineer's vise (FR: étau · NL: bankschroef) on a removable board for metal and small parts | decided |
 | F6 | Holds a workpiece: dog holes (FR: trous de butée · NL: bankhaakgaten) | should | Ø20 mm holes on a 96 mm grid over part of the top, with bench dogs (FR: butées d'établi · NL: bankhaken) and through-hole clamps | decided |
 | F7 | Replaceable work surface | should | 3 mm hardboard (FR: isorel · NL: hardboard) skin, screwed on, renewed when worn | decided |
@@ -131,10 +131,11 @@ open to change until the spec is approved.
   per layer whatever the grade, so the choice is made during sourcing and does not change the design.
 - **A framed opening for a router insert plate** (decided), closed by a flush filler panel until a
   router is bought. A flush plate normally sits in a rebate cut with a router, and none is owned. So
-  the opening goes through the full thickness, cut with the jigsaw, and the plate or filler rests on
-  cleats screwed underneath at the right depth. Its size follows an insert plate chosen during
-  sourcing. It sits clear of the rails, the vise and the dog-hole zone. It is one more joint in the
-  top: its edges are sealed like the outer ones.
+  the opening goes through the full thickness, cut with the jigsaw, and is cut smaller in the lower
+  layer than in the upper one: the rim of the lower layer left all round is the ledge the plate or
+  filler rests on. Its size follows an insert plate chosen during sourcing. It sits clear of the
+  rails, the vise and the dog-hole zone. It is one more joint in the top: its edges are sealed like
+  the outer ones.
 
 **Frame**
 
@@ -214,6 +215,9 @@ Taken while modelling, awaiting the owner's confirmation at the design review:
 - 2026-12-27 — The frame uses one section, 44×94; no 44×69.
 - 2026-12-27 — S1: the router opening fits the 298 × 235 × 9 mm insert plate several makers share.
   No plate is bought until there is a router.
+- 2026-12-27 — The plate or filler rests on a ledge left in the lower layer of the top, not on
+  cleats screwed underneath (changes how F11 is built): the opening is cut smaller in the lower
+  layer, so no extra part is needed.
 - 2026-12-27 — S2: pine construction plywood for every panel.
 - 2026-12-27 — S3: wings 550 mm long, each on two arms that slide in under the top, locked by a pin.
 - 2026-12-27 — S4: the dog-hole zone keeps the full thickness of the top.

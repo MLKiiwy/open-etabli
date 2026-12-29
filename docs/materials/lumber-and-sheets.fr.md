@@ -1,4 +1,4 @@
-<!-- Translation of lumber-and-sheets.md (sha256:0f0fe16cc171). English is the source: edit it first, then update this file and run `mise run translations --stamp docs/materials/lumber-and-sheets.fr.md`. -->
+<!-- Translation of lumber-and-sheets.md (sha256:735b0870e7a8). English is the source: edit it first, then update this file and run `mise run translations --stamp docs/materials/lumber-and-sheets.fr.md`. -->
 # Bois d'œuvre et panneaux
 
 [English](lumber-and-sheets.md) · **Français**
@@ -51,20 +51,20 @@ Notes de conception :
 Panneaux (EN: sheet goods · NL: plaatmateriaal) : le format courant est 2440×1220 mm ; certains produits
 existent en 2500×1250 ou 2500×1220, et de petits panneaux « handy » en 1220×610.
 
-| Matériau (EN) | NL | FR | Format et prix vus | Dehors sous abri |
+| Matériau (EN) | FR | NL | Format et prix vus | Dehors sous abri |
 |---|---|---|---|---|
-| Pine construction plywood | elliotis pine constructieplaat | contreplaqué pin | 2440×1220 : 9 mm 18,38 €, 18 mm 31,45 € | Bon rapport qualité-prix ; sceller les chants, finir toutes les faces |
-| Underlayment (tongue and groove) | underlayment | panneau de sous-couche (rainure et languette) | 2440×1220, 18 mm 52,74 € | Bonne âme cachée pour un plateau contrecollé |
-| Film-faced plywood | betonplex | contreplaqué filmé | 2500×1250, 12 mm 57,49 € | Meilleure résistance aux intempéries ; faces dures et glissantes |
-| Okoumé plywood, primed | okoumé multiplex gegrond | contreplaqué okoumé apprêté | 2500×1220, 18 mm 159,00 € | Fait pour la menuiserie extérieure ; cher |
-| Birch plywood | berken multiplex | contreplaqué bouleau | portions de panneau chez les négociants en bois ; pas de prix trouvé en 18 mm | Bon plateau s'il est à collage extérieur ; sceller les chants |
-| OSB-3 | OSB-3 | OSB 3 | 2440×1220 : 11 mm 18,55 €, 18 mm 24,95 € | Étagères et panneaux cachés seulement ; les chants gonflent |
+| Pine construction plywood | contreplaqué pin | elliotis pine constructieplaat | 2440×1220 : 9 mm 18,38 €, 18 mm 31,45 € | Bon rapport qualité-prix ; sceller les chants, finir toutes les faces |
+| Underlayment (tongue and groove) | panneau de sous-couche (rainure et languette) | underlayment | 2440×1220, 18 mm 52,74 € | Bonne âme cachée pour un plateau contrecollé |
+| Film-faced plywood | contreplaqué filmé | betonplex | 2500×1250, 12 mm 57,49 € | Meilleure résistance aux intempéries ; faces dures et glissantes |
+| Okoumé plywood, primed | contreplaqué okoumé apprêté | okoumé multiplex gegrond | 2500×1220, 18 mm 159,00 € | Fait pour la menuiserie extérieure ; cher |
+| Birch plywood | contreplaqué bouleau | berken multiplex | portions de panneau chez les négociants en bois ; pas de prix trouvé en 18 mm | Bon plateau s'il est à collage extérieur ; sceller les chants |
+| OSB-3 | OSB 3 | OSB-3 | 2440×1220 : 11 mm 18,55 €, 18 mm 24,95 € | Étagères et panneaux cachés seulement ; les chants gonflent |
 | MDF | MDF | MDF | 2440×1220, 18 mm 29,49 € | Non. Ne résiste pas à l'humidité |
-| MDF, moisture-resistant | MDF vochtwerend | MDF hydrofuge | 2440×1220, 12 mm 53,10 € | Pour les intérieurs humides, pas pour l'extérieur |
-| Chipboard | spaanplaat | aggloméré | 2500×1250, 10 mm 16,98 € | Non |
-| Hardboard | hardboard | isorel | 2440×1220, 3 mm 8,48 € | Seulement comme peau de plateau remplaçable |
-| Laminated pine panel | timmerpaneel vuren | panneau lamellé-collé | 18 mm, 2000×400 environ 34 € (non vérifié) | Pas comme plateau sans finition |
-| Solid beech worktop | massief beuken werkblad | plan de travail hêtre | 2400×600×30, 139,00 € | Vendu pour un usage intérieur |
+| MDF, moisture-resistant | MDF hydrofuge | MDF vochtwerend | 2440×1220, 12 mm 53,10 € | Pour les intérieurs humides, pas pour l'extérieur |
+| Chipboard | aggloméré | spaanplaat | 2500×1250, 10 mm 16,98 € | Non |
+| Hardboard | isorel | hardboard | 2440×1220, 3 mm 8,48 € | Seulement comme peau de plateau remplaçable |
+| Laminated spruce panel | panneau lamellé-collé d'épicéa | timmerpaneel vuren | 18 mm, 2000×400 environ 34 € (non vérifié) | Pas comme plateau sans finition |
+| Solid beech worktop | plan de travail hêtre | massief beuken werkblad | 2400×600×30, 139,00 € | Vendu pour un usage intérieur |
 
 Pour un plateau d'établi qui vit dehors sous un abri (indications générales, qui ne viennent pas d'une
 page de revendeur) :
@@ -73,7 +73,7 @@ page de revendeur) :
   extérieur (« watervast verlijmd »), chants scellés.
 - **Bonne construction économique :** deux couches de contreplaqué de 18 mm à collage extérieur sous une
   peau d'isorel remplaçable.
-- **À éviter :** le MDF standard, l'aggloméré ordinaire, et les panneaux de pin ou les plans de travail
+- **À éviter :** le MDF standard, l'aggloméré ordinaire, et les panneaux lamellés-collés d'épicéa ou les plans de travail
   en hêtre sans finition comme plateau.
 
 ## Colle et finition

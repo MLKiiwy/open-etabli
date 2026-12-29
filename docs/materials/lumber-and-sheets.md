@@ -47,27 +47,27 @@ Design notes:
 Sheet goods (FR: panneaux · NL: plaatmateriaal): common sheet sizes are 2440×1220 mm; some products
 come in 2500×1250 or 2500×1220, and small "handy" panels in 1220×610.
 
-| Material (EN) | NL | FR | Seen size and price | Outdoors under a roof |
+| Material (EN) | FR | NL | Seen size and price | Outdoors under a roof |
 |---|---|---|---|---|
-| Pine construction plywood | elliotis pine constructieplaat | contreplaqué pin | 2440×1220: 9 mm €18.38, 18 mm €31.45 | Good value; seal edges, finish all faces |
-| Underlayment (tongue and groove) | underlayment | panneau de sous-couche | 2440×1220, 18 mm €52.74 | Good hidden core for a laminated top |
-| Film-faced plywood | betonplex | contreplaqué filmé | 2500×1250, 12 mm €57.49 | Best weather resistance; hard, slippery faces |
-| Okoumé plywood, primed | okoumé multiplex gegrond | contreplaqué okoumé | 2500×1220, 18 mm €159.00 | Made for exterior joinery; expensive |
-| Birch plywood | berken multiplex | contreplaqué bouleau | part-sheets at timber merchants; no 18 mm price found | Good top if exterior-glued; seal edges |
-| OSB-3 | OSB-3 | OSB 3 | 2440×1220: 11 mm €18.55, 18 mm €24.95 | Shelves and hidden panels only; edges swell |
+| Pine construction plywood | contreplaqué pin | elliotis pine constructieplaat | 2440×1220: 9 mm €18.38, 18 mm €31.45 | Good value; seal edges, finish all faces |
+| Underlayment (tongue and groove) | panneau de sous-couche | underlayment | 2440×1220, 18 mm €52.74 | Good hidden core for a laminated top |
+| Film-faced plywood | contreplaqué filmé | betonplex | 2500×1250, 12 mm €57.49 | Best weather resistance; hard, slippery faces |
+| Okoumé plywood, primed | contreplaqué okoumé | okoumé multiplex gegrond | 2500×1220, 18 mm €159.00 | Made for exterior joinery; expensive |
+| Birch plywood | contreplaqué bouleau | berken multiplex | part-sheets at timber merchants; no 18 mm price found | Good top if exterior-glued; seal edges |
+| OSB-3 | OSB 3 | OSB-3 | 2440×1220: 11 mm €18.55, 18 mm €24.95 | Shelves and hidden panels only; edges swell |
 | MDF | MDF | MDF | 2440×1220, 18 mm €29.49 | No. Not moisture-resistant |
-| MDF, moisture-resistant | MDF vochtwerend | MDF hydrofuge | 2440×1220, 12 mm €53.10 | For humid interiors, not outdoors |
-| Chipboard | spaanplaat | aggloméré | 2500×1250, 10 mm €16.98 | No |
-| Hardboard | hardboard | isorel | 2440×1220, 3 mm €8.48 | Only as a replaceable top skin |
-| Laminated pine panel | timmerpaneel vuren | panneau lamellé-collé | 18 mm, 2000×400 about €34 (unverified) | Not as an unfinished top |
-| Solid beech worktop | massief beuken werkblad | plan de travail hêtre | 2400×600×30, €139.00 | Sold for indoor use |
+| MDF, moisture-resistant | MDF hydrofuge | MDF vochtwerend | 2440×1220, 12 mm €53.10 | For humid interiors, not outdoors |
+| Chipboard | aggloméré | spaanplaat | 2500×1250, 10 mm €16.98 | No |
+| Hardboard | isorel | hardboard | 2440×1220, 3 mm €8.48 | Only as a replaceable top skin |
+| Laminated spruce panel | panneau lamellé-collé d'épicéa | timmerpaneel vuren | 18 mm, 2000×400 about €34 (unverified) | Not as an unfinished top |
+| Solid beech worktop | plan de travail hêtre | massief beuken werkblad | 2400×600×30, €139.00 | Sold for indoor use |
 
 For a bench top that lives outdoors under a roof (general guidance, not from a retailer page):
 
 - **Best:** film-faced plywood, or exterior-glued ("watervast verlijmd") hardwood, okoumé or birch
   plywood, with sealed edges.
 - **Good budget build:** two layers of 18 mm exterior-glued plywood under a replaceable hardboard skin.
-- **Avoid:** standard MDF, plain chipboard, and unfinished pine panels or beech worktops as the top.
+- **Avoid:** standard MDF, plain chipboard, and unfinished laminated spruce panels or beech worktops as the top.
 
 ## Glue and finish
 

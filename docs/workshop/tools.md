@@ -23,7 +23,7 @@ What each tool is for and whether it is worth having is in [tool-guide.md](tool-
 | Miter saw | scie à onglet | afkortzaag, verstekzaag | wishlist | Not owned. When bought, record footprint and table height so the bench can host it |
 | Table saw | scie sur table | tafelzaag | not owned | Not planned. See the cutting section of the workbench spec |
 | Plunge saw + guide rail | scie plongeante sur rail | invalzaag met geleiderail | wishlist | First cutting upgrade to consider |
-| Shop vacuum / dust extractor | aspirateur d'atelier | bouwstofzuiger | wishlist | Not owned; purchase planned. The workbench keeps a space for it |
+| Shop vacuum / dust extractor | aspirateur d'atelier | bouwstofzuiger | planned | Not owned yet. The workbench keeps a space for it |
 
 ## Workholding
 

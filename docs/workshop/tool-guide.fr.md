@@ -1,4 +1,4 @@
-<!-- Translation of tool-guide.md (sha256:1ab673043685). English is the source: edit it first, then update this file and run `mise run translations --stamp docs/workshop/tool-guide.fr.md`. -->
+<!-- Translation of tool-guide.md (sha256:a5e00b7b387b). English is the source: edit it first, then update this file and run `mise run translations --stamp docs/workshop/tool-guide.fr.md`. -->
 # Guide des outils pour débutant
 
 [English](tool-guide.md) · **Français**
@@ -184,7 +184,7 @@ Choisir d'emblée le système de 20 mm : en Europe, c'est le standard pratique, 
 
 ## Sources
 
-Listes d'outils (toutes consultées le 2026-12-27) :
+Les dix listes d'outils (toutes consultées le 2026-12-27) :
 
 - Fine Woodworking, « Choosing tools: how to do more with less » — https://www.finewoodworking.com/project-guides/beginner-projects/choosing-tools-how-to-do-more-with-less
 - Popular Woodworking, « The core power tools » — https://popularwoodworking.com/tools/the-core-power-tools
@@ -196,6 +196,9 @@ Listes d'outils (toutes consultées le 2026-12-27) :
 - Dictum (DE) — https://www.dictum.com/en/blog/tool-knowledge/basic-tool-equipment-for-the-woodworking-shop
 - id.nl (NL) — https://id.nl/huis-en-entertainment/huishouden/tuin-klussen/checklist-klustools-elektrisch-gereedschap-dat-elke-doe-het-zelver-moet-hebben
 - Steve Ramsey, guide d'outils Weekend Woodworker (une copie plus ancienne a été lue ; la version actuelle n'a pas pu être ouverte)
+
+Lu aussi sur la question de la scie sur table, et non compté parmi les dix listes :
+
 - Vic Tesolin, « Who needs a table saw » — https://www.finewoodworking.com/2022/04/25/who-needs-a-table-saw
 
 Sécurité des scies :

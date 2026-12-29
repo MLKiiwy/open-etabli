@@ -1,4 +1,4 @@
-<!-- Translation of spec.md (sha256:721fcd02673f). English is the source: edit it first, then update this file and run `mise run translations --stamp projects/workbench/spec.fr.md`. -->
+<!-- Translation of spec.md (sha256:71ed6e1479fe). English is the source: edit it first, then update this file and run `mise run translations --stamp projects/workbench/spec.fr.md`. -->
 # Cahier des charges — établi mobile (EN: workbench · NL: werkbank)
 
 [English](spec.md) · **Français**
@@ -52,7 +52,7 @@ Priorité : indispensable / souhaitable / possible / exclu. Statut : décidé / 
 | F1 | Surface de travail et d'assemblage plane et rigide | indispensable | Deux couches de contreplaqué (EN: plywood · NL: multiplex) à collage extérieur de 18 mm sur une ossature de traverses | décidé |
 | F2 | Sort de l'emplacement et y rentre en roulant, ne bouge pas à l'usage | indispensable | Quatre roulettes pivotantes à frein (EN: swivel casters with brake · NL: zwenkwielen met rem) de Ø100 mm qui bloquent la roue et le pivot ; pieds conçus pour qu'un mécanisme de levage puisse être ajouté plus tard | décidé |
 | F3 | Résiste dehors sous un toit | indispensable | Panneaux à collage extérieur, chants étanchés, finition sur toutes les faces, vis revêtues | décidé |
-| F4 | Maintient une pièce : serrage | indispensable | Le plateau déborde de l'ossature de 40–60 mm en façade et aux deux extrémités | décidé |
+| F4 | Maintient une pièce : serrage | indispensable | Le plateau déborde de l'ossature de 50 mm sur les quatre côtés | décidé |
 | F5 | Maintient une pièce : presse | indispensable | Petite presse d'établi (EN: front vise · NL: voortang) à chariot en fonte et mors en bois, en façade, à gauche du centre ; un étau (EN: engineer's vise · NL: bankschroef) sur une planche amovible pour le métal et les petites pièces | décidé |
 | F6 | Maintient une pièce : trous de butée (EN: dog holes · NL: bankhaakgaten) | souhaitable | Trous de Ø20 mm sur une trame de 96 mm sur une partie du plateau, avec des butées d'établi (EN: bench dogs · NL: bankhaken) et des serre-joints traversants | décidé |
 | F7 | Surface de travail remplaçable | souhaitable | Revêtement en isorel (EN: hardboard · NL: hardboard) de 3 mm, vissé, remplacé quand il est usé | décidé |
@@ -141,11 +141,12 @@ propriétaire ; les autres peuvent changer tant que le cahier des charges n'est 
 - **Une ouverture encadrée pour une plaque d'insertion de défonceuse** (décidé), fermée par un
   panneau de remplissage affleurant jusqu'à l'achat d'une défonceuse. Une plaque affleurante repose
   normalement dans une feuillure faite à la défonceuse, et aucune n'est possédée. L'ouverture
-  traverse donc toute l'épaisseur, découpée à la scie sauteuse, et la plaque ou le remplissage repose
-  sur des tasseaux vissés dessous à la bonne profondeur. Sa taille suit une plaque d'insertion
-  choisie à l'approvisionnement. Elle est à l'écart des traverses, de la presse et de la zone des
-  trous de butée. C'est un joint de plus dans le plateau : ses chants sont étanchés comme ceux du
-  pourtour.
+  traverse donc toute l'épaisseur, découpée à la scie sauteuse, et elle est plus petite dans la
+  couche inférieure que dans la couche supérieure : le rebord de la couche inférieure laissé tout
+  autour est l'appui sur lequel repose la plaque ou le remplissage. Sa taille suit une plaque
+  d'insertion choisie à l'approvisionnement. Elle est à l'écart des traverses, de la presse et de la
+  zone des trous de butée. C'est un joint de plus dans le plateau : ses chants sont étanchés comme
+  ceux du pourtour.
 
 **Ossature**
 
@@ -243,6 +244,9 @@ conception :
 - 2026-12-27 — L'ossature utilise une seule section, 44×94 ; pas de 44×69.
 - 2026-12-27 — S1 : l'ouverture pour défonceuse reçoit la plaque d'insertion de 298 × 235 × 9 mm que
   plusieurs fabricants ont en commun. Aucune plaque n'est achetée tant qu'il n'y a pas de défonceuse.
+- 2026-12-27 — La plaque ou le remplissage repose sur un appui laissé dans la couche inférieure du
+  plateau, et non sur des tasseaux vissés dessous (modifie la façon de réaliser F11) : l'ouverture
+  est plus petite dans la couche inférieure, donc aucune pièce supplémentaire n'est nécessaire.
 - 2026-12-27 — S2 : contreplaqué pin de construction pour tous les panneaux.
 - 2026-12-27 — S3 : rallonges de 550 mm de long, chacune sur deux bras qui se glissent sous le
   plateau, verrouillées par une goupille.

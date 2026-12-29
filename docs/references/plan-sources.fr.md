@@ -1,4 +1,4 @@
-<!-- Translation of plan-sources.md (sha256:95299f28237d). English is the source: edit it first, then update this file and run `mise run translations --stamp docs/references/plan-sources.fr.md`. -->
+<!-- Translation of plan-sources.md (sha256:ae64a1fcf467). English is the source: edit it first, then update this file and run `mise run translations --stamp docs/references/plan-sources.fr.md`. -->
 # Sources de plans
 
 [English](plan-sources.md) · **Français**
@@ -68,7 +68,7 @@ juridique.
 | [Bosch DIY — werkbank](https://www.bosch-diy.com/nl/nl/all-about-diy/step-by-step-project/zelf-een-werkbank-maken) | NL, DE · gratuit · métrique | Guide sans fiche de débit ; le projet de table de défonceuse a une liste de pièces complète | Ouvert |
 | [Samuel Mamias](https://www.samuelmamias.com/) | FR · inscription par e-mail · métrique | Plans d'établi et de tréteaux | Ouvert |
 | [Bordet — établi MicroJig](https://www.bordet.fr/Files/131539/22857226147902.pdf) | FR · gratuit · métrique | PDF de 9 pages avec étapes et dimensions des pièces | Lu en entier |
-| [hausjournal.net](https://www.hausjournal.net/handkreissaege-im-tisch-einbauen) | DE · gratuit | Méthode et sécurité pour une scie portative encastrée dans une table | Ouvert |
+| [hausjournal.net](https://www.hausjournal.net/handkreissaege-im-tisch-einbauen) | DE · gratuit | Méthode et sécurité pour une scie circulaire (EN: circular saw · NL: cirkelzaag) portative encastrée dans une table | Ouvert |
 | Dessins Hornbach, GAMMA, Praxis | NL · gratuit · métrique | Meubles de jardin et en bois d'échafaudage ; aucun établi trouvé | Non ouvert |
 
 Les places de marché payantes (Etsy, Gumroad) vendent des plans PDF pour quelques euros, souvent
@@ -95,7 +95,7 @@ mieux vaut les éviter.
 | 13 | [Établi Bosch DIY](https://www.bosch-diy.com/nl/nl/all-about-diy/step-by-step-project/zelf-een-werkbank-maken) | Au moins 1600×800 mm ; structure en bois ; plateau en contreplaqué filmé (EN: phenolic · NL: betonplex) ou en panneau lamellé-collé (EN: glued panel · NL: timmerpaneel), recouvert d'isorel (EN: hardboard · NL: hardboard) | Hauteur tirée d'une règle poignet-sol ; roulettes escamotables (EN: lifting casters · NL: hefwielen) à pédale | Ouvert |
 | 14 | [Table de défonceuse Bosch DIY](https://www.bosch-diy.com/nl/nl/all-about-diy/step-by-step-project/zelf-een-freestafel-maken) | Plateau 1050×610 mm, contreplaqué bouleau de 18 mm | Plaque d'insertion (EN: insert plate · NL: inlegplaat) affleurante, rails en T (EN: T-track · NL: T-profiel, T-rail), dimensions du guide | Ouvert |
 | 15 | [Établi MicroJig Bordet](https://www.bordet.fr/Files/131539/22857226147902.pdf) | Plateau 1140×740 mm ; contreplaqué de 19 mm + MDF de 19 mm | Plateau lamellé ; grille de rainures pour serre-joints (EN: clamp · NL: lijmklem) au pas de 100 mm | Lu en entier |
-| 16 | [hausjournal — scie portative dans une table](https://www.hausjournal.net/handkreissaege-im-tisch-einbauen) | — | Énonce le minimum : couteau diviseur (EN: riving knife · NL: spouwmes), protège-lame (EN: guard · NL: beschermkap), protection contre le redémarrage, différentiel ; qualifie le montage de « déconseillé » | Ouvert |
+| 16 | [hausjournal — scie circulaire dans une table](https://www.hausjournal.net/handkreissaege-im-tisch-einbauen) | — | Énonce le minimum : couteau diviseur (EN: riving knife · NL: spouwmes), protège-lame (EN: guard · NL: beschermkap), protection contre le redémarrage, différentiel ; qualifie le montage de « déconseillé » | Ouvert |
 | 17 | [woodgears — table de défonceuse et de sciage](https://woodgears.ca/uli/index.html) | Panneau de contreplaqué sur des tréteaux démontables | Scie plongeante (EN: plunge saw · NL: invalzaag) maintenue dans un logement par des cales | Ouvert |
 | 18 | [Établi à plateau basculant Family Handyman](https://www.familyhandyman.com/project/how-to-build-a-flip-top-workbench/) | Caissons en contreplaqué de 19 mm | La plateforme de l'outil pivote sur une tige filetée (EN: threaded rod · NL: draadeind) | Ouvert |
 | 19 | [Chariot à plateau basculant Saws on Skates](https://sawsonskates.com/how-to-2x4-flip-top-workbench-cart-free-diy-plans/) | Structure en 2×4 | Pivot sur boulon poêlier (EN: carriage bolt · NL: slotbout) avec entretoises en nylon | Ouvert |

@@ -7,14 +7,14 @@ Bought parts that are not cut: casters, fasteners, workholding, and where they w
 
 ## Casters
 
-| Item (EN) | NL | FR | Seen | Price |
+| Item (EN) | FR | NL | Seen | Price |
 |---|---|---|---|---|
-| Swivel caster Ø100 mm with brake, 150 kg, plate 105×85 (holes 80×60), build height 128 mm | zwenkwiel met rem | roulette pivotante à frein | Hornbach | €18.15 |
-| Swivel caster Ø100 mm PU with brake, 180 kg | zwenkwiel met rem | roulette pivotante à frein | Toolstation NL | €13.99 |
-| Swivel caster Ø125 mm PU with brake, 230 kg | zwenkwiel met rem | roulette pivotante à frein | Toolstation NL | €14.99 |
-| Swivel caster Ø125 mm rubber with brake, 120 kg | zwenkwiel met rem | roulette pivotante à frein | Toolstation NL | €12.99–14.99 |
-| Fixed caster | bokwiel | roulette fixe | all DIY chains | — |
-| Lifting / levelling workbench casters | hefwielen, stelwielen | roulettes escamotables | not found locally in this pass | — |
+| Swivel caster Ø100 mm with brake, 150 kg, plate 105×85 (holes 80×60), build height 128 mm | roulette pivotante à frein | zwenkwiel met rem | Hornbach | €18.15 |
+| Swivel caster Ø100 mm PU with brake, 180 kg | roulette pivotante à frein | zwenkwiel met rem | Toolstation NL | €13.99 |
+| Swivel caster Ø125 mm PU with brake, 230 kg | roulette pivotante à frein | zwenkwiel met rem | Toolstation NL | €14.99 |
+| Swivel caster Ø125 mm rubber with brake, 120 kg | roulette pivotante à frein | zwenkwiel met rem | Toolstation NL | €12.99–14.99 |
+| Fixed caster | roulette fixe | bokwiel | all DIY chains | — |
+| Lifting / levelling workbench casters | roulettes escamotables | hefwielen, stelwielen | not found locally in this pass | — |
 
 Choosing casters:
 
@@ -29,13 +29,13 @@ Choosing casters:
 
 ## Fasteners
 
-| Item (EN) | NL | FR | Where |
+| Item (EN) | FR | NL | Where |
 |---|---|---|---|
-| Wood screws, torx, zinc-plated, boxes of 200 | spaanplaatschroeven | vis à bois | Wovar: 5×80 €12.99, 5×40 €6.99, 4×50 €4.99, 4×40 €4.69, 3.5×16 €3.49. The pages state no outdoor class |
-| Washer-head structural screws | tellerkopschroeven, houtbouwschroeven | vis à tête disque | Wovar; DIY chains (unverified) |
-| Carriage bolts M10×120 with nut, galvanised | slotbouten | boulons poêliers | Hornbach, 25 for €11.95; Wovar, 50 for €22.99 |
-| Pocket-hole screws | pocket-hole schroeven | vis pour perçage en biais | DIY chains, Toolstation (unverified) |
-| Threaded inserts | inschroefmoeren, inslagmoeren | inserts filetés | — |
+| Wood screws, torx, zinc-plated, boxes of 200 | vis à bois | spaanplaatschroeven | Wovar: 5×80 €12.99, 5×40 €6.99, 4×50 €4.99, 4×40 €4.69, 3.5×16 €3.49. The pages state no outdoor class |
+| Washer-head structural screws | vis à tête disque | tellerkopschroeven, houtbouwschroeven | Wovar; DIY chains (unverified) |
+| Carriage bolts M10×120 with nut, galvanised | boulons poêliers | slotbouten | Hornbach, 25 for €11.95; Wovar, 50 for €22.99 |
+| Pocket-hole screws | vis pour perçage en biais | pocket-hole schroeven | DIY chains, Toolstation (unverified) |
+| Threaded inserts | inserts filetés | inschroefmoeren, inslagmoeren | — |
 
 For outdoor-under-roof use, choose coated or A2 stainless screws.
 
@@ -43,9 +43,9 @@ For outdoor-under-roof use, choose coated or A2 stainless screws.
 
 | Item | Seen | Price |
 |---|---|---|
-| Bench dog (FR: butée d'établi · NL: bankhaak) set Ø20 mm, four dogs (Bessey BE-BH-MFT), for tops at least 19 mm thick | Sautershop (sautershop.com; the .nl address does not exist) | €12.36 |
+| Bench dog (FR: butée d'établi · NL: bankhaak) set Ø20 mm, four dogs (Bessey BH-MFT), for tops at least 19 mm thick | Sautershop (sautershop.com; the .nl address does not exist) | €12.36 |
 | Dog + clamp (FR: butée + serre-joint · NL: bankhaak + klem) sets Ø20 mm | Sauter, Bessey | about €100–170 (unverified) |
-| Front vise (FR: presse d'établi · NL: voortang) hardware, small: cast-iron carriage, steel plate 180×44×10, rods Ø14 at 150 mm, screw Ø24, opening 20–210 mm, about 4 kg. No iron jaws: the wooden jaw is made or bought (€36.72) | feinewerkzeuge.de | €70.32 (reduced from €87.90) |
+| Front vise (FR: presse d'établi · NL: voortang) hardware, small: cast-iron carriage, steel plate 180×44×10, rods Ø14 at 150 mm centres, screw Ø24, opening 20–210 mm, about 4 kg. No iron jaws: the wooden jaw is made or bought (€36.72) | feinewerkzeuge.de | €70.32 (reduced from €87.90) |
 | Front vise (FR: presse d'établi · NL: voortang) hardware, medium: plate 230×52×12, rods Ø20 at 150 mm, screw Ø25, 5.2 kg | feinewerkzeuge.de | €98.52 |
 | Front vise (FR: presse d'établi · NL: voortang) hardware, large: plate 265×61×12, rods Ø20, screw Ø28, about 8.6 kg | feinewerkzeuge.de | €115.12 |
 | Vise handle (FR: levier de presse · NL: bankschroefhendel) | feinewerkzeuge.de | €14.90–19.47 |

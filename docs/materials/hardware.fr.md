@@ -1,4 +1,4 @@
-<!-- Translation of hardware.md (sha256:5dd2a710f2ea). English is the source: edit it first, then update this file and run `mise run translations --stamp docs/materials/hardware.fr.md`. -->
+<!-- Translation of hardware.md (sha256:145ce7e3fa99). English is the source: edit it first, then update this file and run `mise run translations --stamp docs/materials/hardware.fr.md`. -->
 # Quincaillerie
 
 [English](hardware.md) · **Français**
@@ -9,14 +9,14 @@ et non de la page produit ouverte.
 
 ## Roulettes
 
-| Article (EN) | NL | FR | Vu chez | Prix |
+| Article (EN) | FR | NL | Vu chez | Prix |
 |---|---|---|---|---|
-| Swivel caster Ø100 mm with brake, 150 kg, plate 105×85 (holes 80×60), build height 128 mm | zwenkwiel met rem | roulette pivotante à frein Ø100 mm, 150 kg, platine 105×85 (trous 80×60), hauteur de montage 128 mm | Hornbach | 18,15 € |
-| Swivel caster Ø100 mm PU with brake, 180 kg | zwenkwiel met rem | roulette pivotante à frein Ø100 mm PU, 180 kg | Toolstation NL | 13,99 € |
-| Swivel caster Ø125 mm PU with brake, 230 kg | zwenkwiel met rem | roulette pivotante à frein Ø125 mm PU, 230 kg | Toolstation NL | 14,99 € |
-| Swivel caster Ø125 mm rubber with brake, 120 kg | zwenkwiel met rem | roulette pivotante à frein Ø125 mm caoutchouc, 120 kg | Toolstation NL | 12,99–14,99 € |
-| Fixed caster | bokwiel | roulette fixe | toutes les enseignes de bricolage | — |
-| Lifting / levelling workbench casters | hefwielen, stelwielen | roulettes escamotables | introuvables localement lors de cette recherche | — |
+| Swivel caster Ø100 mm with brake, 150 kg, plate 105×85 (holes 80×60), build height 128 mm | roulette pivotante à frein Ø100 mm, 150 kg, platine 105×85 (trous 80×60), hauteur de montage 128 mm | zwenkwiel met rem | Hornbach | 18,15 € |
+| Swivel caster Ø100 mm PU with brake, 180 kg | roulette pivotante à frein Ø100 mm PU, 180 kg | zwenkwiel met rem | Toolstation NL | 13,99 € |
+| Swivel caster Ø125 mm PU with brake, 230 kg | roulette pivotante à frein Ø125 mm PU, 230 kg | zwenkwiel met rem | Toolstation NL | 14,99 € |
+| Swivel caster Ø125 mm rubber with brake, 120 kg | roulette pivotante à frein Ø125 mm caoutchouc, 120 kg | zwenkwiel met rem | Toolstation NL | 12,99–14,99 € |
+| Fixed caster | roulette fixe | bokwiel | toutes les enseignes de bricolage | — |
+| Lifting / levelling workbench casters | roulettes escamotables | hefwielen, stelwielen | introuvables localement lors de cette recherche | — |
 
 Choisir des roulettes :
 
@@ -33,13 +33,13 @@ Choisir des roulettes :
 
 ## Visserie
 
-| Article (EN) | NL | FR | Où |
+| Article (EN) | FR | NL | Où |
 |---|---|---|---|
-| Wood screws, torx, zinc-plated, boxes of 200 | spaanplaatschroeven | vis à bois, torx, zinguées, boîtes de 200 | Wovar : 5×80 12,99 €, 5×40 6,99 €, 4×50 4,99 €, 4×40 4,69 €, 3,5×16 3,49 €. Les pages n'indiquent aucune classe d'usage extérieur |
-| Washer-head structural screws | tellerkopschroeven, houtbouwschroeven | vis à tête disque | Wovar ; enseignes de bricolage (non vérifié) |
-| Carriage bolts M10×120 with nut, galvanised | slotbouten | boulons poêliers M10×120 avec écrou, zingués | Hornbach, 25 pour 11,95 € ; Wovar, 50 pour 22,99 € |
-| Pocket-hole screws | pocket-hole schroeven | vis pour perçage en biais | Enseignes de bricolage, Toolstation (non vérifié) |
-| Threaded inserts | inschroefmoeren, inslagmoeren | inserts filetés | — |
+| Wood screws, torx, zinc-plated, boxes of 200 | vis à bois, torx, zinguées, boîtes de 200 | spaanplaatschroeven | Wovar : 5×80 12,99 €, 5×40 6,99 €, 4×50 4,99 €, 4×40 4,69 €, 3,5×16 3,49 €. Les pages n'indiquent aucune classe d'usage extérieur |
+| Washer-head structural screws | vis à tête disque | tellerkopschroeven, houtbouwschroeven | Wovar ; enseignes de bricolage (non vérifié) |
+| Carriage bolts M10×120 with nut, galvanised | boulons poêliers M10×120 avec écrou, zingués | slotbouten | Hornbach, 25 pour 11,95 € ; Wovar, 50 pour 22,99 € |
+| Pocket-hole screws | vis pour perçage en biais | pocket-hole schroeven | Enseignes de bricolage, Toolstation (non vérifié) |
+| Threaded inserts | inserts filetés | inschroefmoeren, inslagmoeren | — |
 
 Pour un usage en extérieur sous abri, choisir des vis revêtues ou en inox A2.
 
@@ -47,9 +47,9 @@ Pour un usage en extérieur sous abri, choisir des vis revêtues ou en inox A2.
 
 | Article | Vu chez | Prix |
 |---|---|---|
-| Jeu de butées d'établi (EN: bench dog · NL: bankhaak) Ø20 mm, quatre butées (Bessey BE-BH-MFT), pour des plateaux d'au moins 19 mm d'épaisseur | Sautershop (sautershop.com ; l'adresse en .nl n'existe pas) | 12,36 € |
+| Jeu de butées d'établi (EN: bench dog · NL: bankhaak) Ø20 mm, quatre butées (Bessey BH-MFT), pour des plateaux d'au moins 19 mm d'épaisseur | Sautershop (sautershop.com ; l'adresse en .nl n'existe pas) | 12,36 € |
 | Jeux butée + serre-joint (EN: dog + clamp · NL: bankhaak + klem) Ø20 mm | Sauter, Bessey | environ 100–170 € (non vérifié) |
-| Mécanisme de presse d'établi (EN: front vise · NL: voortang), petit : corps en fonte, platine en acier 180×44×10, tiges Ø14 à 150 mm, vis Ø24, ouverture 20–210 mm, environ 4 kg. Pas de mors en fer : le mors en bois est à fabriquer ou à acheter (36,72 €) | feinewerkzeuge.de | 70,32 € (au lieu de 87,90 €) |
+| Mécanisme de presse d'établi (EN: front vise · NL: voortang), petit : corps en fonte, platine en acier 180×44×10, tiges Ø14 à 150 mm d'entraxe, vis Ø24, ouverture 20–210 mm, environ 4 kg. Pas de mors en fer : le mors en bois est à fabriquer ou à acheter (36,72 €) | feinewerkzeuge.de | 70,32 € (au lieu de 87,90 €) |
 | Mécanisme de presse d'établi (EN: front vise · NL: voortang), moyen : platine 230×52×12, tiges Ø20 à 150 mm, vis Ø25, 5,2 kg | feinewerkzeuge.de | 98,52 € |
 | Mécanisme de presse d'établi (EN: front vise · NL: voortang), grand : platine 265×61×12, tiges Ø20, vis Ø28, environ 8,6 kg | feinewerkzeuge.de | 115,12 € |
 | Levier de presse (EN: vise handle · NL: bankschroefhendel) | feinewerkzeuge.de | 14,90–19,47 € |
